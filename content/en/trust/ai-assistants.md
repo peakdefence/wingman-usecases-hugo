@@ -23,7 +23,7 @@ WINGMAN runs an MCP server. MCP, the Model Context Protocol, is an open standard
 
 You connect with the sign-in method your organisation is given, OAuth or a token, using your own credentials. The assistant then works with your permissions. Permissions are set per person and per type of record, for reading, writing and deleting: someone may read everything, change risks and tasks, and not touch documents or people. The assistant gets exactly that access, and further controls can be added on top.
 
-For Claude, the steps with screenshots are in [Connect Claude to WINGMAN]({{< relref "connect-claude" >}}).
+For Claude, the steps with screenshots are in [Connect Claude to WINGMAN]({{< relref "connect-claude" >}}), and worked examples in [Working in WINGMAN from Claude]({{< relref "work-with-claude" >}}).
 
 Each organisation has its own workspace, which WINGMAN calls a project. A connection can be restricted to a single project, or narrower still, so an assistant working for one client cannot reach another client's records.
 
