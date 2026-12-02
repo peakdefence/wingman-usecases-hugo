@@ -23,6 +23,8 @@ WINGMAN darbina MCP serveri. MCP (Model Context Protocol) ir atvērts standarts,
 
 Jūs pieslēdzaties ar organizācijai piešķirto pieslēgšanās veidu, OAuth vai piekļuves tokenu, izmantojot savus piekļuves datus. Pēc tam asistents strādā ar jūsu tiesībām. Tiesības tiek noteiktas katram cilvēkam un katram ierakstu veidam: lasīšana, rakstīšana un dzēšana. Kāds var lasīt visu, mainīt riskus un uzdevumus, bet nemainīt dokumentus un lietotāju datus. Asistents saņem tieši šādu piekļuvi, un papildus tai var ieviest vēl citas kontroles.
 
+Claude gadījumā soļi ar ekrānuzņēmumiem ir lapā [Savienojiet Claude ar WINGMAN]({{< relref "connect-claude" >}}).
+
 Katrai organizācijai ir sava darba vide, ko WINGMAN sauc par „Projektu”. Savienojumu var ierobežot ar vienu darba vidi vai vēl šaurāk, tāpēc asistents, kas strādā vienam klientam, nevar piekļūt cita klienta ierakstiem.
 
 ## Ko asistents var darīt

@@ -11,6 +11,7 @@
 #   entities:  entity ids from data/graph.yaml that the capture shows
 #   sequence:  optional group key + step for stills that belong to one flow (shown in order)
 #   env:       tenant the capture came from (dev | stage); records named in captions exist there
+#   lang:      optional; on-screen language of the UI when it is not English (lv)
 #   width/height: pixel size of the file, so the page keeps its layout while loading
 #   title / caption: per language; a missing language falls back to en
 #   status:    omit when the file is in static/media; "pending" when the entry is planned or the
@@ -725,3 +726,967 @@
   caption:
     en: "Six documents with owner and version. The portfolio summary notes that none is formally approved yet."
     lv: "Seši dokumenti ar īpašnieku un versiju. Portfeļa kopsavilkums norāda, ka neviens vēl nav formāli apstiprināts."
+
+# ---------------------------------------------------------------- Latvian UI (stage, 30 October 2026)
+# Tenant "Valsts iestāde A" (demo data), viewport 1447×840, Ask Wingman open. Taken for the Latvian
+# NKL / MK 397 video. lang: the on-screen language of the capture.
+- id: lv-brief-top
+  file: media/lv-brief-top.jpg
+  type: image
+  area: brief
+  action: false
+  entities: [risk, incident, control, asset, task, plan]
+  env: stage
+  lang: lv
+  width: 1447
+  height: 840
+  title: { en: "The Brief in Latvian: programme state", lv: "Pārskats latviski: programmas stāvoklis" }
+  caption:
+    en: "The daily brief of the demo tenant 'Valsts iestāde A' in Latvian: where risk concentrates, coverage and control, watch points, with Ask Wingman open on the right."
+    lv: "Demo tenanta 'Valsts iestāde A' dienas pārskats latviski: kur koncentrējas risks, pārklājums un kontrole, uzraugāmie punkti; labajā pusē atvērts Ask Wingman."
+
+- id: lv-brief-gaps
+  file: media/lv-brief-gaps.jpg
+  type: image
+  area: brief
+  action: false
+  entities: [risk, requirement, task, vulnerability, incident]
+  env: stage
+  lang: lv
+  width: 1447
+  height: 840
+  title: { en: "Gaps to close and the risk heat map", lv: "Novēršamās nepilnības un risku siltumkarte" }
+  caption:
+    en: "Organisation temperature tiles (critical risks, untreated high risks, overdue tasks, unassessed vulnerabilities, open incidents), the register checks with 53 requirements without a mapped control, and the impact × likelihood heat map."
+    lv: "Organizācijas temperatūra (kritiskie riski, neapstrādāti augsta līmeņa riski, nokavētie uzdevumi, nenovērtētās ievainojamības, atvērtie incidenti), reģistra pārbaudes ar 53 prasībām bez kontroles un ietekmes × varbūtības siltumkarte."
+
+- id: lv-req-list-mk397
+  file: media/lv-req-list-mk397.jpg
+  type: image
+  area: requirements
+  action: false
+  entities: [requirement]
+  env: stage
+  lang: lv
+  width: 1447
+  height: 840
+  title: { en: "MK 397 requirements catalogue", lv: "MK noteikumu Nr. 397 prasību katalogs" }
+  caption:
+    en: "55 requirements, each a record with its clause number, type 'external – regulatory' and source MK 397, sortable and exportable."
+    lv: "55 prasības, katra kā ieraksts ar klauzulas numuru, tipu 'ārēji – normatīvo aktu prasības' un avotu MK 397; kārtojamas un eksportējamas."
+
+- id: lv-req-detail
+  file: media/lv-req-detail.jpg
+  type: image
+  area: requirements
+  action: false
+  entities: [requirement, control, document]
+  env: stage
+  lang: lv
+  width: 1447
+  height: 840
+  title: { en: "One MK 397 requirement", lv: "Viena MK 397 prasība" }
+  caption:
+    en: "REQ-9415 'Kiberdrošības politika' (clause 3.2.21.1): the AI summary, the requirement text, slots to link documents, controls, assets and audits, and the custom field 'control implementation status'."
+    lv: "REQ-9415 'Kiberdrošības politika' (3.2.21.1): MI kopsavilkums, prasības teksts, vietas, kur piesaistīt dokumentus, kontroles, aktīvus un auditus, un pielāgotais lauks 'kontroļu ieviešanas statuss'."
+
+- id: lv-ask-mk397-gaps-1
+  file: media/lv-ask-mk397-gaps-1.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [requirement, control]
+  env: stage
+  lang: lv
+  sequence: { key: lv-ask-mk397-gaps, step: 1 }
+  width: 1447
+  height: 840
+  title: { en: "Asking which MK 397 requirements have no working control", lv: "Jautājums, kurām MK 397 prasībām nav strādājošas kontroles" }
+  caption:
+    en: "The question typed in Latvian in Ask Wingman and the start of the answer: 55 requirements, only two with a linked control, controls without status or owner, each named with a link."
+    lv: "Latviski uzdots jautājums Ask Wingman un atbildes sākums: 55 prasības, tikai divām piesaistīta kontrole, kontroles bez statusa un īpašnieka, katra nosaukta ar saiti."
+
+- id: lv-ask-mk397-gaps-2
+  file: media/lv-ask-mk397-gaps-2.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [requirement, control]
+  env: stage
+  lang: lv
+  sequence: { key: lv-ask-mk397-gaps, step: 2 }
+  width: 1447
+  height: 840
+  title: { en: "The five most important gaps, ranked", lv: "Piecas būtiskākās nepilnības, sarindotas" }
+  caption:
+    en: "The answer continues: incident management process, multi-factor authentication, event logging, backup creation and network management, each with the related requirements linked."
+    lv: "Atbildes turpinājums: incidentu pārvaldības process, daudzfaktoru autentifikācija, notikumu reģistrācija, rezerves kopiju veidošana un tīkla pārvaldība, katra ar saistīto prasību saitēm."
+
+- id: lv-asset-list
+  file: media/lv-asset-list.jpg
+  type: image
+  area: assets
+  action: false
+  entities: [asset, person]
+  env: stage
+  lang: lv
+  width: 1447
+  height: 840
+  title: { en: "Assets of the demo institution", lv: "Demo iestādes aktīvi" }
+  caption:
+    en: "Seven assets with business and technical owner, type and status: the state information system, the data centre, suppliers and AI services."
+    lv: "Septiņi aktīvi ar biznesa un tehnisko īpašnieku, tipu un statusu: valsts informācijas sistēma, datu centrs, piegādātāji un MI pakalpojumi."
+
+- id: lv-asset-graph
+  file: media/lv-asset-graph.jpg
+  type: image
+  area: assets
+  action: false
+  entities: [asset]
+  env: stage
+  lang: lv
+  width: 1447
+  height: 840
+  title: { en: "Assets as a graph", lv: "Aktīvi kā grafs" }
+  caption:
+    en: "The same assets in the graph view, where dependencies between systems and suppliers become edges."
+    lv: "Tie paši aktīvi grafa skatā, kur atkarības starp sistēmām un piegādātājiem kļūst par šķautnēm."
+
+- id: lv-graph-global
+  file: media/lv-graph-global.jpg
+  type: image
+  area: graph
+  action: false
+  entities: [risk, asset, control, requirement, task, document]
+  env: stage
+  lang: lv
+  width: 1447
+  height: 840
+  title: { en: "The global graph: 23 nodes, 27 edges", lv: "Globālais grafs: 23 mezgli, 27 šķautnes" }
+  caption:
+    en: "Explore mode starting from all risks, two hops deep: risks and threats at the top, assets (LVRTC data centre) on the right, controls and documents at the bottom, tasks on the left."
+    lv: "Izpētes režīms, sākot no visiem riskiem, divu soļu dziļumā: riski un draudi augšā, aktīvi (LVRTC datu centrs) pa labi, kontroles un dokumenti apakšā, uzdevumi pa kreisi."
+
+- id: lv-risk-matrix
+  file: media/lv-risk-matrix.jpg
+  type: image
+  area: risks
+  action: false
+  entities: [risk]
+  env: stage
+  lang: lv
+  width: 1447
+  height: 840
+  title: { en: "Risk matrix and the five risks", lv: "Risku matrica un pieci riski" }
+  caption:
+    en: "Impact × likelihood matrix with all five risks placed, and the list beside it with severity chips: NIS2/DORA compliance, supplier dependency, ransomware, key staff loss, developer dependency."
+    lv: "Ietekmes × varbūtības matrica ar visiem pieciem riskiem un saraksts blakus ar smaguma zīmēm: NIS2/DORA atbilstība, piegādātāja atkarība, izspiedējvīruss, atslēgas darbinieku zaudēšana, izstrādātāja atkarība."
+
+- id: lv-risk-detail
+  file: media/lv-risk-detail.jpg
+  type: image
+  area: risks
+  action: false
+  entities: [risk, asset, control]
+  env: stage
+  lang: lv
+  width: 1447
+  height: 840
+  title: { en: "A risk record in Latvian", lv: "Riska ieraksts latviski" }
+  caption:
+    en: "RSK-414 'NIS2 un DORA regulu atbilstības nodrošināšana': score 9 (3 × 3), the AI summary, the risk description with factors, owner, the review card and the position on the matrix."
+    lv: "RSK-414 'NIS2 un DORA regulu atbilstības nodrošināšana': vērtējums 9 (3 × 3), MI kopsavilkums, riska apraksts ar faktoriem, īpašnieks, pārskata karte un novietojums matricā."
+
+- id: lv-inc-register-1-typed
+  file: media/lv-inc-register-1-typed.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [incident, asset, risk]
+  env: stage
+  lang: lv
+  sequence: { key: lv-inc-register, step: 1 }
+  width: 1447
+  height: 840
+  title: { en: "Registering an incident from chat: the ask", lv: "Incidenta reģistrēšana no čata: pieprasījums" }
+  caption:
+    en: "The incident described in Latvian in Ask Wingman: ransomware on the LVRTC data-centre server running IS 'Lāčplēsis', 30% of files encrypted, service unavailable; asked to classify by MK 397 significance criteria and set CERT.LV deadlines."
+    lv: "Incidents aprakstīts latviski Ask Wingman: izspiedējvīruss uz LVRTC datu centra servera, kurā darbojas IS 'Lāčplēsis', šifrēti 30% failu, pakalpojums nav pieejams; lūgts klasificēt pēc MK 397 nozīmīguma kritērijiem un noteikt CERT.LV termiņus."
+
+- id: lv-inc-register-2-suggestion
+  file: media/lv-inc-register-2-suggestion.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [incident]
+  env: stage
+  lang: lv
+  sequence: { key: lv-inc-register, step: 2 }
+  width: 1447
+  height: 840
+  title: { en: "The proposed incident record", lv: "Ierosinātais incidenta ieraksts" }
+  caption:
+    en: "The Register incident skill proposes the record: title, a description with the significance assessment per MK 397 and the reporting steps (early warning 24 h, notification 72 h, final report)."
+    lv: "Prasme 'Register incident' ierosina ierakstu: virsraksts, apraksts ar nozīmīguma novērtējumu pēc MK 397 un ziņošanas soļi (agrīnais brīdinājums 24 h, paziņojums 72 h, gala ziņojums)."
+
+- id: lv-inc-register-3-mitigation
+  file: media/lv-inc-register-3-mitigation.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [incident, task]
+  env: stage
+  lang: lv
+  sequence: { key: lv-inc-register, step: 3 }
+  width: 1447
+  height: 840
+  title: { en: "Reported date and mitigation recommendations", lv: "Ziņošanas datums un mazināšanas ieteikumi" }
+  caption:
+    en: "The same suggestion further down: reported date and nine mitigation recommendations, from isolating the server to informing residents and the post-incident review."
+    lv: "Tas pats ieteikums tālāk: ziņošanas datums un deviņi mazināšanas ieteikumi, no servera izolēšanas līdz iedzīvotāju informēšanai un pēcincidenta analīzei."
+
+- id: lv-inc-register-4-accept
+  file: media/lv-inc-register-4-accept.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [incident]
+  env: stage
+  lang: lv
+  sequence: { key: lv-inc-register, step: 4 }
+  width: 1447
+  height: 840
+  title: { en: "The person accepts", lv: "Cilvēks pieņem" }
+  caption:
+    en: "The Accept / Reject buttons under the suggestion: WINGMAN proposes, the incident manager decides."
+    lv: "Pogas Pieņemt / Noraidīt zem ieteikuma: WINGMAN ierosina, incidentu vadītājs izlemj."
+
+- id: lv-inc-register-5-accepted
+  file: media/lv-inc-register-5-accepted.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [incident]
+  env: stage
+  lang: lv
+  sequence: { key: lv-inc-register, step: 5 }
+  width: 1447
+  height: 840
+  title: { en: "Accepted – record created", lv: "Pieņemts – ieraksts izveidots" }
+  caption:
+    en: "After accepting: 'Pieņemts – ierakstīts ierakstā' and the incident exists in the register."
+    lv: "Pēc pieņemšanas: 'Pieņemts – ierakstīts ierakstā', un incidents ir reģistrā."
+
+- id: lv-inc-list-new
+  file: media/lv-inc-list-new.jpg
+  type: image
+  area: incidents
+  action: false
+  entities: [incident, person]
+  env: stage
+  lang: lv
+  sequence: { key: lv-inc-register, step: 6 }
+  width: 1447
+  height: 840
+  title: { en: "The incident register with the new record", lv: "Incidentu reģistrs ar jauno ierakstu" }
+  caption:
+    en: "Four incidents, INCIDENT-29582 at the top, owner Juris Puce, created on the same day."
+    lv: "Četri incidenti, INCIDENT-29582 augšā, īpašnieks Juris Puce, izveidots tajā pašā dienā."
+
+- id: lv-inc-detail-new
+  file: media/lv-inc-detail-new.jpg
+  type: image
+  area: incidents
+  action: false
+  entities: [incident, asset]
+  env: stage
+  lang: lv
+  sequence: { key: lv-inc-register, step: 7 }
+  width: 1447
+  height: 840
+  title: { en: "The new incident record", lv: "Jaunais incidenta ieraksts" }
+  caption:
+    en: "INCIDENT-29582 'Izspiedējvīrusa uzbrukums LVRTC datu centra serverim – IS Lāčplēsis nepieejama': the description with the MK 397 assessment, mitigation recommendations, and the requisites still to be set (detection time, severity, notification decision)."
+    lv: "INCIDENT-29582 'Izspiedējvīrusa uzbrukums LVRTC datu centra serverim – IS Lāčplēsis nepieejama': apraksts ar MK 397 novērtējumu, mazināšanas ieteikumi un vēl aizpildāmie rekvizīti (uzzināšanas laiks, smagums, lēmums par paziņošanu)."
+
+- id: lv-early-warning-1-typed
+  file: media/lv-early-warning-1-typed.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [incident, document]
+  env: stage
+  lang: lv
+  sequence: { key: lv-early-warning, step: 1 }
+  width: 1447
+  height: 840
+  title: { en: "Asking for the CERT.LV early warning", lv: "Pieprasījums sagatavot agrīno brīdinājumu CERT.LV" }
+  caption:
+    en: "With the incident scoped, the ask in Latvian: prepare the early warning for CERT.LV per MK 397, fill the mandatory fields from the record and say what a person still has to add."
+    lv: "Ar incidentu tvērumā, pieprasījums latviski: sagatavot agrīno brīdinājumu CERT.LV atbilstoši MK 397, aizpildīt obligātos laukus no ieraksta un norādīt, kas vēl jāpapildina cilvēkam."
+
+- id: lv-early-warning-2-fields
+  file: media/lv-early-warning-2-fields.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [incident]
+  env: stage
+  lang: lv
+  sequence: { key: lv-early-warning, step: 2 }
+  width: 1447
+  height: 840
+  title: { en: "Mandatory fields the person must confirm", lv: "Obligātie lauki, kas jāapstiprina cilvēkam" }
+  caption:
+    en: "The Incident Management skill stops and lists what it cannot decide: the notification legal basis, the significance level with reasoning, personal data impact, the notification decision and the time of awareness."
+    lv: "Prasme 'Incident Management' apstājas un uzskaita, ko tā nevar izlemt: paziņošanas juridisko bāzi, nozīmīguma līmeni ar pamatojumu, personas datu apdraudējumu, paziņošanas lēmumu un informēšanas laiku."
+
+- id: lv-early-warning-3-drafts
+  file: media/lv-early-warning-3-drafts.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [incident, document]
+  env: stage
+  lang: lv
+  sequence: { key: lv-early-warning, step: 3 }
+  width: 1447
+  height: 840
+  title: { en: "Communication drafts and interim status", lv: "Komunikācijas melnraksti un starpposma statuss" }
+  caption:
+    en: "After the answers: the communication drafts (regulatory notification, citizens, data protection authority), the interim root-cause status and the lesson so far, each tied to the incident and the earlier INC-2025-0117."
+    lv: "Pēc atbildēm: komunikācijas melnraksti (normatīvais paziņojums, iedzīvotāji, Datu valsts inspekcija), starpposma sakņu cēloņa statuss un līdzšinējā mācība, katrs sasaistīts ar incidentu un agrāko INC-2025-0117."
+
+- id: lv-early-warning-4-tasks
+  file: media/lv-early-warning-4-tasks.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [incident, task]
+  env: stage
+  lang: lv
+  sequence: { key: lv-early-warning, step: 4 }
+  width: 1447
+  height: 840
+  title: { en: "Suggested follow-up tasks", lv: "Ierosinātie turpmākie uzdevumi" }
+  caption:
+    en: "Creation suggestions for remediation tasks (register the regulatory regime and the CERT.LV notification procedure, review the ransomware risk), each with description and Accept / Reject."
+    lv: "Izveides ieteikumi novēršanas uzdevumiem (reģistrēt regulatīvo režīmu un CERT.LV paziņošanas procedūru, pārvērtēt izspiedējvīrusa risku), katrs ar aprakstu un Pieņemt / Noraidīt."
+
+- id: lv-ctl-list
+  file: media/lv-ctl-list.jpg
+  type: image
+  area: controls
+  action: false
+  entities: [control, person]
+  env: stage
+  lang: lv
+  width: 1447
+  height: 840
+  title: { en: "The three controls of the demo institution", lv: "Demo iestādes trīs kontroles" }
+  caption:
+    en: "Incident management process, third-party ICT risk, backup storage: three controls, mostly without status and owner, which is what the self-assessment will find."
+    lv: "Incidentu pārvaldības process, trešo pušu IKT risks, rezerves kopiju glabāšana: trīs kontroles, lielākoties bez statusa un īpašnieka, ko pašvērtējums arī konstatēs."
+
+- id: lv-selfassess-1-typed
+  file: media/lv-selfassess-1-typed.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [requirement, control, evidence]
+  env: stage
+  lang: lv
+  sequence: { key: lv-selfassess, step: 1 }
+  width: 1447
+  height: 840
+  title: { en: "Asking for the MK 397 self-assessment", lv: "Pieprasījums sagatavot MK 397 pašvērtējumu" }
+  caption:
+    en: "The ask in Latvian: draft the cybersecurity self-assessment report on MK 397, per requirement group the controls, their status and evidence, the proposed fulfilment level with reasoning, and the gaps to turn into tasks."
+    lv: "Pieprasījums latviski: sagatavot kiberdrošības pašvērtējuma ziņojuma projektu par MK 397, katrai prasību grupai kontroles, to statusu un pierādījumus, ierosināto izpildes līmeni ar pamatojumu un uzdevumos pārvēršamās nepilnības."
+
+- id: lv-selfassess-2-pick
+  file: media/lv-selfassess-2-pick.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [requirement]
+  env: stage
+  lang: lv
+  sequence: { key: lv-selfassess, step: 2 }
+  width: 1447
+  height: 840
+  title: { en: "Compliance Review asks where to start", lv: "Compliance Review jautā, ar ko sākt" }
+  caption:
+    en: "The skill works one requirement at a time and lists the MK 397 requirements it found, from the cybersecurity manager to the NKDC status notification."
+    lv: "Prasme strādā pa vienai prasībai un uzskaita atrastās MK 397 prasības, no kiberdrošības pārvaldnieka līdz statusa paziņojumam NKDC."
+
+- id: lv-selfassess-3-result
+  file: media/lv-selfassess-3-result.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [requirement, control, conclusion]
+  env: stage
+  lang: lv
+  sequence: { key: lv-selfassess, step: 3 }
+  width: 1447
+  height: 840
+  title: { en: "Compliance conclusion per requirement", lv: "Atbilstības secinājums katrai prasībai" }
+  caption:
+    en: "For REQ-9408 'Prasības kiberdrošības pārvaldniekam' (MK 397 clause 3.1.11): compliance state Non-Compliant, all ten duties without a control, document or task, and an action plan starting with appointing the manager."
+    lv: "Prasībai REQ-9408 'Prasības kiberdrošības pārvaldniekam' (MK 397 3.1.11): atbilstības stāvoklis Non-Compliant, visi desmit pienākumi bez kontroles, dokumenta vai uzdevuma, un rīcības plāns, kas sākas ar pārvaldnieka nozīmēšanu."
+
+- id: lv-selfassess-4-task
+  file: media/lv-selfassess-4-task.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [requirement, task]
+  env: stage
+  lang: lv
+  sequence: { key: lv-selfassess, step: 4 }
+  width: 1447
+  height: 840
+  title: { en: "Gaps become tasks", lv: "Nepilnības kļūst par uzdevumiem" }
+  caption:
+    en: "The creation suggestion for the task 'Nozīmēt kiberdrošības pārvaldnieku un izdot parakstītu iecelšanas rīkojumu MK 397 p. 3.1.11 izpildei', linked to the requirement, with acceptance criteria and Accept / Reject."
+    lv: "Izveides ieteikums uzdevumam 'Nozīmēt kiberdrošības pārvaldnieku un izdot parakstītu iecelšanas rīkojumu MK 397 p. 3.1.11 izpildei', piesaistīts prasībai, ar pieņemšanas kritērijiem un Pieņemt / Noraidīt."
+
+- id: lv-plans
+  file: media/lv-plans.jpg
+  type: image
+  area: plans
+  action: false
+  entities: [plan, task]
+  env: stage
+  lang: lv
+  width: 1447
+  height: 840
+  title: { en: "The 2026 cyber-risk management plan", lv: "Kiberrisku pārvaldības plāns 2026" }
+  caption:
+    en: "One plan in draft with its tasks and progress; 'Piedāvāt plānu' asks WINGMAN to draft one."
+    lv: "Viens plāns melnrakstā ar uzdevumiem un progresu; 'Piedāvāt plānu' lūdz WINGMAN to sagatavot."
+
+- id: lv-tasks
+  file: media/lv-tasks.jpg
+  type: image
+  area: tasks
+  action: false
+  entities: [task, person]
+  env: stage
+  lang: lv
+  width: 1447
+  height: 840
+  title: { en: "My tasks in Latvian", lv: "Mani uzdevumi latviski" }
+  caption:
+    en: "Tasks filtered to one person with the quick views for this week, this month, overdue and all."
+    lv: "Uzdevumi, filtrēti vienai personai, ar ātrajiem skatiem: šonedēļ, šomēnes, nokavētie un visi."
+
+
+# ---------------------------------------------------------------- ISO 27001 ISMS captures (stage, 2 November 2026)
+# lv-isms-*: tenant "Valsts iestāde A", Latvian UI. en-isms-*: tenant "PeakDefence OU", English UI. Demo data.
+# Taken for the ISO 27001 ISMS videos (Plans and Tasks). Sizes vary with the browser window.
+- id: lv-isms-plan-1-ask
+  file: media/lv-isms-plan-1-ask.jpg
+  type: image
+  area: plans
+  action: true
+  entities: [plan]
+  env: stage
+  lang: lv
+  sequence: { key: lv-isms-plan, step: 1 }
+  width: 1447
+  height: 840
+  title: { en: "Asking Wingman for the annual ISMS plan", lv: "Pieprasījums Wingman sagatavot ISMS gada plānu" }
+  caption:
+    en: "In a new plan, the ask in Latvian: turn it into the ISO/IEC 27001:2022 annual plan with asset, access, supplier, policy and risk reviews, the internal audit and the management review, assigned to record owners and spread evenly over the year."
+    lv: "Jaunā plānā pieprasījums latviski: pārvērst to par ISO/IEC 27001:2022 gada plānu ar aktīvu, piekļuvju, piegādātāju, politiku un risku pārskatīšanām, iekšējo auditu un vadības pārskatu, piešķirot ierakstu īpašniekiem un vienmērīgi sadalot pa gadu."
+
+- id: lv-isms-plan-2-instruction
+  file: media/lv-isms-plan-2-instruction.jpg
+  type: image
+  area: plans
+  action: true
+  entities: [plan]
+  env: stage
+  lang: lv
+  sequence: { key: lv-isms-plan, step: 2 }
+  width: 1447
+  height: 840
+  title: { en: "Proposed plan instruction with ISO clauses", lv: "Ierosinātā plāna instrukcija ar ISO punktiem" }
+  caption:
+    en: "Wingman proposes the instruction text: each recurring activity with its cadence and the ISO 27001 clause or Annex A control behind it."
+    lv: "Wingman piedāvā instrukcijas tekstu: katra regulārā aktivitāte ar biežumu un ISO 27001 punktu vai A pielikuma kontroli, uz ko tā balstās."
+
+- id: lv-isms-plan-3-schedule
+  file: media/lv-isms-plan-3-schedule.jpg
+  type: image
+  area: plans
+  action: true
+  entities: [plan, task]
+  env: stage
+  lang: lv
+  sequence: { key: lv-isms-plan, step: 3 }
+  width: 1447
+  height: 840
+  title: { en: "Month-by-month schedule for 2027", lv: "Grafiks pa mēnešiem 2027. gadam" }
+  caption:
+    en: "The proposed schedule spreads the reviews across the months so they do not land in the same week; the internal audit in September feeds the December management review."
+    lv: "Piedāvātais grafiks izkārto pārskatīšanas pa mēnešiem, lai tās nesakristu vienā nedēļā; septembra iekšējā audita rezultāti tiek izmantoti decembra vadības pārskatā."
+
+- id: lv-isms-plan-4-config
+  file: media/lv-isms-plan-4-config.jpg
+  type: image
+  area: plans
+  action: false
+  entities: [plan]
+  env: stage
+  lang: lv
+  sequence: { key: lv-isms-plan, step: 4 }
+  width: 1447
+  height: 840
+  title: { en: "The plan configuration", lv: "Plāna konfigurācija" }
+  caption:
+    en: "PLN-29906 'ISMS gada plāns 2027' with the instruction saved: cadence per activity and the rule that tasks go to the record owner, spread evenly."
+    lv: "PLN-29906 'ISMS gada plāns 2027' ar saglabātu instrukciju: biežums katrai aktivitātei un noteikums, ka uzdevumi tiek piešķirti ieraksta īpašniekam un sadalīti vienmērīgi."
+
+- id: lv-isms-plan-5-activities
+  file: media/lv-isms-plan-5-activities.jpg
+  type: image
+  area: plans
+  action: false
+  entities: [plan, risk, asset, document]
+  env: stage
+  lang: lv
+  sequence: { key: lv-isms-plan, step: 5 }
+  width: 1447
+  height: 840
+  title: { en: "Nine active activities with cadence", lv: "Deviņas aktīvas aktivitātes ar biežumu" }
+  caption:
+    en: "Management review, internal audit, supplier and access reviews, policy and procedure review, asset review, risk procedure review and risk reviews by level, each with target, cadence and generation mode."
+    lv: "Vadības pārskats, iekšējais audits, piegādātāju un piekļuves tiesību pārskatīšana, politiku un procedūru pārskatīšana, aktīvu pārskatīšana, risku procedūras pārskatīšana un risku pārskatīšana pēc līmeņa, katrai mērķis, biežums un ģenerēšanas veids."
+
+- id: lv-isms-plan-6-tasks
+  file: media/lv-isms-plan-6-tasks.jpg
+  type: image
+  area: tasks
+  action: false
+  entities: [plan, task, person]
+  env: stage
+  lang: lv
+  sequence: { key: lv-isms-plan, step: 6 }
+  width: 1447
+  height: 840
+  title: { en: "Generated tasks with owners and due dates", lv: "Ģenerētie uzdevumi ar izpildītājiem un termiņiem" }
+  caption:
+    en: "The plan has generated 16 tasks from December 2026 to November 2027, each assigned to the owner of the risk, asset or document it reviews."
+    lv: "Plāns ir ģenerējis 16 uzdevumus no 2026. gada decembra līdz 2027. gada novembrim, katrs piešķirts pārskatāmā riska, aktīva vai dokumenta īpašniekam."
+
+- id: lv-isms-review-1-card
+  file: media/lv-isms-review-1-card.jpg
+  type: image
+  area: tasks
+  action: false
+  entities: [task, risk]
+  env: stage
+  lang: lv
+  sequence: { key: lv-isms-review, step: 1 }
+  width: 1447
+  height: 840
+  title: { en: "A risk review task with the prepared review", lv: "Riska pārskatīšanas uzdevums ar sagatavotu pārskatu" }
+  caption:
+    en: "TSK-29980 'Riska pārskats: Piegādātāja atkarība un vendor lock-in (RSK-406)': the review card shows what changed and the checklist from the plan."
+    lv: "TSK-29980 'Riska pārskats: Piegādātāja atkarība un vendor lock-in (RSK-406)': pārskata karte rāda, kas mainījies, un plāna kontrolsarakstu."
+
+- id: lv-isms-review-2-skill
+  file: media/lv-isms-review-2-skill.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [task, risk]
+  env: stage
+  lang: lv
+  sequence: { key: lv-isms-review, step: 2 }
+  width: 1447
+  height: 840
+  title: { en: "Ask Wingman runs the Risk Review skill", lv: "Ask Wingman palaiž prasmi 'Risk Review'" }
+  caption:
+    en: "Asked in Latvian to help complete the review, Wingman runs the Risk Review steps against the risk and its links."
+    lv: "Pēc lūguma latviski palīdzēt pabeigt pārskatu Wingman izpilda Risk Review soļus pret risku un tā saitēm."
+
+- id: lv-isms-review-3-findings
+  file: media/lv-isms-review-3-findings.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [task, risk]
+  env: stage
+  lang: lv
+  sequence: { key: lv-isms-review, step: 3 }
+  width: 1447
+  height: 840
+  title: { en: "Review findings in Latvian", lv: "Pārskata secinājumi latviski" }
+  caption:
+    en: "The answer: what still holds, what is missing and what to decide, with links to the risk, task and plan."
+    lv: "Atbilde: kas joprojām ir spēkā, kā trūkst un kas jāizlemj, ar saitēm uz risku, uzdevumu un plānu."
+
+- id: lv-isms-review-4-done
+  file: media/lv-isms-review-4-done.jpg
+  type: image
+  area: tasks
+  action: false
+  entities: [task]
+  env: stage
+  lang: lv
+  sequence: { key: lv-isms-review, step: 4 }
+  width: 1482
+  height: 812
+  title: { en: "Task completed", lv: "Uzdevums pabeigts" }
+  caption:
+    en: "The task status set to 'Pabeigts' after the review: the completed task is the evidence, with date and owner."
+    lv: "Uzdevuma statuss pēc pārskatīšanas ir 'Pabeigts': pabeigtais uzdevums ir pierādījums ar datumu un atbildīgo."
+
+- id: lv-isms-a59-1-ask
+  file: media/lv-isms-a59-1-ask.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [control, requirement]
+  env: stage
+  lang: lv
+  sequence: { key: lv-isms-a59, step: 1 }
+  width: 1482
+  height: 812
+  title: { en: "Asking how to implement ISO 27001 A.5.9", lv: "Jautājums, kā ieviest ISO 27001 A.5.9" }
+  caption:
+    en: "On the controls list, asked in Latvian how to implement Annex A 5.9 (inventory of information and other associated assets), who owns it and what evidence is needed."
+    lv: "Kontroļu sarakstā latviski uzdots jautājums, kā ieviest A pielikuma 5.9 (informācijas un ar to saistīto aktīvu uzskaite), kam tā pieder un kādi pierādījumi vajadzīgi."
+
+- id: lv-isms-a59-2-answer
+  file: media/lv-isms-a59-2-answer.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [control, requirement, asset]
+  env: stage
+  lang: lv
+  sequence: { key: lv-isms-a59, step: 2 }
+  width: 1482
+  height: 812
+  title: { en: "What the control does and who owns it", lv: "Ko kontrole dara un kam tā pieder" }
+  caption:
+    en: "The answer starts from what the tenant already has: the asset register and the related policy, then what the control does and who should own it."
+    lv: "Atbilde sākas ar to, kas tenantā jau ir: aktīvu reģistrs un saistītā politika, tad ko kontrole dara un kam tai jāpieder."
+
+- id: lv-isms-a59-3-steps
+  file: media/lv-isms-a59-3-steps.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [control, asset, task]
+  env: stage
+  lang: lv
+  sequence: { key: lv-isms-a59, step: 3 }
+  width: 1482
+  height: 812
+  title: { en: "Gaps and recommended steps", lv: "Nepilnības un ieteicamie soļi" }
+  caption:
+    en: "Gaps found in the current asset records and five recommended steps, with an offer to turn them into suggestions."
+    lv: "Pašreizējos aktīvu ierakstos atrastās nepilnības un pieci ieteicamie soļi, ar piedāvājumu tos pārvērst ieteikumos."
+
+- id: lv-isms-risk-review-brief
+  file: media/lv-isms-risk-review-brief.jpg
+  type: image
+  area: risks
+  action: false
+  entities: [risk, asset, control]
+  env: stage
+  lang: lv
+  width: 1568
+  height: 765
+  title: { en: "Full review brief of a risk", lv: "Riska pilnais pārskata kopsavilkums" }
+  caption:
+    en: "RSK-406 with the review card expanded: current state, connections to assets and controls, and the decision question for the owner."
+    lv: "RSK-406 ar izvērstu pārskata karti: pašreizējais stāvoklis, saites uz aktīviem un kontrolēm un lēmuma jautājums īpašniekam."
+
+- id: en-isms-plans
+  file: media/en-isms-plans.jpg
+  type: image
+  area: plans
+  action: false
+  entities: [plan]
+  env: stage
+  lang: en
+  width: 1568
+  height: 765
+  title: { en: "Plans list", lv: "Plānu saraksts" }
+  caption:
+    en: "Twelve plans in PeakDefence OU, among them 'Regular ISMS core activities'; 'Propose a plan' asks Wingman to draft one."
+    lv: "Divpadsmit plāni PeakDefence OU, starp tiem 'Regular ISMS core activities'; 'Propose a plan' lūdz Wingman sagatavot plānu."
+
+- id: en-isms-plan-tasks
+  file: media/en-isms-plan-tasks.jpg
+  type: image
+  area: plans
+  action: false
+  entities: [plan, task, person]
+  env: stage
+  lang: en
+  sequence: { key: en-isms-plan, step: 1 }
+  width: 1568
+  height: 765
+  title: { en: "ISMS core plan: 38 tasks with owners and dates", lv: "ISMS pamatplāns: 38 uzdevumi ar īpašniekiem un termiņiem" }
+  caption:
+    en: "PLN-6855 generated tasks for document reviews, risk reviews, the internal audit and the management review, each with an assignee and due date."
+    lv: "PLN-6855 ģenerētie uzdevumi dokumentu un risku pārskatīšanai, iekšējam auditam un vadības pārskatam, katram izpildītājs un termiņš."
+
+- id: en-isms-plan-activities
+  file: media/en-isms-plan-activities.jpg
+  type: image
+  area: plans
+  action: false
+  entities: [plan, risk, audit, document]
+  env: stage
+  lang: en
+  sequence: { key: en-isms-plan, step: 2 }
+  width: 1568
+  height: 765
+  title: { en: "Activities with target and cadence", lv: "Aktivitātes ar mērķi un biežumu" }
+  caption:
+    en: "Six active activities: high, medium and low risk reviews at different cadences, the annual internal audit, the annual policy review and the semi-annual management review."
+    lv: "Sešas aktīvas aktivitātes: augsta, vidēja un zema līmeņa risku pārskatīšana ar dažādu biežumu, ikgadējais iekšējais audits, ikgadējā politiku pārskatīšana un pusgada vadības pārskats."
+
+- id: en-isms-plan-config
+  file: media/en-isms-plan-config.jpg
+  type: image
+  area: plans
+  action: false
+  entities: [plan]
+  env: stage
+  lang: en
+  sequence: { key: en-isms-plan, step: 3 }
+  width: 1568
+  height: 765
+  title: { en: "The plan instruction", lv: "Plāna instrukcija" }
+  caption:
+    en: "The configuration instruction that covers the regular core activities expected by ISO 27001:2022: risk review, internal audit, document review and management review."
+    lv: "Konfigurācijas instrukcija, kas aptver ISO 27001:2022 sagaidītās regulārās pamataktivitātes: risku pārskatīšanu, iekšējo auditu, dokumentu pārskatīšanu un vadības pārskatu."
+
+- id: en-isms-my-tasks
+  file: media/en-isms-my-tasks.jpg
+  type: image
+  area: tasks
+  action: false
+  entities: [task, person]
+  env: stage
+  lang: en
+  width: 1568
+  height: 765
+  title: { en: "My tasks with recurring reviews", lv: "Mani uzdevumi ar regulārām pārskatīšanām" }
+  caption:
+    en: "The 'My tasks' quick view: recurring review tasks generated by plans, sorted by due date, next to the overdue and this-week views."
+    lv: "Ātrais skats 'Mani uzdevumi': plānu ģenerēti regulārie pārskatīšanas uzdevumi, sakārtoti pēc termiņa, blakus nokavēto un šīs nedēļas skatiem."
+
+- id: en-isms-review-1-card
+  file: media/en-isms-review-1-card.jpg
+  type: image
+  area: tasks
+  action: false
+  entities: [task, risk]
+  env: stage
+  lang: en
+  sequence: { key: en-isms-review, step: 1 }
+  width: 1568
+  height: 765
+  title: { en: "A scheduled risk review with the prepared brief", lv: "Plānots riska pārskats ar sagatavotu kopsavilkumu" }
+  caption:
+    en: "TSK-29690 'Scheduled review: Personal data without processor controls (RSK-26138)': what changed since the risk was created and the question 'Does this risk still stand as written?'."
+    lv: "TSK-29690 'Scheduled review: Personal data without processor controls (RSK-26138)': kas mainījies kopš riska izveides un jautājums 'Vai risks joprojām ir spēkā, kā aprakstīts?'."
+
+- id: en-isms-review-2-skill
+  file: media/en-isms-review-2-skill.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [task, risk]
+  env: stage
+  lang: en
+  sequence: { key: en-isms-review, step: 2 }
+  width: 1568
+  height: 765
+  title: { en: "Ask Wingman runs the Risk Review skill", lv: "Ask Wingman palaiž prasmi 'Risk Review'" }
+  caption:
+    en: "Asked to help complete the review, Wingman identifies the risk, fetches its details and assesses score, controls and links step by step."
+    lv: "Pēc lūguma palīdzēt pabeigt pārskatu Wingman identificē risku, iegūst tā datus un soli pa solim izvērtē vērtējumu, kontroles un saites."
+
+- id: en-isms-review-3-findings
+  file: media/en-isms-review-3-findings.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [task, risk, control]
+  env: stage
+  lang: en
+  sequence: { key: en-isms-review, step: 3 }
+  width: 1568
+  height: 765
+  title: { en: "Review findings", lv: "Pārskata secinājumi" }
+  caption:
+    en: "Findings: an invalid impact value, no linked controls, a missed audit finding and three controls the risk needs that do not exist yet."
+    lv: "Secinājumi: nederīga ietekmes vērtība, nav piesaistītu kontroļu, palaists garām audita konstatējums un trīs vajadzīgas kontroles, kuru vēl nav."
+
+- id: en-isms-review-4-plan
+  file: media/en-isms-review-4-plan.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [task, risk]
+  env: stage
+  lang: en
+  sequence: { key: en-isms-review, step: 4 }
+  width: 1568
+  height: 765
+  title: { en: "Action plan for the risk", lv: "Rīcības plāns riskam" }
+  caption:
+    en: "The action plan with immediate steps, owner and expected effect on the rating."
+    lv: "Rīcības plāns ar tūlītējiem soļiem, atbildīgo un sagaidāmo ietekmi uz vērtējumu."
+
+- id: en-isms-review-5-complete
+  file: media/en-isms-review-5-complete.jpg
+  type: image
+  area: tasks
+  action: true
+  entities: [task, risk]
+  env: stage
+  lang: en
+  sequence: { key: en-isms-review, step: 5 }
+  width: 1568
+  height: 765
+  title: { en: "Review completed, changes suggested", lv: "Pārskats pabeigts, ierosinātas izmaiņas" }
+  caption:
+    en: "After 'Confirm & complete': the task is Done, the review is completed with today's date and two suggested changes (status, impact) wait for Accept or Skip."
+    lv: "Pēc 'Confirm & complete': uzdevums ir Done, pārskats pabeigts ar šodienas datumu, un divas ierosinātās izmaiņas (statuss, ietekme) gaida Accept vai Skip."
+
+- id: en-isms-review-6-accepted
+  file: media/en-isms-review-6-accepted.jpg
+  type: image
+  area: tasks
+  action: true
+  entities: [task, risk]
+  env: stage
+  lang: en
+  sequence: { key: en-isms-review, step: 6 }
+  width: 1568
+  height: 765
+  title: { en: "The owner accepts a suggested change", lv: "Īpašnieks pieņem ierosināto izmaiņu" }
+  caption:
+    en: "The impact change 0 → 4 accepted; the status change left for the owner to decide."
+    lv: "Ietekmes izmaiņa 0 → 4 pieņemta; statusa izmaiņa atstāta īpašnieka lēmumam."
+
+- id: en-isms-brief
+  file: media/en-isms-brief.jpg
+  type: image
+  area: brief
+  action: false
+  entities: [risk, incident, asset, control, task, plan]
+  env: stage
+  lang: en
+  width: 1568
+  height: 765
+  title: { en: "The Brief of PeakDefence OU", lv: "PeakDefence OU pārskats" }
+  caption:
+    en: "State of the programme: where risk concentrates, coverage and control, and the watch list with open incidents."
+    lv: "Programmas stāvoklis: kur koncentrējas risks, pārklājums un kontrole, un uzraugāmo saraksts ar atvērtajiem incidentiem."
+
+- id: en-isms-risk-list
+  file: media/en-isms-risk-list.jpg
+  type: image
+  area: risks
+  action: false
+  entities: [risk, person]
+  env: stage
+  lang: en
+  width: 1568
+  height: 765
+  title: { en: "My risks with owner and severity", lv: "Mani riski ar īpašnieku un smagumu" }
+  caption:
+    en: "Risks filtered to one owner, with severity chips and score."
+    lv: "Riski, filtrēti vienam īpašniekam, ar smaguma zīmēm un vērtējumu."
+
+- id: en-isms-risk-matrix
+  file: media/en-isms-risk-matrix.jpg
+  type: image
+  area: risks
+  action: false
+  entities: [risk]
+  env: stage
+  lang: en
+  width: 1568
+  height: 765
+  title: { en: "Risk matrix", lv: "Risku matrica" }
+  caption:
+    en: "Impact × likelihood matrix next to the risk list."
+    lv: "Ietekmes × varbūtības matrica blakus risku sarakstam."
+
+- id: en-isms-assets
+  file: media/en-isms-assets.jpg
+  type: image
+  area: assets
+  action: false
+  entities: [asset, person]
+  env: stage
+  lang: en
+  width: 1568
+  height: 765
+  title: { en: "Asset register", lv: "Aktīvu reģistrs" }
+  caption:
+    en: "Seventy-six assets with business and technical owners, type and status."
+    lv: "Septiņdesmit seši aktīvi ar biznesa un tehniskajiem īpašniekiem, tipu un statusu."
+
+- id: en-isms-graph
+  file: media/en-isms-graph.jpg
+  type: image
+  area: graph
+  action: false
+  entities: [risk, asset, control, requirement, task, plan]
+  env: stage
+  lang: en
+  width: 1568
+  height: 765
+  title: { en: "The graph: 261 nodes, 447 edges", lv: "Grafs: 261 mezgls, 447 šķautnes" }
+  caption:
+    en: "Clustered layout from all risks, two hops: risks, assets, controls and tasks as linked records, with plans among the most connected nodes."
+    lv: "Klasterizēts izkārtojums no visiem riskiem divu soļu dziļumā: riski, aktīvi, kontroles un uzdevumi kā sasaistīti ieraksti; plāni starp visvairāk saistītajiem mezgliem."
+
+- id: en-isms-a59-req
+  file: media/en-isms-a59-req.jpg
+  type: image
+  area: requirements
+  action: false
+  entities: [requirement]
+  env: stage
+  lang: en
+  sequence: { key: en-isms-a59, step: 1 }
+  width: 1568
+  height: 765
+  title: { en: "ISO 27001 Annex A 5.9 as a record", lv: "ISO 27001 A pielikuma 5.9 kā ieraksts" }
+  caption:
+    en: "REQ-1095 'Inventory of information and other associated assets', source ISO/IEC 27001:2022 Annex A, clause A.5.9."
+    lv: "REQ-1095 'Inventory of information and other associated assets', avots ISO/IEC 27001:2022 A pielikums, punkts A.5.9."
+
+- id: en-isms-a59-evidence
+  file: media/en-isms-a59-evidence.jpg
+  type: image
+  area: ask
+  action: true
+  entities: [requirement, evidence]
+  env: stage
+  lang: en
+  sequence: { key: en-isms-a59, step: 2 }
+  width: 1568
+  height: 765
+  title: { en: "Audit Evidence Prep for A.5.9", lv: "Audita pierādījumu sagatavošana A.5.9" }
+  caption:
+    en: "The Audit Evidence Prep skill builds the evidence log: what to collect, where to get it and what the auditor will verify."
+    lv: "Prasme Audit Evidence Prep sagatavo pierādījumu žurnālu: ko savākt, kur to iegūt un ko auditors pārbaudīs."
+
