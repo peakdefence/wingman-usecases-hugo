@@ -70,4 +70,4 @@ Jūs nonākat atpakaļ Claude un redzat paziņojumu **Connected**. WINGMAN tagad
 - **Noņemt savienotāju.** Pie WINGMAN noklikšķiniet uz **⋯** un izvēlieties **Remove**.
 - **Nav izvēles "Add custom connector".** Jūsu Claude darba vidē var būt ierobežots, kas drīkst pievienot savienotājus. Lūdziet savam Claude administratoram to pievienot ar augstāk norādīto adresi.
 
-Ekrānuzņēmumi ir no claude.ai pārlūkprogrammā. Tajos redzamais savienotāja nosaukums, darba vide un konts ir piemēri. Ko asistents var darīt pēc savienošanas, aprakstīts lapā [Darbojas ar jūsu MI asistentu]({{< relref "ai-assistants" >}}).
+Ekrānuzņēmumi ir no claude.ai pārlūkprogrammā. Tajos redzamais savienotāja nosaukums, darba vide un konts ir piemēri. Ko asistents var darīt pēc savienošanas, aprakstīts lapā [Darbojas ar jūsu MI asistentu]({{< relref "ai-assistants" >}}), bet kā to lūgt, lapā [Darbs WINGMAN no Claude]({{< relref "work-with-claude" >}}).

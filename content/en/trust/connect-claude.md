@@ -70,4 +70,4 @@ You are sent back to Claude and see a **Connected** message. WINGMAN is now list
 - **Remove the connector.** Click **⋯** next to WINGMAN and choose **Remove**.
 - **No "Add custom connector".** Your Claude workspace may limit who can add connectors. Ask your Claude administrator to add it with the address above.
 
-The screenshots are from claude.ai in a browser. The connector name, workspace and account shown are examples. What the assistant can do once connected is described in [Works with your AI assistant]({{< relref "ai-assistants" >}}).
+The screenshots are from claude.ai in a browser. The connector name, workspace and account shown are examples. What the assistant can do once connected is described in [Works with your AI assistant]({{< relref "ai-assistants" >}}), and how to ask for it in [Working in WINGMAN from Claude]({{< relref "work-with-claude" >}}).
