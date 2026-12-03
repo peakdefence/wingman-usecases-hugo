@@ -10,12 +10,27 @@ use_cases: [new-requirements, risk-identification]
 
 Šī lapa seko vienam īstam ieviešanas prasmes izpildījumam Novent vajadzībām WINGMAN projektā: no tukša projekta ar importētu ISO/IEC 27001:2022 līdz ceļvedim ar atbildīgajiem un termiņiem. Atbildes sniegtas Novent vārdā; ieraksti, skaitļi un identifikatori ir tie, kas izpildījumā radās.
 
+## Astoņi posmi īsumā
+
+{{< stages label="Prasmes astoņi posmi" >}}
+0 | Savienojums | Plāns un viens uzdevums katram posmam | 0-posms-savienojums
+1 | Konteksts | Konteksts 12 sadaļās, 12 aktīvi ar īpašniekiem | 1-posms-organizācijas-konteksts
+2 | Prasības | 138 prasības apstiprinātas tvērumā | 2-posms-prasības
+3 | Esošie dokumenti | Lēmumi par 3 neformāliem dokumentiem, sašķiroti 24 vietturi | 3-posms-esošie-dokumenti
+4 | Dokumenti | Saskaņoti 9 dokumenti, 6 uzrakstīti kā melnraksti | 4-posms-dokumenti
+5 | Risku darbnīca | 10 riski, 6 virs apetītes, par katru pieņemts lēmums | 5-posms-risku-darbnīca
+6 | Kontroles | 29 kontroles, pārklājuma pārskats, Piemērojamības paziņojums | 6-posms-kontroles
+7 | Ceļvedis | 15 uzdevumi ar termiņiem, 8 periodiski plāni | 7-posms-ceļvedis-un-ikdienas-darbs
+{{< /stages >}}
+
+Katrs posms balstās uz iepriekšējā posma ierakstiem, un katrs beidzas ar pārbaudi, pirms to noslēdz.
+
 ## Kas nepieciešams
 
 - WINGMAN projekts, kurā ietvars importēts kā prasības. Šeit: ISO/IEC 27001:2022, 138 prasību ieraksti (4.–10. punkts un 93 A pielikuma kontroles ar virsrakstiem).
 - Claude Code ar prasmi `wingman-isms-implementation` un WINGMAN savienotāju.
 
-Atarhivējiet prasmi prasmju mapē, pievienojiet savienotāju un pierakstieties:
+Lejupielādējiet prasmi lapā [Noderīgi bezmaksas resursi]({{< relref "/free-resources" >}}), atarhivējiet to prasmju mapē, pievienojiet savienotāju un pierakstieties:
 
 ```bash
 unzip wingman-isms-implementation.zip -d ~/.claude/skills/

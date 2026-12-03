@@ -10,12 +10,27 @@ use_cases: [new-requirements, risk-identification]
 
 This page follows one real run of the implementation skill for Novent in a WINGMAN project, from an empty project with ISO/IEC 27001:2022 imported to a roadmap with owners and dates. The answers were given in Novent's name; the records, counts and identifiers are the ones the run produced.
 
+## The eight stages at a glance
+
+{{< stages label="The eight stages of the skill" >}}
+0 | Connect | Plan and one task per stage | stage-0-connect
+1 | Context | 12-section context, 12 assets with owners | stage-1-organisational-context
+2 | Requirements | 138 requirements confirmed in scope | stage-2-requirements
+3 | Existing documents | 3 informal documents decided, 24 placeholders sorted | stage-3-existing-documents
+4 | Documents | 9 documents agreed, 6 written as drafts | stage-4-documents
+5 | Risk workshop | 10 risks, 6 above appetite, each with a decision | stage-5-risk-workshop
+6 | Controls | 29 controls, coverage report, Statement of Applicability | stage-6-controls
+7 | Roadmap | 15 dated tasks, 8 recurring plans | stage-7-roadmap-and-operations
+{{< /stages >}}
+
+Each stage builds on the records of the one before it, and each ends with a check before it is closed.
+
 ## What you need
 
 - A WINGMAN project with the framework imported as requirements. Here: ISO/IEC 27001:2022, 138 requirement records (clauses 4 to 10 and the 93 Annex A controls, with their headings).
 - Claude Code, with the `wingman-isms-implementation` skill and the WINGMAN connector.
 
-Unzip the skill into your skills folder, add the connector and sign in:
+Download the skill from [Useful free resources]({{< relref "/free-resources" >}}), unzip it into your skills folder, add the connector and sign in:
 
 ```bash
 unzip wingman-isms-implementation.zip -d ~/.claude/skills/

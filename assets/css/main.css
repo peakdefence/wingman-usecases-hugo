@@ -418,3 +418,18 @@ h1.forq { font-size: clamp(1.8rem, 3.6vw, 2.7rem); max-width: 22ch }
 .prose.trust ol { margin: 0; padding-left: 1.3em; display: flex; flex-direction: column; gap: 8px }
 .prose.trust pre { margin: 0; padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow-x: auto; user-select: all }
 .prose.trust code { font-size: .92em; overflow-wrap: anywhere }
+/* Stage overview: numbered cards in reading order, joined by a line, each linking to its section. */
+.stages { margin: 8px 0 4px }
+.stages ol, .prose .stages ol, .sample .prose .stages ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px }
+.stages li { margin: 0; display: flex }
+.stages a, .stages li > span { flex: 1; display: flex; flex-direction: column; gap: 4px; padding: 14px 14px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; text-decoration: none; color: var(--ink); position: relative }
+.stages a:hover, .stages a:focus-visible { border-color: var(--accent) }
+.stages .n { width: 32px; height: 32px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; font-family: var(--f-display); font-weight: 600; font-variant-numeric: tabular-nums; margin-bottom: 4px }
+.stages strong { font-family: var(--f-display); font-weight: 600; font-size: 1rem; line-height: 1.25 }
+.stages small { color: var(--ink-2); font-size: .86rem; line-height: 1.4 }
+.stages li:not(:last-child) a::after, .stages li:not(:last-child) > span::after { content: ""; position: absolute; top: 30px; right: -13px; width: 12px; border-top: 2px solid var(--line) }
+@media (min-width: 901px) { .stages li:nth-child(4n) a::after, .stages li:nth-child(4n) > span::after { display: none } }
+@media (max-width: 900px) { .stages ol, .prose .stages ol, .sample .prose .stages ol { grid-template-columns: repeat(2, minmax(0, 1fr)) } .stages li:nth-child(2n) a::after, .stages li:nth-child(2n) > span::after { display: none } }
+@media (max-width: 480px) { .stages ol, .prose .stages ol, .sample .prose .stages ol { grid-template-columns: minmax(0, 1fr) } .stages li a::after, .stages li > span::after { display: none } }
+.sample .prose pre { overflow-x: auto; max-width: 100% }
+@media (max-width: 760px) { .sample .prose table { display: block; overflow-x: auto; max-width: 100% } .sample .prose td code { overflow-wrap: anywhere } }
