@@ -15,7 +15,7 @@ use_cases: [new-requirements, risk-identification]
 - WINGMAN projekts, kurā ietvars importēts kā prasības. Šeit: ISO/IEC 27001:2022, 138 prasību ieraksti (4.–10. punkts un 93 A pielikuma kontroles ar virsrakstiem).
 - Claude Code ar prasmi `wingman-isms-implementation` un WINGMAN savienotāju.
 
-Atarhivējiet prasmi prasmju mapē, pievienojiet savienotāju un pierakstieties:
+Lejupielādējiet prasmi lapā [Noderīgi bezmaksas resursi]({{< relref "/free-resources" >}}), atarhivējiet to prasmju mapē, pievienojiet savienotāju un pierakstieties:
 
 ```bash
 unzip wingman-isms-implementation.zip -d ~/.claude/skills/

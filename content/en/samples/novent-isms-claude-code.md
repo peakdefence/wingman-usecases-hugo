@@ -15,7 +15,7 @@ This page follows one real run of the implementation skill for Novent in a WINGM
 - A WINGMAN project with the framework imported as requirements. Here: ISO/IEC 27001:2022, 138 requirement records (clauses 4 to 10 and the 93 Annex A controls, with their headings).
 - Claude Code, with the `wingman-isms-implementation` skill and the WINGMAN connector.
 
-Unzip the skill into your skills folder, add the connector and sign in:
+Download the skill from [Useful free resources]({{< relref "/free-resources" >}}), unzip it into your skills folder, add the connector and sign in:
 
 ```bash
 unzip wingman-isms-implementation.zip -d ~/.claude/skills/
