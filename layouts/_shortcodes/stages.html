@@ -1,0 +1,15 @@
+{{- /* A numbered stage overview. Usage: {{< stages label="..." >}} one stage per line: number | title | result | anchor {{< /stages >}} */ -}}
+<nav class="stages" aria-label="{{ .Get "label" }}">
+  <ol>
+  {{- range split (trim .Inner "\n") "\n" }}
+    {{- $f := split . "|" }}
+    {{- if ge (len $f) 3 }}
+    <li>{{ with index $f 3 | default "" | strings.TrimSpace }}<a href="#{{ . }}">{{ else }}<span>{{ end -}}
+      <b class="n">{{ index $f 0 | strings.TrimSpace }}</b>
+      <strong>{{ index $f 1 | strings.TrimSpace }}</strong>
+      <small>{{ index $f 2 | strings.TrimSpace }}</small>
+    {{- if (index $f 3 | default "" | strings.TrimSpace) }}</a>{{ else }}</span>{{ end }}</li>
+    {{- end }}
+  {{- end }}
+  </ol>
+</nav>
