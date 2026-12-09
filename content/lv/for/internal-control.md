@@ -14,7 +14,7 @@ problems:
 - q: Nepilnības tiek pierakstītas un tad aizmirstas.
   a: 'Nepilnība kļūst par uzdevumu ar atbildīgo un termiņu, kas sasaistīts ar kontroli un risku, uz ko tā attiecas. Kavētās darbības ir uzskaitītas pēc nosaukuma, līdz tās tiek slēgtas.'
 - q: Viena persona gan veic, gan apstiprina vienu un to pašu kontroli.
-  a: 'Kontroles un apstiprinājumi pieder lomām, un cilvēki ieņem lomas. Ja vienai personai ir divas lomas, kurām jābūt nodalītām, konflikts parādās kā nepilnība.'
+  a: 'Kontroles un apstiprinājumi pieder lomām, un cilvēki ieņem lomas. Tāpēc var pārbaudīt, kur vienai personai ir divas lomas, kurām jābūt nodalītām.'
 terms:
 - t: Kontroles īpašnieks
   d: Loma, kas atbild par to, lai kontrole tiktu veikta un pierādīta. Vienai personai var būt vairākas lomas.

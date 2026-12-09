@@ -39,10 +39,10 @@ stages:
   decides: Kontroles īpašnieks apņemas novērst.
   media: [task-overdue]
 - title: Pienākumu nodalīšana
-  text: Pienākumi pieder lomām, un cilvēki ieņem lomas, tāpēc persona ar divām nesavienojamām lomām parādās kā konflikts.
+  text: Pienākumi pieder lomām, un cilvēki ieņem lomas, tāpēc var pārbaudīt, vai vienai personai nav divu lomu, kurām jābūt nodalītām.
   nodes: [person, role, control]
   links: [person-role, role-control]
-  ai: Uzskaita cilvēkus, kuriem ir lomas, kas būtu jānodala.
+  ai: Jūsu asistents var uzskaitīt cilvēkus, kuriem ir lomas, ko esat nosaukuši par nesavienojamām.
   decides: Vadība pārdala lomas vai pieņem konfliktu ar pamatojumu.
   conflict: true
 registers:
@@ -63,7 +63,7 @@ registers:
   text: Gadam plānotie pašnovērtējumi, testi un pārskatīšanas.
 use_cases:
 - uc: roles-raci
-  text: Kontroļu īpašumtiesības ir skaidras, un pienākumu nodalīšanas konflikti ir redzami.
+  text: Kontroļu īpašumtiesības ir skaidras, un pienākumu nodalīšanu var pārbaudīt pēc tā, kuram ir kura loma.
 - uc: regular-reviews
   text: Pašnovērtējumi un pārskatīšanas notiek pēc kalendāra, nevis pēc atmiņas.
 - uc: auditing
@@ -74,7 +74,7 @@ questions:
 - q: Kurām kontrolēm nav aktuālu pierādījumu?
   a: Kontroles, kuru pierādījumiem beidzies derīgums vai kuriem tie nekad nav pievienoti, ir uzskaitītas ar īpašniekiem.
 - q: Kurš veic un apstiprina vienu un to pašu?
-  a: Cilvēki ar lomām, kurām jābūt nodalītām, ir uzskaitīti kā konflikti.
+  a: Cilvēki un viņu lomas ir ieraksti, tāpēc var uzskaitīt un pārskatīt, kur pārklājas lomas, ko esat nosaukuši par nesavienojamām.
 - q: Kuras nepilnības vēl ir atvērtas?
   a: No katras nepilnības uz tās darbību, atbildīgo, termiņu un risku, ko tā atstāj atvērtu.
 regs: [financial, iso27001-soc2]

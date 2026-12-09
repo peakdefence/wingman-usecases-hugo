@@ -39,10 +39,10 @@ stages:
   decides: The control owner commits to the fix.
   media: [task-overdue]
 - title: Segregation of duties
-  text: Duties belong to roles and people hold roles, so a person holding two incompatible roles shows up as a conflict.
+  text: Duties belong to roles and people hold roles, so you can check whether one person holds two roles that should be separated.
   nodes: [person, role, control]
   links: [person-role, role-control]
-  ai: Lists people holding roles that should be separated.
+  ai: Your assistant can list the people who hold roles you have named as incompatible.
   decides: Management reassigns or accepts the conflict with a reason.
   conflict: true
 registers:
@@ -63,7 +63,7 @@ registers:
   text: Self-assessments, tests and reviews planned for the year.
 use_cases:
 - uc: roles-raci
-  text: Control ownership is explicit, and segregation of duties conflicts are visible.
+  text: Control ownership is explicit, and segregation of duties can be checked from who holds which role.
 - uc: regular-reviews
   text: Self-assessments and reviews come round on a calendar, not from memory.
 - uc: auditing
@@ -74,7 +74,7 @@ questions:
 - q: Which controls have no current evidence?
   a: Controls whose evidence has expired or was never attached are listed with their owners.
 - q: Who performs and approves the same thing?
-  a: People holding roles that should be separated are listed as conflicts.
+  a: People and the roles they hold are records, so overlaps between roles you name as incompatible can be listed and reviewed.
 - q: Which deficiencies are still open?
   a: From each deficiency to its action, its owner, its due date and the risk it leaves open.
 regs: [financial, iso27001-soc2]

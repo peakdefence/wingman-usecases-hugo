@@ -32,7 +32,7 @@ stages:
   decides: The risk owner rates; the management body accepts residual risk.
   media: [risk-accept-1-suggestion, risk-accept-2-accepted, risk-confirm-3-completed]
 - title: Events and indicators
-  text: Loss events, incidents, audit findings and key risk indicators arrive as signals and move ratings between reviews.
+  text: Losses and near misses are recorded as incidents, and key risk indicators and audit results arrive as signals. Both move ratings between reviews.
   nodes: [signal, incident, risk, finding]
   links: [signal-risk, signal-incident, incident-risk]
   ai: Links each event to the risks it touches and proposes a rating change.
@@ -53,11 +53,11 @@ registers:
   title: Controls
   text: What the organisation does to reduce each risk, with owners, frequency and evidence.
 - entity: incident
-  title: Loss events and incidents
-  text: What actually happened, with its cause, its cost where known, and the risks it realised.
+  title: Incidents, including losses
+  text: What actually happened, recorded as an incident with its cause and the risks it realised. A loss amount can be kept in a custom field.
 - entity: signal
   title: Indicators and events
-  text: Key risk indicators, complaints, news, supplier notices and audit results, each triaged and linked to risks.
+  text: Signals such as key risk indicators, complaints, news, supplier notices and audit results, each triaged and linked to risks.
 - entity: asset
   title: Processes and assets
   text: The processes, services and assets that risks are assessed against.
@@ -69,12 +69,12 @@ use_cases:
 - uc: business-impact-analysis
   text: The impact of losing a process over time, which feeds the ratings of operational risks.
 - uc: incident-handling
-  text: Loss events and incidents realise risks and update their ratings.
+  text: Incidents, including losses, realise risks and update their ratings.
 questions:
 - q: Where are we above our risk appetite?
   a: From the risk matrix to the risks above appetite, with their owners, controls and treatment decisions.
 - q: Which events this quarter should have changed a rating?
-  a: From the signals and loss events to the risks they touch, showing which reviews took them into account.
+  a: From the signals and incidents to the risks they touch, showing which reviews took them into account.
 - q: Which risks have no working control?
   a: Risks with no control, or with controls whose evidence has expired, are listed as gaps.
 regs: [financial, nis2]

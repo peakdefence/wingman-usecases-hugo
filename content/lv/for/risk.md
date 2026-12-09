@@ -8,27 +8,27 @@ problems:
 - q: Katra struktūrvienība uztur savu risku sarakstu, un tie savā starpā nesakrīt.
   a: 'Riski ir ieraksti vienā hierarhijā. Procesu un struktūrvienību riski apkopojas organizācijas līmeņa riskos, ko skatās valde, visi vienā skalā, tāpēc izmaiņas zemākā līmenī ir redzamas augstākā.'
 - q: Reģistrs tiek atjaunots reizi gadā, pirms jāiesniedz ziņojums.
-  a: 'Risku pārskatīšanas ir plānotas katram riskam, ar īpašnieku un termiņu. Katra pārskatīšana tiek sagatavota no tā, kas noticis kopš iepriekšējās: saistītie incidenti, zaudējumu notikumi, rādītāji, audita konstatējumi un uzdevumi.'
+  a: 'Risku pārskatīšanas ir plānotas katram riskam, ar īpašnieku un termiņu. Katra pārskatīšana tiek sagatavota no tā, kas noticis kopš iepriekšējās: saistītie incidenti (arī zaudējumi un gandrīz notikušie gadījumi), signāli, piemēram, rādītāji, audita konstatējumi un uzdevumi.'
 - q: Mēs sakām, ka mums ir risku apetīte, bet neviens nevar parādīt, kur to pārsniedzam.
   a: 'Katram riskam ir varbūtība, ietekme un vērtējums, un risku matrica parāda, kur reģistrs atrodas attiecībā pret noteikto apetīti. Riski virs apetītes ir uzskaitīti pēc nosaukuma, ar īpašnieku un apstrādes lēmumu.'
 - q: Notika zaudējumi, un neviens nepārbaudīja, kuram riskam tie pieder.
-  a: 'Zaudējumu notikumi, gandrīz notikušie gadījumi un incidenti ir ieraksti, kas sasaistīti ar riskiem, kurus tie īstenoja. WINGMAN ierosina vērtējuma izmaiņu ar pamatojumu, un riska īpašnieks to pieņem vai noraida.'
+  a: 'Zaudējumi vai gandrīz notikuši gadījumi tiek reģistrēti kā incidenti un sasaistīti ar riskiem, kurus tie īstenoja. WINGMAN ierosina vērtējuma izmaiņu ar pamatojumu, un riska īpašnieks to pieņem vai noraida.'
 - q: Kontroles ir uzskaitītas, bet neviens nezina, vai tās vēl darbojas.
   a: 'Kontrole ir sasaistīta ar riskiem, ko tā mazina, un ar pierādījumiem, ka tā izpildīta. Pierādījumam ir datums un derīguma termiņš, tāpēc kontrole bez aktuāla pierādījuma parādās kā nepilnība pirms nākamās pārskatīšanas.'
 terms:
 - t: Risku hierarhija
   d: Riski, kas sasaistīti no detalizētiem procesu riskiem līdz dažiem organizācijas līmeņa riskiem, kurus seko valde, tā ka katrs līmenis apkopojas nākamajā.
 - t: Risku apetīte
-  d: Cik daudz katra veida riska organizācija ir gatava pieņemt; to nosaka vadības institūcija.
+  d: Riska līmenis, ko organizācija ir gatava pieņemt; to nosaka vadības institūcija. Riski, kas novērtēti augstāk, tiek atzīmēti kā pārsniedzoši apetīti.
 - t: Riska apstrāde
   d: Kas izlemts par risku, piemēram, mazināt to ar kontrolēm, pieņemt, nodot vai novērst.
 - t: Galvenais riska rādītājs
-  d: Rādītājs, kas brīdina, kad risks pieaug, piemēram, kavēti saskaņojumi vai darbinieku mainība kritiskā komandā.
+  d: Rādītājs, kas brīdina, kad risks pieaug, piemēram, kavēti saskaņojumi vai darbinieku mainība kritiskā komandā. WINGMAN tas ienāk kā signāls.
 does:
   knowledge: Stratēģiskie, darbības, finanšu, atbilstības, reputācijas un drošības riski ir ieraksti vienā hierarhijā, sasaistīti ar procesiem, piegādātājiem un kontrolēm, uz kuriem tie attiecas. Reģistrs ir tas pats, ko lasa valde.
   projects: Risku novērtējums notiek kā strukturēta intervija ar katru īpašnieku. Rezultāti tiek ierakstīti kā riski ar vērtējumiem un ierosinātu apstrādi, un nekas netiek izveidots bez īpašnieka apstiprinājuma.
   regular: Pārskatīšanas notiek katram riskam pēc jūsu noteiktā kalendāra. Katra tiek sagatavota no tā, kas mainījies kopš iepriekšējās, un īpašnieks apstiprina vai maina vērtējumu.
-  events: Zaudējumu notikumi, incidenti, audita konstatējumi un rādītāju pārsniegumi ienāk kā signāli, kas sasaistīti ar riskiem, ko tie skar. WINGMAN ierosina vērtējuma izmaiņu; riska īpašnieks izlemj.
+  events: Incidenti (arī zaudējumi), audita konstatējumi un rādītāji, kas pārsniedz slieksni, tiek reģistrēti kā incidenti un signāli, kas sasaistīti ar riskiem, ko tie skar. WINGMAN ierosina vērtējuma izmaiņu; riska īpašnieks izlemj.
 prompt:
   title: Pārbaudiet savu risku reģistru desmit minūtēs
   lede: Ielīmējiet anonimizētu risku reģistra izvilkumu. Tas pārbauda struktūru, nevis jūsu darbību, un pasaka, ko labot vispirms.

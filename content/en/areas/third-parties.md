@@ -28,7 +28,7 @@ stages:
   text: Contracts, data processing terms and exit plans sit with the supplier and are checked against the required terms.
   nodes: [supplier, document, requirement]
   links: [supplier-document, requirement-document]
-  ai: Checks contracts for required clauses and lists what is missing.
+  ai: Your assistant can read a contract against the required terms and list what seems to be missing, for a person to check.
   decides: Legal and procurement approve.
 - title: Monitoring
   text: Supplier notices, incidents and scheduled re-assessments keep the record current.

@@ -8,27 +8,27 @@ problems:
 - q: Every department keeps its own risk list, and none of them add up.
   a: 'Risks are records in one hierarchy. Process and department risks roll up into the enterprise risks the board looks at, all on the same scale, so a change below is visible above.'
 - q: The register is updated once a year, before the report is due.
-  a: 'Risk reviews are scheduled per risk, with an owner and a date. Each review is prepared from what happened since the last one: linked incidents, loss events, indicators, audit findings and tasks.'
+  a: 'Risk reviews are scheduled per risk, with an owner and a date. Each review is prepared from what happened since the last one: linked incidents (including losses and near misses), signals such as indicators, audit findings and tasks.'
 - q: We say we have a risk appetite, but nobody can show where we exceed it.
   a: 'Each risk carries its likelihood, impact and score, and the risk matrix shows where the register sits against the appetite you set. Risks above appetite are listed by name, with their owner and treatment.'
 - q: A loss happened, and nobody checked which risk it belonged to.
-  a: 'Loss events, near misses and incidents are records linked to the risks they realised. WINGMAN proposes a rating change with its reasoning, and the risk owner accepts or rejects it.'
+  a: 'A loss or a near miss is recorded as an incident and linked to the risks it realised. WINGMAN proposes a rating change with its reasoning, and the risk owner accepts or rejects it.'
 - q: Controls are listed, but nobody knows whether they still run.
   a: 'A control links to the risks it reduces and to the evidence that it ran. Evidence has a date and expires, so a control without current proof shows up as a gap before the next review.'
 terms:
 - t: Risk hierarchy
   d: Risks linked from detailed process risks up to the few enterprise risks the board follows, so each level adds up to the one above.
 - t: Risk appetite
-  d: How much risk of each kind the organisation is prepared to accept, set by the management body.
+  d: The level of risk the organisation is prepared to accept, set by the management body. Risks rated above it are marked as above appetite.
 - t: Treatment
   d: What is decided about a risk, such as reducing it with controls, accepting it, transferring it or avoiding it.
 - t: Key risk indicator
-  d: A measure that warns when a risk is growing, such as overdue reconciliations or staff turnover in a critical team.
+  d: A measure that warns when a risk is growing, such as overdue reconciliations or staff turnover in a critical team. In WINGMAN it arrives as a signal.
 does:
   knowledge: Strategic, operational, financial, compliance, reputational and security risks are records in one hierarchy, linked to the processes, suppliers and controls they concern. The register is the same one the board reads.
   projects: A risk assessment runs as a structured interview with each owner. The results are recorded as risks with ratings and proposed treatments, and nothing is created without the owner's confirmation.
   regular: Reviews come round per risk on the calendar you set. Each one is prepared from what changed since the last one, and the owner confirms or changes the rating.
-  events: Loss events, incidents, audit findings and indicator breaches arrive as signals linked to the risks they touch. WINGMAN proposes the rating change; the risk owner decides.
+  events: Incidents (including losses), audit findings and indicators that cross their threshold are recorded as incidents and signals, linked to the risks they touch. WINGMAN proposes the rating change; the risk owner decides.
 prompt:
   title: Check your risk register in ten minutes
   lede: Paste an anonymised extract of your risk register. It checks the structure, not your business, and tells you what to fix first.

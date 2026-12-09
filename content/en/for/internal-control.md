@@ -14,7 +14,7 @@ problems:
 - q: Deficiencies are noted and then forgotten.
   a: 'A deficiency becomes a task with an owner and a date, linked to the control and the risk it concerns. Overdue actions are listed by name until they are closed.'
 - q: One person both performs and approves the same control.
-  a: 'Controls and approvals belong to roles, and people hold roles. When one person holds two roles that should be separated, the conflict shows up as a gap.'
+  a: 'Controls and approvals belong to roles, and people hold roles. So you can check where one person holds two roles that should be separated.'
 terms:
 - t: Control owner
   d: The role responsible for a control being performed and evidenced. One person can hold several roles.

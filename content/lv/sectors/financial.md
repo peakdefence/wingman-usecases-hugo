@@ -64,7 +64,7 @@ stages:
   ai: Uzrauga rādītājus un ziņas un sasaista katru signālu ar riskiem, uz kuriem tas attiecas.
   decides: Risku īpašnieki izvērtē.
 - title: Zaudējumu notikumi un incidenti
-  text: Operacionālo zaudējumu notikumi, gandrīz notikušie gadījumi un nozīmīgi ar IKT saistīti incidenti tiek reģistrēti vienreiz, ar cēloni, īstenotajiem riskiem un nosūtītajiem ziņojumiem.
+  text: Operacionālo zaudējumu notikumi, gandrīz notikušie gadījumi un nozīmīgi ar IKT saistīti incidenti tiek reģistrēti vienreiz, kā incidenti, ar cēloni, īstenotajiem riskiem un nosūtītajiem ziņojumiem.
   nodes:
   - incident
   - risk
@@ -105,7 +105,7 @@ registers:
   text: IKT trešo pušu līgumiskās vienošanās un citi ārpakalpojumi ar funkcijām, ko tie atbalsta, līgumiem, izejas plāniem un novērtējumiem. Pamats DORA informācijas reģistram.
 - entity: signal
   title: Rādītāju un notikumu plūsma
-  text: Galvenie riska rādītāji, sūdzības, mediju un nozares ziņas, piegādātāju paziņojumi un uzraudzības iestādes saziņa, katrs izvērtēts un sasaistīts ar riskiem.
+  text: Signāli, piemēram, galvenie riska rādītāji, sūdzības, mediju un nozares ziņas, piegādātāju paziņojumi un uzraudzības iestādes saziņa, katrs izvērtēts un sasaistīts ar riskiem.
 - entity: incident
   title: Zaudējumu notikumu un incidentu žurnāls
   text: Zaudējumu notikumi, gandrīz notikušie gadījumi un nozīmīgi incidenti ar cēloni, ietekmi, īstenotajiem riskiem, ziņošanu un turpmāko rīcību.

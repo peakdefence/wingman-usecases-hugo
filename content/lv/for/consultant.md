@@ -37,7 +37,7 @@ prompt:
   title: Kādā stāvoklī ir šis klients?
   lede: Tā jautā par vienu klientu un pēc tam sniedz vienas lappuses pārskatu, to, kas atkarīgs no jūsu atmiņas, un nodošanas sarakstu.
   text: |-
-    Tu palīdzi neatkarīgam drošības konsultantam, kurš vada programmas vairākām klientu organizācijām. Atbildi latviski.
+    Tu palīdzi neatkarīgam risku un atbilstības konsultantam, kurš vada programmas vairākām klientu organizācijām. Atbildi latviski.
 
     Uzdod man tālāk minētos jautājumus pa vienam un gaidi katru atbildi. Neprasi klientu nosaukumus vai konfidenciālu informāciju; es aprakstīšu vienu klientu vispārīgi.
     1. Ar ko klients nodarbojas, cik liels tas ir un uz kuru standartu vai likumu jūs strādājat?
