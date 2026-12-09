@@ -69,6 +69,7 @@ use_cases:
 sectors:
 - financial
 - nis2
+- public-sector
 next:
   title: See one risk change from signal to history
   text: We can walk you through a risk register, a review and one risk change on a fictional organisation, or on an extract of your own.

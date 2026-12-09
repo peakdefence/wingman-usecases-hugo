@@ -77,6 +77,7 @@ use_cases:
 - supplier-evaluation
 sectors:
 - nis2
+- public-sector
 next:
   title: Apskatiet, kā pašvērtējuma ziņojums top no ierakstiem
   text: Varam parādīt ziņojumu un incidenta ziņojuma melnrakstu izdomātas organizācijas piemērā, latviešu valodā.

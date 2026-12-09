@@ -82,6 +82,7 @@ use_cases:
 - supplier-evaluation
 sectors:
 - iso27001-soc2
+- public-sector
 next:
   title: Izsekojiet vienai prasībai no apgalvojuma līdz secinājumam
   text: 'Varam parādīt auditu izdomātas organizācijas piemērā: viena prasība, tās deklarētā kontrole, pierādījums, konstatējums un secinājums.'

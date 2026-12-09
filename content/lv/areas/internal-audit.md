@@ -76,7 +76,7 @@ questions:
   a: No konstatējuma uz pierādījumiem, uz kuriem tas atsaucas, un prasību, uz ko tas attiecas.
 - q: Kuras jomas sen nav auditētas?
   a: No risku reģistra uz auditiem, kas aptvēra katru risku, un to laiku.
-regs: [iso27001-soc2, financial]
+regs: [public-sector, iso27001-soc2, financial]
 for: [auditor, internal-control]
 ---
 

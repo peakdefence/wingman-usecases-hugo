@@ -77,7 +77,7 @@ questions:
   a: People and the roles they hold are records, so overlaps between roles you name as incompatible can be listed and reviewed.
 - q: Which deficiencies are still open?
   a: From each deficiency to its action, its owner, its due date and the risk it leaves open.
-regs: [financial, iso27001-soc2]
+regs: [public-sector, financial, iso27001-soc2]
 for: [internal-control, auditor]
 ---
 

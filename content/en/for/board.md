@@ -73,6 +73,7 @@ use_cases:
 sectors:
 - nis2
 - financial
+- public-sector
 next:
   title: See the management view on a worked example
   text: We can walk you through the Brief and a management review on a fictional organisation with realistic records, or on your own.

@@ -68,6 +68,7 @@ use_cases:
 sectors:
 - financial
 - iso27001-soc2
+- public-sector
 next:
   title: See a control from owner to evidence
   text: We can walk you through one process with its controls, owners, self-assessment and evidence on a fictional organisation, or on a process of your own.

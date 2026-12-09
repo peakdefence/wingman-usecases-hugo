@@ -77,7 +77,7 @@ questions:
   a: From the signals and incidents to the risks they touch, showing which reviews took them into account.
 - q: Which risks have no working control?
   a: Risks with no control, or with controls whose evidence has expired, are listed as gaps.
-regs: [financial, nis2]
+regs: [public-sector, financial, nis2]
 for: [risk, board]
 ---
 

@@ -82,6 +82,7 @@ use_cases:
 - supplier-evaluation
 sectors:
 - iso27001-soc2
+- public-sector
 next:
   title: Follow one requirement from claim to conclusion
   text: 'We can walk through an audit on the fictional organisation: one requirement, its claimed control, the evidence, the finding and the conclusion.'

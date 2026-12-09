@@ -67,7 +67,7 @@ questions:
   a: Documents past their review date or without approval are listed with their owners.
 - q: Who owns this now that the person left?
   a: Ownership sits on the role. Assign the role to a successor and every record follows.
-regs: [nis2, financial]
+regs: [public-sector, nis2, financial]
 for: [board, compliance]
 ---
 

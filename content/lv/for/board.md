@@ -73,6 +73,7 @@ use_cases:
 sectors:
 - nis2
 - financial
+- public-sector
 next:
   title: Apskatiet vadības skatu piemērā
   text: Varam parādīt Kopsavilkumu un vadības pārskatu izdomātas organizācijas piemērā ar reālistiskiem ierakstiem vai ar jūsu pašu ierakstiem.
