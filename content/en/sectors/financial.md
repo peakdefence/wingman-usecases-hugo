@@ -76,7 +76,7 @@ stages:
   - sig-inbox
   - notif-email-signal
 - title: Loss and incident events
-  text: Operational loss events, near misses and major ICT-related incidents are recorded once, with their cause, the risks they realised and the notices sent.
+  text: Operational loss events, near misses and major ICT-related incidents are recorded once, as incidents, with their cause, the risks they realised and the notices sent.
   nodes:
   - incident
   - risk
@@ -121,10 +121,10 @@ registers:
   text: ICT third-party arrangements and other outsourcing, with the functions they support, contracts, exit plans and assessments. The basis for the DORA register of information.
 - entity: signal
   title: Indicators and events feed
-  text: Key risk indicators, complaints, media and sector news, supplier notices and supervisory communications, each triaged and linked to risks.
+  text: Signals such as key risk indicators, complaints, media and sector news, supplier notices and supervisory communications, each triaged and linked to risks.
 - entity: incident
   title: Loss event and incident log
-  text: Loss events, near misses and major incidents with cause, impact, realised risks, reporting and follow-up.
+  text: Loss events, near misses and major incidents, all recorded as incidents, with cause, impact, realised risks, reporting and follow-up.
 - entity: control
   title: Control library
   text: Controls with owners, frequency and evidence, tested in self-assessments and by internal audit.

@@ -32,7 +32,7 @@ stages:
   decides: Riska īpašnieks novērtē; vadības institūcija pieņem atlikušo risku.
   media: [risk-accept-1-suggestion, risk-accept-2-accepted, risk-confirm-3-completed]
 - title: Notikumi un rādītāji
-  text: Zaudējumu notikumi, incidenti, audita konstatējumi un galvenie riska rādītāji ienāk kā signāli un maina vērtējumus starp pārskatīšanām.
+  text: Zaudējumi un gandrīz notikušie gadījumi tiek reģistrēti kā incidenti, un galvenie riska rādītāji un audita rezultāti ienāk kā signāli. Abi maina vērtējumus starp pārskatīšanām.
   nodes: [signal, incident, risk, finding]
   links: [signal-risk, signal-incident, incident-risk]
   ai: Sasaista katru notikumu ar riskiem, ko tas skar, un ierosina vērtējuma izmaiņu.
@@ -53,11 +53,11 @@ registers:
   title: Kontroles
   text: Ko organizācija dara, lai mazinātu katru risku, ar īpašniekiem, biežumu un pierādījumiem.
 - entity: incident
-  title: Zaudējumu notikumi un incidenti
-  text: Kas patiešām notika, ar cēloni, izmaksām, ja tās zināmas, un riskiem, ko tas īstenoja.
+  title: Incidenti, arī zaudējumi
+  text: Kas patiešām notika, reģistrēts kā incidents ar cēloni un riskiem, ko tas īstenoja. Zaudējumu summu var glabāt pielāgotā laukā.
 - entity: signal
   title: Rādītāji un notikumi
-  text: Galvenie riska rādītāji, sūdzības, ziņas, piegādātāju paziņojumi un audita rezultāti, katrs izvērtēts un sasaistīts ar riskiem.
+  text: Signāli, piemēram, galvenie riska rādītāji, sūdzības, ziņas, piegādātāju paziņojumi un audita rezultāti, katrs izvērtēts un sasaistīts ar riskiem.
 - entity: asset
   title: Procesi un aktīvi
   text: Procesi, pakalpojumi un aktīvi, attiecībā pret kuriem tiek vērtēti riski.
@@ -69,12 +69,12 @@ use_cases:
 - uc: business-impact-analysis
   text: Procesa zaudēšanas ietekme laika gaitā, kas nosaka darbības risku vērtējumus.
 - uc: incident-handling
-  text: Zaudējumu notikumi un incidenti īsteno riskus un atjauno to vērtējumus.
+  text: Incidenti, arī zaudējumi, īsteno riskus un atjauno to vērtējumus.
 questions:
 - q: Kur mēs pārsniedzam risku apetīti?
   a: No risku matricas uz riskiem virs apetītes, ar to īpašniekiem, kontrolēm un apstrādes lēmumiem.
 - q: Kuriem šī ceturkšņa notikumiem vajadzēja mainīt vērtējumu?
-  a: No signāliem un zaudējumu notikumiem uz riskiem, ko tie skar, parādot, kuras pārskatīšanas tos ņēma vērā.
+  a: No signāliem un incidentiem uz riskiem, ko tie skar, parādot, kuras pārskatīšanas tos ņēma vērā.
 - q: Kuriem riskiem nav strādājošas kontroles?
   a: Riski bez kontroles vai ar kontrolēm, kuru pierādījumiem beidzies derīgums, ir uzskaitīti kā nepilnības.
 regs: [financial, nis2]

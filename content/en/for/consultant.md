@@ -37,7 +37,7 @@ prompt:
   title: What state is this client in?
   lede: It asks about one client, then gives you a one-page state, what depends on your memory and a handover list.
   text: |-
-    You are helping an independent security consultant who runs programmes for several client organisations. Answer in the language I write in.
+    You are helping an independent risk and compliance consultant who runs programmes for several client organisations. Answer in the language I write in.
 
     Ask me the questions below one at a time and wait for each answer. Do not ask for client names or confidential details; I will describe one client in general terms.
     1. What does the client do, how large is it, and which standard or law are you working toward?

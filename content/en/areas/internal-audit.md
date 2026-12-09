@@ -14,7 +14,7 @@ stages:
   text: The audit plan follows the risk register. High risks and areas not audited recently come first.
   nodes: [plan, audit, risk]
   links: [plan-audit, plan-risk]
-  ai: Proposes the annual plan from risks, past audits and open findings.
+  ai: Your assistant can draft the annual plan from the risks, past audits and open findings on record.
   decides: The head of internal audit proposes; the audit committee approves.
   media: [plans-list]
 - title: Scope and claimed controls

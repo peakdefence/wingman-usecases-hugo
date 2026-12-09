@@ -41,7 +41,7 @@ prompt:
   text: |-
     You are assisting a lead auditor who follows ISO 19011. The auditor wants to see how far an AI document review can be trusted. Answer in the language I write in.
 
-    I will paste one policy or procedure with names removed, and then the text of a short list of requirements (for example five ISO 27001 Annex A controls). Use only the requirement text I paste, not your memory of the standard.
+    I will paste one policy or procedure with names removed, and then the text of a short list of requirements (for example five clauses of a regulation, of an internal rule or of ISO 27001 Annex A). Use only the requirement text I paste, not your memory of the standard.
 
     For each requirement, give me a table row with:
     - The document version or date, as it appears in the document.

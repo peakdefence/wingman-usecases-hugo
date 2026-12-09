@@ -41,7 +41,7 @@ prompt:
   text: |-
     Tu palīdzi vadošajam auditoram, kurš strādā saskaņā ar ISO 19011. Auditors vēlas redzēt, cik tālu var uzticēties MI veiktam dokumentu izvērtējumam. Atbildi latviski.
 
-    Es ielīmēšu vienu politiku vai procedūru bez nosaukumiem un vārdiem un pēc tam īsa prasību saraksta tekstu (piemēram, piecas ISO 27001 A pielikuma kontroles). Izmanto tikai manis ielīmēto prasību tekstu, nevis to, ko atceries no standarta.
+    Es ielīmēšu vienu politiku vai procedūru bez nosaukumiem un vārdiem un pēc tam īsa prasību saraksta tekstu (piemēram, pieci normatīvā akta, iekšēja noteikuma vai ISO 27001 A pielikuma punkti). Izmanto tikai manis ielīmēto prasību tekstu, nevis to, ko atceries no standarta.
 
     Katrai prasībai sniedz tabulas rindu ar:
     - Dokumenta versiju vai datumu, kā tas norādīts dokumentā.

@@ -28,7 +28,7 @@ stages:
   text: Līgumi, datu apstrādes noteikumi un izejas plāni glabājas pie piegādātāja un tiek pārbaudīti pret prasītajiem noteikumiem.
   nodes: [supplier, document, requirement]
   links: [supplier-document, requirement-document]
-  ai: Pārbauda, vai līgumos ir prasītie punkti, un uzskaita trūkstošo.
+  ai: Jūsu asistents var salīdzināt līgumu ar prasītajiem noteikumiem un uzskaitīt, kas, šķiet, trūkst, lai cilvēks to pārbaudītu.
   decides: Juristi un iepirkumi apstiprina.
 - title: Uzraudzība
   text: Piegādātāju paziņojumi, incidenti un plānoti atkārtoti novērtējumi uztur ierakstu aktuālu.

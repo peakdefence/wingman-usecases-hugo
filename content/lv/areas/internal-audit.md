@@ -14,7 +14,7 @@ stages:
   text: Audita plāns seko risku reģistram. Vispirms augsti riski un jomas, kas sen nav auditētas.
   nodes: [plan, audit, risk]
   links: [plan-audit, plan-risk]
-  ai: Ierosina gada plānu no riskiem, iepriekšējiem auditiem un atvērtajiem konstatējumiem.
+  ai: Jūsu asistents var sagatavot gada plāna projektu no ierakstos esošajiem riskiem, iepriekšējiem auditiem un atvērtajiem konstatējumiem.
   decides: Iekšējā audita vadītājs ierosina; revīzijas komiteja apstiprina.
   media: [plans-list]
 - title: Tvērums un deklarētās kontroles
