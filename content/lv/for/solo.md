@@ -2,7 +2,7 @@
 title: Par drošību rūpējos viens, līdztekus citam darbam
 short: Valsts iestādēm un vienpersoniskai drošības funkcijai
 summary: Jūs esat kiberdrošības pārvaldnieks, incidentu vadītājs un risku koordinators, un jums ir arī cits darbs. WINGMAN uztur reģistrus, ko prasa Nacionālās kiberdrošības likums, un sagatavo ziņojumus no tiem, lai tie nebūtu katru reizi jāraksta no nulles.
-weight: 40
+weight: 80
 slug_id: solo
 problems:
 - q: Pašvērtējuma ziņojumu katru reizi rakstu no nulles.

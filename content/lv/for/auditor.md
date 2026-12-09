@@ -1,8 +1,8 @@
 ---
 title: Es auditēju, un katram apgalvojumam jābūt izsekojamam līdz pierādījumam
-short: Ko redz auditors
-summary: Iekšējiem un piegādātāju auditoriem, kas strādā ar WINGMAN, un sertifikācijas auditoriem, kas to redz auditējamā ekrānā. Šī lapa pasaka, ko rāda ieraksti, ko dara MI un ko tas nedara.
-weight: 50
+short: Iekšējam auditam
+summary: Iekšējā audita funkcijām un piegādātāju auditoriem, kas strādā ar WINGMAN, neatkarīgi no audita tēmas, un ārējiem auditoriem, kas to redz auditējamā ekrānā. Šī lapa pasaka, ko rāda ieraksti, ko dara MI un ko tas nedara.
+weight: 40
 slug_id: auditor
 problems:
 - q: Katru auditu sāku akli, ar PDF mapi.

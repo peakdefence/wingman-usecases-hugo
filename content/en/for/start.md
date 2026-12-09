@@ -2,7 +2,7 @@
 title: A customer asks for ISO 27001, and we have no security team
 short: Starting from zero
 summary: You do not need a security department to start. You need to know the order of the work, and one place where each result is kept so the next step builds on it. With the implementation skill, one person gets the plan, the risk register and the documents done in days instead of months.
-weight: 20
+weight: 90
 slug_id: start
 problems:
 - q: I don't know what to do first.

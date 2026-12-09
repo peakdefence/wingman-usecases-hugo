@@ -1,6 +1,6 @@
 ---
-title: I run security programmes for several clients
-short: For consultants and vCISOs
+title: I run risk and compliance programmes for several clients
+short: For consultants
 summary: Your method is your product, and context switching is your largest cost. WINGMAN keeps each client's programme as a current record, and your AI assistant runs the same procedure on each of them.
 weight: 60
 slug_id: consultant

@@ -1,4 +1,4 @@
 ---
 title: WINGMAN lietojumi
-description: "WINGMAN ir drošības un atbilstības atmiņa, ar ko strādā jūsu MI asistenti: vienots, sasaistīts un aktuāls prasību, aktīvu, risku, kontroļu un pierādījumu ierakstu kopums, kā arī projekti, regulārie darbi un incidentu risināšana, kas uz tā balstās."
+description: "WINGMAN ir jūsu organizācijas risku un atbilstības smadzenes: viens sasaistīts, aktuāls pienākumu, risku, kontroļu, lēmumu un pierādījumu ierakstu kopums, un risku novērtējumi, pārskatīšanas, auditi un incidentu vadība, kas notiek uz tā."
 ---

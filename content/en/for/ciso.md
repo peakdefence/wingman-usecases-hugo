@@ -1,8 +1,8 @@
 ---
-title: Our registers drift apart, and the risk register only moves before an audit
+title: Information security is one of the areas I answer for, and its registers drift apart
 short: For CISOs and security leads
 summary: The programme works, but it runs on spreadsheets, reminders and your memory, or on a compliance tool that stops at its templates. WINGMAN keeps the registers as one set of linked records that your AI assistant reads and proposes changes to, and it moves them when something happens, not when the audit is due.
-weight: 30
+weight: 70
 slug_id: ciso
 problems:
 - q: The week before the audit I reconcile the registers by hand.
