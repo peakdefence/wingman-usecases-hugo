@@ -77,7 +77,7 @@ questions:
   a: No signāliem un incidentiem uz riskiem, ko tie skar, parādot, kuras pārskatīšanas tos ņēma vērā.
 - q: Kuriem riskiem nav strādājošas kontroles?
   a: Riski bez kontroles vai ar kontrolēm, kuru pierādījumiem beidzies derīgums, ir uzskaitīti kā nepilnības.
-regs: [financial, nis2]
+regs: [public-sector, financial, nis2]
 for: [risk, board]
 ---
 

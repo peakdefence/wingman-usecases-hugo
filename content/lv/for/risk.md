@@ -69,6 +69,7 @@ use_cases:
 sectors:
 - financial
 - nis2
+- public-sector
 next:
   title: Apskatiet vienu riska izmaiņu no signāla līdz vēsturei
   text: Varam parādīt risku reģistru, pārskatīšanu un vienu riska izmaiņu izdomātā organizācijā vai jūsu pašu reģistra izvilkumā.

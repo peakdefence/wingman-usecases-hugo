@@ -77,7 +77,7 @@ questions:
   a: Cilvēki un viņu lomas ir ieraksti, tāpēc var uzskaitīt un pārskatīt, kur pārklājas lomas, ko esat nosaukuši par nesavienojamām.
 - q: Kuras nepilnības vēl ir atvērtas?
   a: No katras nepilnības uz tās darbību, atbildīgo, termiņu un risku, ko tā atstāj atvērtu.
-regs: [financial, iso27001-soc2]
+regs: [public-sector, financial, iso27001-soc2]
 for: [internal-control, auditor]
 ---
 

@@ -67,7 +67,7 @@ questions:
   a: Dokumenti pēc pārskatīšanas termiņa vai bez apstiprinājuma ir uzskaitīti ar īpašniekiem.
 - q: Kam tas pieder tagad, kad cilvēks aizgāja?
   a: Īpašumtiesības ir piesaistītas lomai. Nozīmējiet lomu pēctecim, un visi ieraksti seko.
-regs: [nis2, financial]
+regs: [public-sector, nis2, financial]
 for: [board, compliance]
 ---
 

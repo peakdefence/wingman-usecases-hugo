@@ -68,6 +68,7 @@ use_cases:
 sectors:
 - financial
 - iso27001-soc2
+- public-sector
 next:
   title: Apskatiet kontroli no īpašnieka līdz pierādījumam
   text: Varam parādīt vienu procesu ar tā kontrolēm, īpašniekiem, pašnovērtējumu un pierādījumiem izdomātā organizācijā vai jūsu pašu procesā.

@@ -76,7 +76,7 @@ questions:
   a: From the finding to the evidence it cites and the requirement it concerns.
 - q: Which areas have we not audited for a long time?
   a: From the risk register to the audits that covered each risk, and when.
-regs: [iso27001-soc2, financial]
+regs: [public-sector, iso27001-soc2, financial]
 for: [auditor, internal-control]
 ---
 

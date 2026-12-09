@@ -77,6 +77,7 @@ use_cases:
 - supplier-evaluation
 sectors:
 - nis2
+- public-sector
 next:
   title: See the self-assessment report come from the records
   text: We can show the report and an incident report draft on the fictional organisation, in Latvian.
