@@ -85,6 +85,16 @@ Copy a file in `content/en/use-cases/`. Each stage has:
 
 `group` is one of `assurance`, `risk`, `operations`, `compliance`, `accountability`. `uc` is the stable id used by videos and case studies. Translate at the same file name under each language folder.
 
+## Add or change an area page
+
+Area pages (`content/<lang>/areas/<id>.md`) show WINGMAN by area of responsibility: risk management, compliance, internal control, internal audit, governance, third parties, continuity and information security. They use the same front matter as sector pages (`registers`, `stages`, `use_cases`, `questions`), plus:
+
+- `area`: the area id; a video lists it under `areas:` in `data/videos.yaml` to appear on the page;
+- `regs`: sector page ids shown as "Regulations in this area";
+- `for`: persona page ids (`content/<lang>/for/`) shown as "Who works in this area".
+
+Areas appear in the "Areas" menu group and on the home page, ordered by `weight`. Use-case pages list the areas and sectors that give them an angle.
+
 ## Add or change a sector page
 
 Copy a file in `content/en/sectors/`. Front matter:

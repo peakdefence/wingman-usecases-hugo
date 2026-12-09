@@ -20,7 +20,7 @@
 
 {{/* Sector pages that give this use case a sector-specific angle */}}
 {{ $angles := slice }}
-{{ range (where site.RegularPages "Section" "sectors").ByWeight }}{{ $sp := . }}{{ range .Params.use_cases }}{{ if eq .uc $uc }}{{ $angles = $angles | append (dict "page" $sp "text" .text) }}{{ end }}{{ end }}{{ end }}
+{{ range (slice "areas" "sectors") }}{{ range (where site.RegularPages "Section" .).ByWeight }}{{ $sp := . }}{{ range .Params.use_cases }}{{ if eq .uc $uc }}{{ $angles = $angles | append (dict "page" $sp "text" .text) }}{{ end }}{{ end }}{{ end }}{{ end }}
 {{ with $angles }}
 <section class="block wrap">
   <h2>{{ i18n "sector_angles" }}</h2>
