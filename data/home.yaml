@@ -5,12 +5,12 @@
 # every use case should appear under exactly one promise.
 
 situations:
-  - { id: start, icon: start, page: /for/start }
-  - { id: accountable, icon: briefcase, page: /for/board }
-  - { id: alone, icon: person, page: /for/solo }
-  - { id: team, icon: shield, page: /for/ciso }
-  - { id: moving, icon: pulse, page: /for/ciso }
+  - { id: risk, icon: pulse, page: /for/risk }
+  - { id: compliance, icon: scale, page: /for/compliance }
+  - { id: control, icon: checklist, page: /for/internal-control }
   - { id: auditor, icon: search, page: /for/auditor }
+  - { id: accountable, icon: briefcase, page: /for/board }
+  - { id: team, icon: shield, page: /for/ciso }
   - { id: consultant, icon: people, page: /for/consultant }
 
 promises:

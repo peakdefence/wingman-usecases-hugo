@@ -1,8 +1,8 @@
 ---
 title: I audit, and every statement must trace to its evidence
-short: What an auditor sees
-summary: For internal and supplier auditors who work in WINGMAN, and for certification auditors who meet it on an auditee's screen. This page says what the records show, what the AI does, and what it does not do.
-weight: 50
+short: For internal audit
+summary: For internal audit functions and supplier auditors who work in WINGMAN, whatever the subject of the audit, and for external auditors who meet it on an auditee's screen. This page says what the records show, what the AI does, and what it does not do.
+weight: 40
 slug_id: auditor
 problems:
 - q: I start every engagement blind, with a folder of PDFs.

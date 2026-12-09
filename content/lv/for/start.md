@@ -2,7 +2,7 @@
 title: Klients prasa ISO 27001, bet mums nav drošības komandas
 short: Sākt no nulles
 summary: Lai sāktu, nav vajadzīga drošības nodaļa. Jāzina darbu secība un vajadzīga viena vieta, kur glabājas katrs rezultāts, lai nākamais solis balstītos uz iepriekšējo. Ar ieviešanas prasmi viens cilvēks plānu, risku reģistru un dokumentus sagatavo dienās, nevis mēnešos.
-weight: 20
+weight: 90
 slug_id: start
 problems:
 - q: Es nezinu, ar ko sākt.

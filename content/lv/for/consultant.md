@@ -1,6 +1,6 @@
 ---
-title: Es vadu drošības programmas vairākiem klientiem
-short: Konsultantiem un vCISO
+title: Es vadu risku un atbilstības programmas vairākiem klientiem
+short: Konsultantiem
 summary: Jūsu metode ir jūsu produkts, un pārslēgšanās starp klientiem ir jūsu lielākās izmaksas. WINGMAN uztur katra klienta programmu kā aktuālus ierakstus, un jūsu MI asistents veic vienu un to pašu procedūru ar katru no tiem.
 weight: 60
 slug_id: consultant

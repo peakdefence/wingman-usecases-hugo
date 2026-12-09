@@ -1,8 +1,8 @@
 ---
-title: Mūsu reģistri vairs nesakrīt, un risku reģistrs mainās tikai pirms audita
+title: Informācijas drošība ir viena no jomām, par ko atbildu, un tās reģistri vairs nesakrīt
 short: Informācijas drošības vadītājiem
 summary: Programma darbojas, bet tā balstās uz izklājlapām, atgādinājumiem un jūsu atmiņu vai uz atbilstības rīku, kas netiek tālāk par savām veidnēm. WINGMAN uztur reģistrus kā vienotu sasaistītu ierakstu kopumu, ko jūsu MI asistents lasa un kam ierosina izmaiņas, un maina tos tad, kad kaut kas notiek, nevis tad, kad tuvojas audits.
-weight: 30
+weight: 70
 slug_id: ciso
 problems:
 - q: Nedēļu pirms audita es ar roku saskaņoju reģistrus.
