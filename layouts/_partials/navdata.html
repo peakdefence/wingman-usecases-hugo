@@ -10,6 +10,11 @@
 {{ with site.GetPage "/for" }}{{ range .Pages.ByWeight }}{{ $items = $items | append (dict "label" .Params.short "href" .RelPermalink) }}{{ end }}{{ end }}
 {{ $groups = $groups | append (dict "key" "who" "label" (i18n "nav_who") "all" ((site.GetPage "/for").RelPermalink) "current" (eq $sec "for") "items" $items) }}
 
+{{/* Areas */}}
+{{ $items = slice }}
+{{ range (where site.RegularPages "Section" "areas").ByWeight }}{{ $items = $items | append (dict "label" (.Params.short | default .Title) "href" .RelPermalink) }}{{ end }}
+{{ with site.GetPage "/areas" }}{{ $groups = $groups | append (dict "key" "areas" "label" (i18n "nav_areas") "all" .RelPermalink "current" (eq $sec "areas") "items" $items) }}{{ end }}
+
 {{/* How it works */}}
 {{/* The data page comes first: the readers who check it want it before anything else. */}}
 {{ $items = slice }}

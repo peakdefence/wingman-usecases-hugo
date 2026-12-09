@@ -42,6 +42,13 @@
   </div>
 </section>
 
+<section class="block wrap" id="areas">
+  <p class="eyebrow">{{ i18n "areas_eyebrow" }}</p>
+  <h2>{{ i18n "areas_title" }}</h2>
+  <p class="lede">{{ i18n "areas_lede" }}</p>
+  <div class="cards">{{ range (where site.RegularPages "Section" "areas").ByWeight }}{{ partial "area-card.html" . }}{{ end }}</div>
+</section>
+
 <section class="block wrap" id="see">
   <p class="eyebrow">{{ i18n "see_eyebrow" }}</p>
   <h2>{{ i18n "see_title" }}</h2>
