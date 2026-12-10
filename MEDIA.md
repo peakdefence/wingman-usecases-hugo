@@ -106,8 +106,13 @@ recording `lv-pub-ask-recommendations`), policy lifecycle (`*-pub-doc-*`, `*-pub
 `*-pub-risk-conflict`) and the Brief of the Bank project (`fin-brief-top`). Referenced from the stages of
 regulatory-change, control-self-assessment, audit-recommendations and policy-lifecycle with the English-interface ids.
 The two recordings were assembled from five full-frame captures each (panel open, question typed, waiting, answer,
-end of answer), held 1.5–4 s; the 20–50 s wait for the answer is not shown. In the `fin-*` record stills the AI
-brief card is in Latvian, because record briefs did not regenerate in English on that day.
+end of answer), held 1.5–4 s; the 35–50 s wait for the answer is not shown. In eight `fin-*` stills and in
+`fin-ask-regulatory-change` the AI brief card is collapsed to its header, because those briefs did not regenerate
+in English on that day; retake them with the card open once they do.
+
+Each of these entries also carries `notes` (English, not shown on the site): what is in frame, the interface
+language, the state of the AI card, any person's name, and what the frame is good for. Read it before choosing
+between the variants of a still.
 
 ## How to combine captures on a stage
 

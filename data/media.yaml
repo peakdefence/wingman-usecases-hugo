@@ -1693,6 +1693,8 @@
 # ---------------------------------------------------------------- Non-security use cases (stage, 10 December 2026)
 # Demo projects "Bank" (records in English) and "Valsts iestāde A" (records in Latvian), 1232×960, sidebar collapsed.
 # Every still exists twice: English interface (fin-*, en-pub-*) and Latvian interface (lv-fin-*, lv-pub-*).
+# notes: not shown on the site; says for each file what is in frame, the interface language, the state of the AI card
+# and any person's name, so the right variant can be picked.
 
 - id: fin-signal-guideline
   file: media/fin-signal-guideline.jpg
@@ -1705,8 +1707,9 @@
   height: 960
   title: { en: "A regulatory change recorded as a signal", lv: "Normatīvā izmaiņa reģistrēta kā signāls" }
   caption:
-    en: "SIGNAL-39973 in the demo project Bank: the supervisor has published an amended outsourcing guideline, in force from 1 April 2027. The description gives the main change, a new §7a on sub-outsourcing chains, under the record's brief."
-    lv: "SIGNAL-39973 demo projektā Bank: uzraugs ir publicējis grozītas ārpakalpojumu vadlīnijas, kas stājas spēkā 2027. gada 1. aprīlī. Aprakstā zem ieraksta kopsavilkuma ir galvenā izmaiņa: jauns §7a par apakšuzņēmēju ķēdēm."
+    en: "SIGNAL-39973 in the demo project Bank: the supervisor has published an amended outsourcing guideline, in force from 1 April 2027. The description gives the main change, a new §7a on sub-outsourcing chains."
+    lv: "SIGNAL-39973 demo projektā Bank: uzraugs ir publicējis grozītas ārpakalpojumu vadlīnijas, kas stājas spēkā 2027. gada 1. aprīlī. Aprakstā ir galvenā izmaiņa: jauns §7a par apakšuzņēmēju ķēdēm."
+  notes: "English interface, records in English. Signal detail page, top of page: id and title, tabs, description starting with DEMO, properties panel with owner and update date, empty tags. No linked records are shown on this signal. Use for: a law or guideline change arriving as a signal. The AI brief card is collapsed to its header. The owner field shows the name Juris Puce."
 
 - id: lv-fin-signal-guideline
   file: media/lv-fin-signal-guideline.jpg
@@ -1720,8 +1723,9 @@
   height: 960
   title: { en: "A regulatory change recorded as a signal", lv: "Normatīvā izmaiņa reģistrēta kā signāls" }
   caption:
-    en: "SIGNAL-39973 in the demo project Bank: the supervisor has published an amended outsourcing guideline, in force from 1 April 2027. The description gives the main change, a new §7a on sub-outsourcing chains, under the record's brief."
-    lv: "SIGNAL-39973 demo projektā Bank: uzraugs ir publicējis grozītas ārpakalpojumu vadlīnijas, kas stājas spēkā 2027. gada 1. aprīlī. Aprakstā zem ieraksta kopsavilkuma ir galvenā izmaiņa: jauns §7a par apakšuzņēmēju ķēdēm."
+    en: "SIGNAL-39973 in the demo project Bank: the supervisor has published an amended outsourcing guideline, in force from 1 April 2027. The description gives the main change, a new §7a on sub-outsourcing chains."
+    lv: "SIGNAL-39973 demo projektā Bank: uzraugs ir publicējis grozītas ārpakalpojumu vadlīnijas, kas stājas spēkā 2027. gada 1. aprīlī. Aprakstā ir galvenā izmaiņa: jauns §7a par apakšuzņēmēju ķēdēm."
+  notes: "Latvian interface, records in English. Signal detail page, top of page: id and title, tabs, description starting with DEMO, properties panel with owner and update date, empty tags. No linked records are shown on this signal. Use for: a law or guideline change arriving as a signal. The AI brief card is open, with Latvian text. The owner field shows the name Juris Puce."
 
 - id: fin-req-list
   file: media/fin-req-list.jpg
@@ -1734,8 +1738,9 @@
   height: 960
   title: { en: "Requirements: a supervisory guideline next to internal rules", lv: "Prasības: uzrauga vadlīnijas līdzās iekšējiem noteikumiem" }
   caption:
-    en: "The six requirements of the demo project Bank, among them outsourcing guideline §7, §9 and the amended §7a, with the AI summary of the portfolio above the list."
-    lv: "Demo projekta Bank sešas prasības, to vidū ārpakalpojumu vadlīniju §7, §9 un grozītais §7a; virs saraksta ir portfeļa MI kopsavilkums."
+    en: "The six requirements of the demo project Bank: outsourcing guideline §7, §9 and the amended §7a, client money rule 3.1, complaints rule 2.4 and internal governance rule 4.2."
+    lv: "Demo projekta Bank sešas prasības: ārpakalpojumu vadlīniju §7, §9 un grozītais §7a, klientu naudas noteikums 3.1, sūdzību noteikums 2.4 un iekšējās pārvaldības noteikums 4.2."
+  notes: "English interface, records in English. Requirements list with six rows (REQ-39932 to REQ-39943); titles are cut after about 45 characters; clause, type and source columns are empty. Use for: obligations from several sources kept in one register, and the amended §7a standing next to §7. The AI portfolio summary card is collapsed to its header."
 
 - id: lv-fin-req-list
   file: media/lv-fin-req-list.jpg
@@ -1749,8 +1754,9 @@
   height: 960
   title: { en: "Requirements: a supervisory guideline next to internal rules", lv: "Prasības: uzrauga vadlīnijas līdzās iekšējiem noteikumiem" }
   caption:
-    en: "The six requirements of the demo project Bank, among them outsourcing guideline §7, §9 and the amended §7a, with the AI summary of the portfolio above the list."
-    lv: "Demo projekta Bank sešas prasības, to vidū ārpakalpojumu vadlīniju §7, §9 un grozītais §7a; virs saraksta ir portfeļa MI kopsavilkums."
+    en: "The six requirements of the demo project Bank: outsourcing guideline §7, §9 and the amended §7a, client money rule 3.1, complaints rule 2.4 and internal governance rule 4.2."
+    lv: "Demo projekta Bank sešas prasības: ārpakalpojumu vadlīniju §7, §9 un grozītais §7a, klientu naudas noteikums 3.1, sūdzību noteikums 2.4 un iekšējās pārvaldības noteikums 4.2."
+  notes: "Latvian interface, records in English. Requirements list with six rows (REQ-39932 to REQ-39943); titles are cut after about 45 characters; clause, type and source columns are empty. Use for: obligations from several sources kept in one register, and the amended §7a standing next to §7. The AI portfolio summary card is open, with Latvian text."
 
 - id: fin-req-outsourcing
   file: media/fin-req-outsourcing.jpg
@@ -1763,8 +1769,9 @@
   height: 960
   title: { en: "A requirement and the control that meets it", lv: "Prasība un kontrole, kas to izpilda" }
   caption:
-    en: "REQ-39932, outsourcing guideline §7 (keep a register of all outsourcing arrangements), with its linked control CTL-39945."
-    lv: "REQ-39932, ārpakalpojumu vadlīniju §7 (uzturēt visu ārpakalpojumu līgumu reģistru), ar saistīto kontroli CTL-39945."
+    en: "REQ-39932, outsourcing guideline §7 (keep a register of all outsourcing arrangements), with its one linked control, CTL-39945."
+    lv: "REQ-39932, ārpakalpojumu vadlīniju §7 (uzturēt visu ārpakalpojumu līgumu reģistru), ar vienu saistīto kontroli CTL-39945."
+  notes: "English interface, records in English. Requirement detail page: title, description, the Related controls table with one row (CTL-39945, title cut), add-related chips, properties (source, type and clause empty), activity. Use for: the link from an obligation to the control that meets it. The AI brief card is collapsed to its header."
 
 - id: lv-fin-req-outsourcing
   file: media/lv-fin-req-outsourcing.jpg
@@ -1778,8 +1785,9 @@
   height: 960
   title: { en: "A requirement and the control that meets it", lv: "Prasība un kontrole, kas to izpilda" }
   caption:
-    en: "REQ-39932, outsourcing guideline §7 (keep a register of all outsourcing arrangements), with its linked control CTL-39945."
-    lv: "REQ-39932, ārpakalpojumu vadlīniju §7 (uzturēt visu ārpakalpojumu līgumu reģistru), ar saistīto kontroli CTL-39945."
+    en: "REQ-39932, outsourcing guideline §7 (keep a register of all outsourcing arrangements), with its one linked control, CTL-39945."
+    lv: "REQ-39932, ārpakalpojumu vadlīniju §7 (uzturēt visu ārpakalpojumu līgumu reģistru), ar vienu saistīto kontroli CTL-39945."
+  notes: "Latvian interface, records in English. Requirement detail page: title, description, the Related controls table with one row (CTL-39945, title cut), add-related chips, properties (source, type and clause empty), activity. Use for: the link from an obligation to the control that meets it. The AI brief card is open, with Latvian text."
 
 - id: fin-ctl-outsourcing-register
   file: media/fin-ctl-outsourcing-register.jpg
@@ -1792,8 +1800,9 @@
   height: 960
   title: { en: "A control with the requirement it meets and the risk it reduces", lv: "Kontrole ar prasību, ko tā izpilda, un risku, ko tā mazina" }
   caption:
-    en: "CTL-39945 'Outsourcing register kept by Procurement' with the risk it reduces (RSK-39961, critical outsourcing provider) and the requirement it meets (REQ-39932, guideline §7)."
-    lv: "CTL-39945 'Outsourcing register kept by Procurement' ar risku, ko tā mazina (RSK-39961, kritisks ārpakalpojuma sniedzējs), un prasību, ko tā izpilda (REQ-39932, vadlīniju §7)."
+    en: "CTL-39945 'Outsourcing register kept by Procurement' with the risk it reduces (RSK-39961, critical outsourcing provider, High, score 10) and the requirement it meets (REQ-39932, guideline §7)."
+    lv: "CTL-39945 'Outsourcing register kept by Procurement' ar risku, ko tā mazina (RSK-39961, kritisks ārpakalpojuma sniedzējs, augsts, vērtējums 10), un prasību, ko tā izpilda (REQ-39932, vadlīniju §7)."
+  notes: "English interface, records in English. Control detail page: title, description, Related risks table (one row) and Related requirements table (one row), properties with status, type, maturity and owner all empty. Use for: what a changed obligation touches, or a control with no owner and no status yet. The AI brief card is collapsed to its header."
 
 - id: lv-fin-ctl-outsourcing-register
   file: media/lv-fin-ctl-outsourcing-register.jpg
@@ -1807,8 +1816,9 @@
   height: 960
   title: { en: "A control with the requirement it meets and the risk it reduces", lv: "Kontrole ar prasību, ko tā izpilda, un risku, ko tā mazina" }
   caption:
-    en: "CTL-39945 'Outsourcing register kept by Procurement' with the risk it reduces (RSK-39961, critical outsourcing provider) and the requirement it meets (REQ-39932, guideline §7)."
-    lv: "CTL-39945 'Outsourcing register kept by Procurement' ar risku, ko tā mazina (RSK-39961, kritisks ārpakalpojuma sniedzējs), un prasību, ko tā izpilda (REQ-39932, vadlīniju §7)."
+    en: "CTL-39945 'Outsourcing register kept by Procurement' with the risk it reduces (RSK-39961, critical outsourcing provider, High, score 10) and the requirement it meets (REQ-39932, guideline §7)."
+    lv: "CTL-39945 'Outsourcing register kept by Procurement' ar risku, ko tā mazina (RSK-39961, kritisks ārpakalpojuma sniedzējs, augsts, vērtējums 10), un prasību, ko tā izpilda (REQ-39932, vadlīniju §7)."
+  notes: "Latvian interface, records in English. Control detail page: title, description, Related risks table (one row) and Related requirements table (one row), properties with status, type, maturity and owner all empty. Use for: what a changed obligation touches, or a control with no owner and no status yet. The AI brief card is open, with Latvian text."
 
 - id: fin-risk-list
   file: media/fin-risk-list.jpg
@@ -1823,6 +1833,7 @@
   caption:
     en: "The nine risks of the demo project Bank sorted by score: payment, client money, outsourcing, supervisory and complaints risks beside two security risks, with severity, score and status."
     lv: "Demo projekta Bank deviņi riski, sakārtoti pēc vērtējuma: maksājumu, klientu naudas, ārpakalpojumu, uzraudzības un sūdzību riski līdzās diviem drošības riskiem, ar smagumu, vērtējumu un statusu."
+  notes: "English interface, records in English. Risk list, 'All risks' quick view, table view: nine rows with id, title (cut), empty owner, severity chip (eight High, one Medium), score 16 to 6, status, update date. Three older rows (RSK-5265, RSK-5256, RSK-5268) are security or IT risks with status Monitored; the six RSK-399xx rows are the demo risks. Use for: a register that is not security-only. The AI portfolio summary is one English line: nine risks, all high or medium, none with an owner."
 
 - id: lv-fin-risk-list
   file: media/lv-fin-risk-list.jpg
@@ -1838,6 +1849,7 @@
   caption:
     en: "The nine risks of the demo project Bank sorted by score: payment, client money, outsourcing, supervisory and complaints risks beside two security risks, with severity, score and status."
     lv: "Demo projekta Bank deviņi riski, sakārtoti pēc vērtējuma: maksājumu, klientu naudas, ārpakalpojumu, uzraudzības un sūdzību riski līdzās diviem drošības riskiem, ar smagumu, vērtējumu un statusu."
+  notes: "Latvian interface, records in English. Risk list, 'All risks' quick view, table view: nine rows with id, title (cut), empty owner, severity chip (eight High, one Medium), score 16 to 6, status, update date. Three older rows (RSK-5265, RSK-5256, RSK-5268) are security or IT risks with status Monitored; the six RSK-399xx rows are the demo risks. Use for: a register that is not security-only. The AI portfolio summary is one Latvian line with the same content."
 
 - id: fin-risk-matrix
   file: media/fin-risk-matrix.jpg
@@ -1850,8 +1862,9 @@
   height: 960
   title: { en: "Risk matrix: impact by likelihood", lv: "Risku matrica: ietekme pret varbūtību" }
   caption:
-    en: "The same nine risks placed on the 5×5 matrix of impact and likelihood, with the list of risks and their severity on the right."
-    lv: "Tie paši deviņi riski 5×5 ietekmes un varbūtības matricā; labajā pusē risku saraksts ar smagumu."
+    en: "The nine risks of the demo project Bank on the 5×5 matrix of impact and likelihood, with the full titles of the risks and their severity listed on the right."
+    lv: "Demo projekta Bank deviņi riski 5×5 ietekmes un varbūtības matricā; labajā pusē risku pilni nosaukumi un smagums."
+  notes: "English interface, records in English. Risk list in matrix view: eight red cells and one amber cell with counts, axis labels, and on the right the list of all nine risks with full titles. Use for: reporting the risk picture to management; the only frame where the risk titles are not cut. The AI portfolio summary is one English line."
 
 - id: lv-fin-risk-matrix
   file: media/lv-fin-risk-matrix.jpg
@@ -1865,8 +1878,9 @@
   height: 960
   title: { en: "Risk matrix: impact by likelihood", lv: "Risku matrica: ietekme pret varbūtību" }
   caption:
-    en: "The same nine risks placed on the 5×5 matrix of impact and likelihood, with the list of risks and their severity on the right."
-    lv: "Tie paši deviņi riski 5×5 ietekmes un varbūtības matricā; labajā pusē risku saraksts ar smagumu."
+    en: "The nine risks of the demo project Bank on the 5×5 matrix of impact and likelihood, with the full titles of the risks and their severity listed on the right."
+    lv: "Demo projekta Bank deviņi riski 5×5 ietekmes un varbūtības matricā; labajā pusē risku pilni nosaukumi un smagums."
+  notes: "Latvian interface, records in English. Risk list in matrix view: eight red cells and one amber cell with counts, axis labels, and on the right the list of all nine risks with full titles. Use for: reporting the risk picture to management; the only frame where the risk titles are not cut. The AI portfolio summary is one Latvian line."
 
 - id: fin-risk-hierarchy
   file: media/fin-risk-hierarchy.jpg
@@ -1879,8 +1893,9 @@
   height: 960
   title: { en: "An enterprise risk with its process-level risks", lv: "Uzņēmuma līmeņa risks ar procesu līmeņa riskiem" }
   caption:
-    en: "RSK-39967 'Operational risk' (score 12) with its three child risks: critical outsourcing provider, client money reconciliation break and payment released to the wrong beneficiary."
-    lv: "RSK-39967 'Operational risk' (vērtējums 12) ar trim apakšriskiem: kritisks ārpakalpojuma sniedzējs, klientu naudas saskaņošanas kļūda un maksājums nepareizam saņēmējam."
+    en: "RSK-39967 'Operational risk' (High, score 12) with its three child risks: critical outsourcing provider (10), client money reconciliation break (8) and payment released to the wrong beneficiary (9)."
+    lv: "RSK-39967 'Operational risk' (augsts, vērtējums 12) ar trim apakšriskiem: kritisks ārpakalpojuma sniedzējs (10), klientu naudas saskaņošanas kļūda (8) un maksājums nepareizam saņēmējam (9)."
+  notes: "English interface, records in English. Risk detail page: title, the Risk review box ('No review in progress', Start review button), description, the Child risks table with three rows, properties with score 12 (4 × 3), no owner. Use for: process risks rolling up into an enterprise risk. The AI brief card is open, with English text."
 
 - id: lv-fin-risk-hierarchy
   file: media/lv-fin-risk-hierarchy.jpg
@@ -1894,8 +1909,9 @@
   height: 960
   title: { en: "An enterprise risk with its process-level risks", lv: "Uzņēmuma līmeņa risks ar procesu līmeņa riskiem" }
   caption:
-    en: "RSK-39967 'Operational risk' (score 12) with its three child risks: critical outsourcing provider, client money reconciliation break and payment released to the wrong beneficiary."
-    lv: "RSK-39967 'Operational risk' (vērtējums 12) ar trim apakšriskiem: kritisks ārpakalpojuma sniedzējs, klientu naudas saskaņošanas kļūda un maksājums nepareizam saņēmējam."
+    en: "RSK-39967 'Operational risk' (High, score 12) with its three child risks: critical outsourcing provider (10), client money reconciliation break (8) and payment released to the wrong beneficiary (9)."
+    lv: "RSK-39967 'Operational risk' (augsts, vērtējums 12) ar trim apakšriskiem: kritisks ārpakalpojuma sniedzējs (10), klientu naudas saskaņošanas kļūda (8) un maksājums nepareizam saņēmējam (9)."
+  notes: "Latvian interface, records in English. Risk detail page: title, the Risk review box ('No review in progress', Start review button), description, the Child risks table with three rows, properties with score 12 (4 × 3), no owner. Use for: process risks rolling up into an enterprise risk. The AI brief card is open, with Latvian text."
 
 - id: fin-risk-loss-event
   file: media/fin-risk-loss-event.jpg
@@ -1908,8 +1924,9 @@
   height: 960
   title: { en: "A risk with its loss event and its control", lv: "Risks ar zaudējumu gadījumu un kontroli" }
   caption:
-    en: "RSK-39957 'Payment released to the wrong beneficiary' (score 9) with the linked incident, the EUR 18,400 loss event, and control CTL-39949, four-eyes approval of payments."
-    lv: "RSK-39957 'Payment released to the wrong beneficiary' (vērtējums 9) ar saistīto incidentu, 18 400 EUR zaudējumu gadījumu, un kontroli CTL-39949, četru acu principu maksājumu apstiprināšanā."
+    en: "RSK-39957 'Payment released to the wrong beneficiary' (High, score 9) with the linked incident, the EUR 18,400 loss event, and control CTL-39949, four-eyes approval of payments."
+    lv: "RSK-39957 'Payment released to the wrong beneficiary' (augsts, vērtējums 9) ar saistīto incidentu, 18 400 EUR zaudējumu gadījumu, un kontroli CTL-39949, četru acu principu maksājumu apstiprināšanā."
+  notes: "English interface, records in English. Risk detail page: title, Risk review box, description, Related incidents table (INCIDENT-39969) and Related controls table (CTL-39949), properties with score 9 (3 × 3), no owner. Use for: what happened since the last assessment of a risk. The AI brief card is collapsed to its header. The Parent risks table (RSK-39967 Operational risk) is also in frame. The incident row shows the name Juris Puce."
 
 - id: lv-fin-risk-loss-event
   file: media/lv-fin-risk-loss-event.jpg
@@ -1923,8 +1940,9 @@
   height: 960
   title: { en: "A risk with its loss event and its control", lv: "Risks ar zaudējumu gadījumu un kontroli" }
   caption:
-    en: "RSK-39957 'Payment released to the wrong beneficiary' (score 9) with the linked incident, the EUR 18,400 loss event, and control CTL-39949, four-eyes approval of payments."
-    lv: "RSK-39957 'Payment released to the wrong beneficiary' (vērtējums 9) ar saistīto incidentu, 18 400 EUR zaudējumu gadījumu, un kontroli CTL-39949, četru acu principu maksājumu apstiprināšanā."
+    en: "RSK-39957 'Payment released to the wrong beneficiary' (High, score 9) with the linked incident, the EUR 18,400 loss event, and control CTL-39949, four-eyes approval of payments."
+    lv: "RSK-39957 'Payment released to the wrong beneficiary' (augsts, vērtējums 9) ar saistīto incidentu, 18 400 EUR zaudējumu gadījumu, un kontroli CTL-39949, četru acu principu maksājumu apstiprināšanā."
+  notes: "Latvian interface, records in English. Risk detail page: title, Risk review box, description, Related incidents table (INCIDENT-39969) and Related controls table (CTL-39949), properties with score 9 (3 × 3), no owner. Use for: what happened since the last assessment of a risk. The AI brief card is open, with Latvian text. The Parent risks table is cut off at the bottom. The incident row shows the name Juris Puce."
 
 - id: fin-incident-loss
   file: media/fin-incident-loss.jpg
@@ -1939,6 +1957,7 @@
   caption:
     en: "INCIDENT-39969: on 2026-11-18 a supplier payment of EUR 18,400 was released to an outdated account; EUR 12,000 was recovered and EUR 6,400 written off. The triage fields are still empty."
     lv: "INCIDENT-39969: 2026-11-18 piegādātāja maksājums 18 400 EUR apmērā nosūtīts uz novecojušu kontu; 12 000 EUR atgūti, 6 400 EUR norakstīti. Šķirošanas lauki vēl nav aizpildīti."
+  notes: "English interface, records in English. Incident detail page: title, an amber banner saying the awareness time is not set so no notification deadline can be computed, description, empty mitigation recommendations, the Triage box with all fields unset, properties. The banner and the notification fields come from security incident handling and may distract in a loss-event story. Two custom field labels are in Latvian in both variants. The AI brief card is collapsed to its header. The owner field shows the name Juris Puce."
 
 - id: lv-fin-incident-loss
   file: media/lv-fin-incident-loss.jpg
@@ -1954,6 +1973,7 @@
   caption:
     en: "INCIDENT-39969: on 2026-11-18 a supplier payment of EUR 18,400 was released to an outdated account; EUR 12,000 was recovered and EUR 6,400 written off. The triage fields are still empty."
     lv: "INCIDENT-39969: 2026-11-18 piegādātāja maksājums 18 400 EUR apmērā nosūtīts uz novecojušu kontu; 12 000 EUR atgūti, 6 400 EUR norakstīti. Šķirošanas lauki vēl nav aizpildīti."
+  notes: "Latvian interface, records in English. Incident detail page: title, an amber banner saying the awareness time is not set so no notification deadline can be computed, description, empty mitigation recommendations, the Triage box with all fields unset, properties. The banner and the notification fields come from security incident handling and may distract in a loss-event story. Two custom field labels are in Latvian in both variants. The AI brief card is open, with Latvian text. The owner field shows the name Juris Puce."
 
 - id: fin-signal-kri
   file: media/fin-signal-kri.jpg
@@ -1968,6 +1988,7 @@
   caption:
     en: "SIGNAL-39975: the monthly count of manually corrected payments reached 14 in November 2026 against a threshold of 8."
     lv: "SIGNAL-39975: manuāli laboto maksājumu skaits 2026. gada novembrī sasniedza 14 pie sliekšņa 8."
+  notes: "English interface, records in English. Signal detail page: title 'Key risk indicator: payment corrections above threshold (14 this month, limit 8)', a one-sentence description, properties with owner and date. No linked records, mostly empty page. Use for: an indicator breach arriving as a signal. The AI brief card is collapsed to its header. The owner field shows the name Juris Puce."
 
 - id: lv-fin-signal-kri
   file: media/lv-fin-signal-kri.jpg
@@ -1983,6 +2004,7 @@
   caption:
     en: "SIGNAL-39975: the monthly count of manually corrected payments reached 14 in November 2026 against a threshold of 8."
     lv: "SIGNAL-39975: manuāli laboto maksājumu skaits 2026. gada novembrī sasniedza 14 pie sliekšņa 8."
+  notes: "Latvian interface, records in English. Signal detail page: title 'Key risk indicator: payment corrections above threshold (14 this month, limit 8)', a one-sentence description, properties with owner and date. No linked records, mostly empty page. Use for: an indicator breach arriving as a signal. The AI brief card is open, with Latvian text. The owner field shows the name Juris Puce."
 
 - id: fin-ctl-four-eyes
   file: media/fin-ctl-four-eyes.jpg
@@ -1995,8 +2017,9 @@
   height: 960
   title: { en: "A control and the risk it reduces", lv: "Kontrole un risks, ko tā mazina" }
   caption:
-    en: "CTL-39949 'Four-eyes approval of payments above EUR 10,000' with the linked risk RSK-39957, payment released to the wrong beneficiary."
-    lv: "CTL-39949 'Four-eyes approval of payments above EUR 10,000' ar saistīto risku RSK-39957, maksājums nepareizam saņēmējam."
+    en: "CTL-39949 'Four-eyes approval of payments above EUR 10,000' with the linked risk RSK-39957, payment released to the wrong beneficiary (High, score 9)."
+    lv: "CTL-39949 'Four-eyes approval of payments above EUR 10,000' ar saistīto risku RSK-39957, maksājums nepareizam saņēmējam (augsts, vērtējums 9)."
+  notes: "English interface, records in English. Control detail page: title, description (a second person checks beneficiary and amount before release), Related risks table with one row, properties with status, type, maturity and owner empty. Use for: the control an owner assesses; the control that failed in the EUR 18,400 loss event. The AI brief card is collapsed to its header."
 
 - id: lv-fin-ctl-four-eyes
   file: media/lv-fin-ctl-four-eyes.jpg
@@ -2010,8 +2033,9 @@
   height: 960
   title: { en: "A control and the risk it reduces", lv: "Kontrole un risks, ko tā mazina" }
   caption:
-    en: "CTL-39949 'Four-eyes approval of payments above EUR 10,000' with the linked risk RSK-39957, payment released to the wrong beneficiary."
-    lv: "CTL-39949 'Four-eyes approval of payments above EUR 10,000' ar saistīto risku RSK-39957, maksājums nepareizam saņēmējam."
+    en: "CTL-39949 'Four-eyes approval of payments above EUR 10,000' with the linked risk RSK-39957, payment released to the wrong beneficiary (High, score 9)."
+    lv: "CTL-39949 'Four-eyes approval of payments above EUR 10,000' ar saistīto risku RSK-39957, maksājums nepareizam saņēmējam (augsts, vērtējums 9)."
+  notes: "Latvian interface, records in English. Control detail page: title, description (a second person checks beneficiary and amount before release), Related risks table with one row, properties with status, type, maturity and owner empty. Use for: the control an owner assesses; the control that failed in the EUR 18,400 loss event. The AI brief card is open, with Latvian text."
 
 - id: fin-brief-top
   file: media/fin-brief-top.jpg
@@ -2026,6 +2050,7 @@
   caption:
     en: "The state of the programme for the demo project Bank: where risk concentrates (payment processing and client money, payment corrections, outsourcing), coverage and control, and a watch list."
     lv: "Programmas stāvoklis demo projektam Bank: kur koncentrējas risks (maksājumu apstrāde un klientu nauda, maksājumu labojumi, ārpakalpojumi), pārklājums un kontrole, un novērošanas saraksts."
+  notes: "English interface, records in English. Home dashboard: the 'State of the program' text fills the frame, with sections State of the program, Where risk concentrates (four bullets, one of them a data exfiltration incident from older records), Coverage & control, Watch list (five items). The top of the 'For you' box is cut at the bottom. The text itself says most records are marked DEMO and calls the register partly populated. The brief text is in English. The 'For you' line shows the name Juris Puce."
 
 - id: lv-fin-brief-top
   file: media/lv-fin-brief-top.jpg
@@ -2041,6 +2066,7 @@
   caption:
     en: "The state of the programme for the demo project Bank: where risk concentrates (payment processing and client money, payment corrections, outsourcing), coverage and control, and a watch list."
     lv: "Programmas stāvoklis demo projektam Bank: kur koncentrējas risks (maksājumu apstrāde un klientu nauda, maksājumu labojumi, ārpakalpojumi), pārklājums un kontrole, un novērošanas saraksts."
+  notes: "Latvian interface, records in English. Home dashboard: the 'State of the program' text fills the frame, with sections State of the program, Where risk concentrates (four bullets, one of them a data exfiltration incident from older records), Coverage & control, Watch list (five items). The top of the 'For you' box is cut at the bottom. The text itself says most records are marked DEMO and calls the register partly populated. The brief text is in English under Latvian interface labels. The 'For you' line shows the name Juris Puce."
 
 - id: en-pub-audit
   file: media/en-pub-audit.jpg
@@ -2054,8 +2080,9 @@
   height: 960
   title: { en: "A state audit with its actions and recommendations", lv: "Valsts revīzija ar uzdevumiem un ieteikumiem" }
   caption:
-    en: "AUD-40025, a performance audit by Valsts kontrole (the State Audit Office) of procurement and contract management, with its four linked tasks and four findings rated as minor or major nonconformity or opportunity for improvement."
-    lv: "AUD-40025, Valsts kontroles lietderības revīzija par iepirkumu un līgumu pārvaldību, ar četriem saistītiem uzdevumiem un četriem konstatējumiem, kas novērtēti kā neliela vai būtiska neatbilstība vai uzlabojumu iespēja."
+    en: "AUD-40025, a performance audit by Valsts kontrole (the State Audit Office) of procurement and contract management, with its four linked tasks and four findings: two minor nonconformities, one major and one opportunity for improvement."
+    lv: "AUD-40025, Valsts kontroles lietderības revīzija par iepirkumu un līgumu pārvaldību, ar četriem saistītiem uzdevumiem un četriem konstatējumiem: divas nelielas neatbilstības, viena būtiska un viena uzlabojumu iespēja."
+  notes: "English interface, records in Latvian. Audit detail page scrolled to the end: the page title is out of frame (the id is in the breadcrumb and the title is repeated in the brief text). In frame: end of the AI brief card, description, Related tasks table (TSK-40068 to TSK-40074, titles cut, no assignee), Findings list (FND-40092 to FND-40099, all Open) with verdict chips, empty custom audit date fields. Use for: recommendations recorded once under their audit. The visible part of the AI brief is in Latvian."
 
 - id: lv-pub-audit
   file: media/lv-pub-audit.jpg
@@ -2069,8 +2096,9 @@
   height: 960
   title: { en: "A state audit with its actions and recommendations", lv: "Valsts revīzija ar uzdevumiem un ieteikumiem" }
   caption:
-    en: "AUD-40025, a performance audit by Valsts kontrole (the State Audit Office) of procurement and contract management, with its four linked tasks and four findings rated as minor or major nonconformity or opportunity for improvement."
-    lv: "AUD-40025, Valsts kontroles lietderības revīzija par iepirkumu un līgumu pārvaldību, ar četriem saistītiem uzdevumiem un četriem konstatējumiem, kas novērtēti kā neliela vai būtiska neatbilstība vai uzlabojumu iespēja."
+    en: "AUD-40025, a performance audit by Valsts kontrole (the State Audit Office) of procurement and contract management, with its four linked tasks and four findings: two minor nonconformities, one major and one opportunity for improvement."
+    lv: "AUD-40025, Valsts kontroles lietderības revīzija par iepirkumu un līgumu pārvaldību, ar četriem saistītiem uzdevumiem un četriem konstatējumiem: divas nelielas neatbilstības, viena būtiska un viena uzlabojumu iespēja."
+  notes: "Latvian interface, records in Latvian. Audit detail page scrolled to the end: the page title is out of frame (the id is in the breadcrumb and the title is repeated in the brief text). In frame: end of the AI brief card, description, Related tasks table (TSK-40068 to TSK-40074, titles cut, no assignee), Findings list (FND-40092 to FND-40099, all Open) with verdict chips, empty custom audit date fields. Use for: recommendations recorded once under their audit. The visible part of the AI brief is in Latvian."
 
 - id: en-pub-finding
   file: media/en-pub-finding.jpg
@@ -2084,8 +2112,9 @@
   height: 960
   title: { en: "A recommendation with its requirement and control", lv: "Ieteikums ar prasību un kontroli" }
   caption:
-    en: "FND-40094, recommendation 2 (document conflict-of-interest declarations before every procurement), under its audit AUD-40025, with the linked requirement REQ-40053 and control CTL-40056."
-    lv: "FND-40094, 2. ieteikums (dokumentēt interešu konflikta apliecinājumus pirms katra iepirkuma), zem revīzijas AUD-40025, ar saistīto prasību REQ-40053 un kontroli CTL-40056."
+    en: "FND-40094, recommendation 2 (document conflict-of-interest declarations before every procurement, to be implemented by 2026-12-31), under its audit AUD-40025, with the linked requirement REQ-40053 and control CTL-40056."
+    lv: "FND-40094, 2. ieteikums (dokumentēt interešu konflikta apliecinājumus pirms katra iepirkuma, ieviešanas termiņš 2026-12-31), zem revīzijas AUD-40025, ar saistīto prasību REQ-40053 un kontroli CTL-40056."
+  notes: "English interface, records in Latvian. Finding detail page scrolled to the end: the title and the verdict chip (major nonconformity) are out of frame; the id is in the breadcrumb. In frame: description, the Audit row, empty Root cause, Impact and Recommendation sections, Related requirements and Related controls tables with one row each, status Open, no remediation date. Use for: a recommendation tied to the rule and the control it concerns. The last lines of the AI brief are in Latvian."
 
 - id: lv-pub-finding
   file: media/lv-pub-finding.jpg
@@ -2099,15 +2128,16 @@
   height: 960
   title: { en: "A recommendation with its requirement and control", lv: "Ieteikums ar prasību un kontroli" }
   caption:
-    en: "FND-40094, recommendation 2 (document conflict-of-interest declarations before every procurement), under its audit AUD-40025, with the linked requirement REQ-40053 and control CTL-40056."
-    lv: "FND-40094, 2. ieteikums (dokumentēt interešu konflikta apliecinājumus pirms katra iepirkuma), zem revīzijas AUD-40025, ar saistīto prasību REQ-40053 un kontroli CTL-40056."
+    en: "FND-40094, recommendation 2 (document conflict-of-interest declarations before every procurement, to be implemented by 2026-12-31), under its audit AUD-40025, with the linked requirement REQ-40053 and control CTL-40056."
+    lv: "FND-40094, 2. ieteikums (dokumentēt interešu konflikta apliecinājumus pirms katra iepirkuma, ieviešanas termiņš 2026-12-31), zem revīzijas AUD-40025, ar saistīto prasību REQ-40053 un kontroli CTL-40056."
+  notes: "Latvian interface, records in Latvian. Finding detail page scrolled to the end: the title and the verdict chip (major nonconformity) are out of frame; the id is in the breadcrumb. In frame: description, the Audit row, empty Root cause, Impact and Recommendation sections, Related requirements and Related controls tables with one row each, status Open, no remediation date. Use for: a recommendation tied to the rule and the control it concerns. The last lines of the AI brief are in Latvian."
 
 - id: en-pub-task-list
   file: media/en-pub-task-list.jpg
   type: image
   area: tasks
   action: false
-  entities: [task]
+  entities: [task, person]
   env: stage
   lang: en
   width: 1232
@@ -2116,13 +2146,14 @@
   caption:
     en: "All tasks sorted by last update: the four actions from the audit, TSK-40068 to TSK-40074, with due dates from 30.11.26 to 30.06.27, among recurring review tasks."
     lv: "Visi uzdevumi, sakārtoti pēc pēdējā atjauninājuma: četri revīzijas uzdevumi, no TSK-40068 līdz TSK-40074, ar termiņiem no 30.11.26 līdz 30.06.27, starp atkārtotiem pārskata uzdevumiem."
+  notes: "English interface, records in Latvian. Task list, 'All tasks' quick view (35 tasks), sorted by Updated, newest first; 13 rows in frame. Rows 3 to 6 are the audit actions, with no assignee, status or priority. Other rows are generated review tasks (Recurring and Review chips) and the policy review task TSK-40076. The list cannot be filtered by audit, so the audit actions are not isolated. Rows lower down show the names Juris Puce and a cut 'Wingman …'. The AI portfolio summary is open, in Latvian."
 
 - id: lv-pub-task-list
   file: media/lv-pub-task-list.jpg
   type: image
   area: tasks
   action: false
-  entities: [task]
+  entities: [task, person]
   env: stage
   lang: lv
   width: 1232
@@ -2131,6 +2162,7 @@
   caption:
     en: "All tasks sorted by last update: the four actions from the audit, TSK-40068 to TSK-40074, with due dates from 30.11.26 to 30.06.27, among recurring review tasks."
     lv: "Visi uzdevumi, sakārtoti pēc pēdējā atjauninājuma: četri revīzijas uzdevumi, no TSK-40068 līdz TSK-40074, ar termiņiem no 30.11.26 līdz 30.06.27, starp atkārtotiem pārskata uzdevumiem."
+  notes: "Latvian interface, records in Latvian. Task list, 'All tasks' quick view (35 tasks), sorted by Updated, newest first; 13 rows in frame. Rows 3 to 6 are the audit actions, with no assignee, status or priority. Other rows are generated review tasks (Recurring and Review chips) and the policy review task TSK-40076. The list cannot be filtered by audit, so the audit actions are not isolated. Rows lower down show the names Juris Puce and a cut 'Wingman …'. The AI portfolio summary is open, in Latvian."
 
 - id: en-pub-task-overdue
   file: media/en-pub-task-overdue.jpg
@@ -2144,8 +2176,9 @@
   height: 960
   title: { en: "Overdue actions", lv: "Nokavētie uzdevumi" }
   caption:
-    en: "The Overdue view lists open tasks with a deadline before today; at the top is TSK-40070 from the audit, due 30.11.26."
-    lv: "Skats „Nokavēti” rāda atvērtos uzdevumus, kuru termiņš ir pagājis; augšā ir revīzijas uzdevums TSK-40070 ar termiņu 30.11.26."
+    en: "The Overdue view lists the four open tasks with a deadline before 2026-12-10; at the top is TSK-40070 from the audit, due 30.11.26."
+    lv: "Skats „Nokavēti” rāda četrus atvērtos uzdevumus, kuru termiņš ir pirms 2026-12-10; augšā ir revīzijas uzdevums TSK-40070 ar termiņu 30.11.26."
+  notes: "English interface, records in Latvian. Task list, 'Overdue' quick view: filter chips 'Deadline Date is before 2026-12-10' and 'Status is none of Pabeigts', four rows. Only the first row belongs to the audit; the other three are older tasks (a risk review, two supplier assessment tasks). One assignee is shown as a cut 'Wingman …'. Use for: late actions listed by name. The AI portfolio summary is open, in Latvian."
 
 - id: lv-pub-task-overdue
   file: media/lv-pub-task-overdue.jpg
@@ -2159,8 +2192,9 @@
   height: 960
   title: { en: "Overdue actions", lv: "Nokavētie uzdevumi" }
   caption:
-    en: "The Overdue view lists open tasks with a deadline before today; at the top is TSK-40070 from the audit, due 30.11.26."
-    lv: "Skats „Nokavēti” rāda atvērtos uzdevumus, kuru termiņš ir pagājis; augšā ir revīzijas uzdevums TSK-40070 ar termiņu 30.11.26."
+    en: "The Overdue view lists the four open tasks with a deadline before 2026-12-10; at the top is TSK-40070 from the audit, due 30.11.26."
+    lv: "Skats „Nokavēti” rāda četrus atvērtos uzdevumus, kuru termiņš ir pirms 2026-12-10; augšā ir revīzijas uzdevums TSK-40070 ar termiņu 30.11.26."
+  notes: "Latvian interface, records in Latvian. Task list, 'Overdue' quick view: filter chips 'Deadline Date is before 2026-12-10' and 'Status is none of Pabeigts', four rows. Only the first row belongs to the audit; the other three are older tasks (a risk review, two supplier assessment tasks). One assignee is shown as a cut 'Wingman …'. Use for: late actions listed by name. The AI portfolio summary is open, in Latvian."
 
 - id: en-pub-ctl-conflict
   file: media/en-pub-ctl-conflict.jpg
@@ -2174,8 +2208,9 @@
   height: 960
   title: { en: "A control with its document, risk, requirements and finding", lv: "Kontrole ar dokumentu, risku, prasībām un konstatējumu" }
   caption:
-    en: "CTL-40056, the check of conflict-of-interest declarations before bids are opened, with the document that describes it (DOC-40163), risk RSK-40062, two requirements and the audit finding FND-40094."
-    lv: "CTL-40056, interešu konflikta apliecinājumu pārbaude pirms piedāvājumu atvēršanas, ar dokumentu, kas to apraksta (DOC-40163), risku RSK-40062, divām prasībām un revīzijas konstatējumu FND-40094."
+    en: "CTL-40056, the check of conflict-of-interest declarations before bids are opened, with the document that describes it (DOC-40163), risk RSK-40062 (High, score 12), two requirements and the audit finding FND-40094."
+    lv: "CTL-40056, interešu konflikta apliecinājumu pārbaude pirms piedāvājumu atvēršanas, ar dokumentu, kas to apraksta (DOC-40163), risku RSK-40062 (augsts, vērtējums 12), divām prasībām un revīzijas konstatējumu FND-40094."
+  notes: "English interface, records in Latvian. Control detail page scrolled to the end: the title is out of frame; the id is in the breadcrumb. In frame: description, Related documents (one row), Related risks (one row), Related requirements (REQ-40053, REQ-40051) and Findings (FND-40094, major nonconformity, Open). The frame with the most kinds of linked records. Use for: what a policy change or a repeated recommendation touches. Only the last line of the AI brief card is in frame."
 
 - id: lv-pub-ctl-conflict
   file: media/lv-pub-ctl-conflict.jpg
@@ -2189,8 +2224,9 @@
   height: 960
   title: { en: "A control with its document, risk, requirements and finding", lv: "Kontrole ar dokumentu, risku, prasībām un konstatējumu" }
   caption:
-    en: "CTL-40056, the check of conflict-of-interest declarations before bids are opened, with the document that describes it (DOC-40163), risk RSK-40062, two requirements and the audit finding FND-40094."
-    lv: "CTL-40056, interešu konflikta apliecinājumu pārbaude pirms piedāvājumu atvēršanas, ar dokumentu, kas to apraksta (DOC-40163), risku RSK-40062, divām prasībām un revīzijas konstatējumu FND-40094."
+    en: "CTL-40056, the check of conflict-of-interest declarations before bids are opened, with the document that describes it (DOC-40163), risk RSK-40062 (High, score 12), two requirements and the audit finding FND-40094."
+    lv: "CTL-40056, interešu konflikta apliecinājumu pārbaude pirms piedāvājumu atvēršanas, ar dokumentu, kas to apraksta (DOC-40163), risku RSK-40062 (augsts, vērtējums 12), divām prasībām un revīzijas konstatējumu FND-40094."
+  notes: "Latvian interface, records in Latvian. Control detail page scrolled to the end: the title is out of frame; the id is in the breadcrumb. In frame: description, Related documents (one row), Related risks (one row), Related requirements (REQ-40053, REQ-40051) and Findings (FND-40094, major nonconformity, Open). The frame with the most kinds of linked records. Use for: what a policy change or a repeated recommendation touches. Only the last line of the AI brief card is in frame."
 
 - id: en-pub-doc-list
   file: media/en-pub-doc-list.jpg
@@ -2204,8 +2240,9 @@
   height: 960
   title: { en: "The document list with a procurement procedure", lv: "Dokumentu saraksts ar iepirkumu kārtību" }
   caption:
-    en: "The documents of the demo project: 'Iepirkumu organizēšanas kārtība (v2.1)', with no owner or version yet, and the information security policy, with the AI summary of the portfolio above the list."
-    lv: "Demo projekta dokumenti: „Iepirkumu organizēšanas kārtība (v2.1)”, kam vēl nav īpašnieka un versijas, un informācijas drošības politika; virs saraksta ir portfeļa MI kopsavilkums."
+    en: "The two documents of the demo project: 'Iepirkumu organizēšanas kārtība (v2.1)', with no owner or version recorded, and the information security policy, version 1.1, with an owner."
+    lv: "Demo projekta divi dokumenti: „Iepirkumu organizēšanas kārtība (v2.1)”, kam nav norādīts īpašnieks un versija, un informācijas drošības politika, versija 1.1, ar īpašnieku."
+  notes: "English interface, records in Latvian. Document list with two rows (DOC-40163, DOC-9421) and columns id, title, owner, version, updated; most of the frame is empty. The second row is a security policy and shows the owner name Juris Puce. Use for: a register of internal rules where a missing owner is visible. The AI portfolio summary is open, one Latvian line."
 
 - id: lv-pub-doc-list
   file: media/lv-pub-doc-list.jpg
@@ -2219,8 +2256,9 @@
   height: 960
   title: { en: "The document list with a procurement procedure", lv: "Dokumentu saraksts ar iepirkumu kārtību" }
   caption:
-    en: "The documents of the demo project: 'Iepirkumu organizēšanas kārtība (v2.1)', with no owner or version yet, and the information security policy, with the AI summary of the portfolio above the list."
-    lv: "Demo projekta dokumenti: „Iepirkumu organizēšanas kārtība (v2.1)”, kam vēl nav īpašnieka un versijas, un informācijas drošības politika; virs saraksta ir portfeļa MI kopsavilkums."
+    en: "The two documents of the demo project: 'Iepirkumu organizēšanas kārtība (v2.1)', with no owner or version recorded, and the information security policy, version 1.1, with an owner."
+    lv: "Demo projekta divi dokumenti: „Iepirkumu organizēšanas kārtība (v2.1)”, kam nav norādīts īpašnieks un versija, un informācijas drošības politika, versija 1.1, ar īpašnieku."
+  notes: "Latvian interface, records in Latvian. Document list with two rows (DOC-40163, DOC-9421) and columns id, title, owner, version, updated; most of the frame is empty. The second row is a security policy and shows the owner name Juris Puce. Use for: a register of internal rules where a missing owner is visible. The AI portfolio summary is open, one Latvian line."
 
 - id: en-pub-doc-policy
   file: media/en-pub-doc-policy.jpg
@@ -2236,6 +2274,7 @@
   caption:
     en: "DOC-40163 'Iepirkumu organizēšanas kārtība (v2.1)' with its three linked controls and requirement REQ-40053; owner, approval and last review date are still empty."
     lv: "DOC-40163 „Iepirkumu organizēšanas kārtība (v2.1)” ar trim saistītām kontrolēm un prasību REQ-40053; īpašnieks, apstiprinājums un pēdējās pārskatīšanas datums vēl nav norādīti."
+  notes: "English interface, records in Latvian. Document detail page, top of page: title, an empty description placeholder, Related controls (CTL-40056, CTL-40058, CTL-40060), Related requirements (one row), the header of Related tasks (2) cut at the bottom, properties with owner, version, Approved checkbox unticked, approval and last reviewed dates empty, file name, indexing status. Use for: a policy as a record tied to controls, and a policy not yet approved. The AI brief card is open, with Latvian text."
 
 - id: lv-pub-doc-policy
   file: media/lv-pub-doc-policy.jpg
@@ -2251,6 +2290,7 @@
   caption:
     en: "DOC-40163 'Iepirkumu organizēšanas kārtība (v2.1)' with its three linked controls and requirement REQ-40053; owner, approval and last review date are still empty."
     lv: "DOC-40163 „Iepirkumu organizēšanas kārtība (v2.1)” ar trim saistītām kontrolēm un prasību REQ-40053; īpašnieks, apstiprinājums un pēdējās pārskatīšanas datums vēl nav norādīti."
+  notes: "Latvian interface, records in Latvian. Document detail page, top of page: title, an empty description placeholder, Related controls (CTL-40056, CTL-40058, CTL-40060), Related requirements (one row), the header of Related tasks (2) cut at the bottom, properties with owner, version, Approved checkbox unticked, approval and last reviewed dates empty, file name, indexing status. Use for: a policy as a record tied to controls, and a policy not yet approved. The AI brief card is open, with Latvian text."
 
 - id: en-pub-policy-review-task
   file: media/en-pub-policy-review-task.jpg
@@ -2264,8 +2304,9 @@
   height: 960
   title: { en: "The yearly review of a policy as a task", lv: "Politikas ikgadējā pārskatīšana kā uzdevums" }
   caption:
-    en: "TSK-40076, the yearly review of the procurement procedure, due 15.12.26, with the linked document DOC-40163."
-    lv: "TSK-40076, iepirkumu organizēšanas kārtības ikgadējā pārskatīšana ar termiņu 15.12.26 un saistīto dokumentu DOC-40163."
+    en: "TSK-40076, the yearly review of the procurement procedure, due 15.12.26, with the linked document DOC-40163; no assignee, priority or status yet."
+    lv: "TSK-40076, iepirkumu organizēšanas kārtības ikgadējā pārskatīšana ar termiņu 15.12.26 un saistīto dokumentu DOC-40163; atbildīgais, prioritāte un statuss vēl nav norādīti."
+  notes: "English interface, records in Latvian. Task detail page, top of page: title 'Pārskatīt Iepirkumu organizēšanas kārtību (ikgadējā pārskatīšana)', description, Related documents table with one row, properties with due date and a Mark complete button. Use for: a document review arriving as a task before its date. The AI brief card is open, with Latvian text."
 
 - id: lv-pub-policy-review-task
   file: media/lv-pub-policy-review-task.jpg
@@ -2279,8 +2320,9 @@
   height: 960
   title: { en: "The yearly review of a policy as a task", lv: "Politikas ikgadējā pārskatīšana kā uzdevums" }
   caption:
-    en: "TSK-40076, the yearly review of the procurement procedure, due 15.12.26, with the linked document DOC-40163."
-    lv: "TSK-40076, iepirkumu organizēšanas kārtības ikgadējā pārskatīšana ar termiņu 15.12.26 un saistīto dokumentu DOC-40163."
+    en: "TSK-40076, the yearly review of the procurement procedure, due 15.12.26, with the linked document DOC-40163; no assignee, priority or status yet."
+    lv: "TSK-40076, iepirkumu organizēšanas kārtības ikgadējā pārskatīšana ar termiņu 15.12.26 un saistīto dokumentu DOC-40163; atbildīgais, prioritāte un statuss vēl nav norādīti."
+  notes: "Latvian interface, records in Latvian. Task detail page, top of page: title 'Pārskatīt Iepirkumu organizēšanas kārtību (ikgadējā pārskatīšana)', description, Related documents table with one row, properties with due date and a Mark complete button. Use for: a document review arriving as a task before its date. The AI brief card is open, with Latvian text."
 
 - id: en-pub-risk-conflict
   file: media/en-pub-risk-conflict.jpg
@@ -2294,8 +2336,9 @@
   height: 960
   title: { en: "A conflict-of-interest risk with its control", lv: "Interešu konflikta risks ar kontroli" }
   caption:
-    en: "RSK-40062 'Interešu konflikts iepirkumu komisijā netiek atklāts' (score 12) with its linked control CTL-40056, a review task, and its position on the risk matrix."
-    lv: "RSK-40062 „Interešu konflikts iepirkumu komisijā netiek atklāts” (vērtējums 12) ar saistīto kontroli CTL-40056, pārskata uzdevumu un novietojumu risku matricā."
+    en: "RSK-40062 'Interešu konflikts iepirkumu komisijā netiek atklāts' (score 12, impact 4 × likelihood 3) with its linked control CTL-40056, a recurring review task, and its position on the risk matrix above the appetite line."
+    lv: "RSK-40062 „Interešu konflikts iepirkumu komisijā netiek atklāts” (vērtējums 12, ietekme 4 × varbūtība 3) ar saistīto kontroli CTL-40056, atkārtotu pārskata uzdevumu un novietojumu risku matricā virs pieļaujamā līmeņa."
+  notes: "English interface, records in Latvian. Risk detail page scrolled to the Details tab: the page title and the open Risk review box above it are out of frame; the id is in the breadcrumb and the title in the brief text. In frame: description, Related tasks (TSK-40128, title cut to one letter, Recurring and Review chips), Related controls (one row), properties, the Risk position matrix with the cell 12 marked. Use for: a non-security risk with its control and appetite. The AI brief card is open, with Latvian text."
 
 - id: lv-pub-risk-conflict
   file: media/lv-pub-risk-conflict.jpg
@@ -2309,8 +2352,9 @@
   height: 960
   title: { en: "A conflict-of-interest risk with its control", lv: "Interešu konflikta risks ar kontroli" }
   caption:
-    en: "RSK-40062 'Interešu konflikts iepirkumu komisijā netiek atklāts' (score 12) with its linked control CTL-40056, a review task, and its position on the risk matrix."
-    lv: "RSK-40062 „Interešu konflikts iepirkumu komisijā netiek atklāts” (vērtējums 12) ar saistīto kontroli CTL-40056, pārskata uzdevumu un novietojumu risku matricā."
+    en: "RSK-40062 'Interešu konflikts iepirkumu komisijā netiek atklāts' (score 12, impact 4 × likelihood 3) with its linked control CTL-40056, a recurring review task, and its position on the risk matrix above the appetite line."
+    lv: "RSK-40062 „Interešu konflikts iepirkumu komisijā netiek atklāts” (vērtējums 12, ietekme 4 × varbūtība 3) ar saistīto kontroli CTL-40056, atkārtotu pārskata uzdevumu un novietojumu risku matricā virs pieļaujamā līmeņa."
+  notes: "Latvian interface, records in Latvian. Risk detail page scrolled to the Details tab: the page title and the open Risk review box above it are out of frame; the id is in the breadcrumb and the title in the brief text. In frame: description, Related tasks (TSK-40128, title cut to one letter, Recurring and Review chips), Related controls (one row), properties, the Risk position matrix with the cell 12 marked. Use for: a non-security risk with its control and appetite. The AI brief card is open, with Latvian text."
 
 - id: fin-ask-regulatory-change
   file: media/fin-ask-regulatory-change.gif
@@ -2323,8 +2367,9 @@
   height: 748
   title: { en: "Ask which requirements and controls a regulatory change affects", lv: "Jautājiet, kuras prasības un kontroles skar normatīvā izmaiņa" }
   caption:
-    en: "With the signal about the amended outsourcing guideline open, Wingman is asked which existing requirements and controls it affects. The answer names guideline §7 and the Procurement register control as directly affected, the related risk, and recommendations. Nothing is created."
-    lv: "Atvērts signāls par grozītajām ārpakalpojumu vadlīnijām, un Wingman tiek jautāts, kuras esošās prasības un kontroles tas skar. Atbildē nosaukts vadlīniju §7 un iepirkumu reģistra kontrole kā tieši skartās, saistītais risks un ieteikumi. Nekas netiek izveidots."
+    en: "With the signal about the amended outsourcing guideline open, Wingman is asked which existing requirements and controls it affects. The answer finds three requirements and two controls, says the new §7a has no control yet, and ends with key issues and recommendations. Nothing is created."
+    lv: "Atvērts signāls par grozītajām ārpakalpojumu vadlīnijām, un Wingman tiek jautāts, kuras esošās prasības un kontroles tas skar. Atbildē atrastas trīs prasības un divas kontroles, norādīts, ka jaunajam §7a vēl nav kontroles, un beigās ir galvenās problēmas un ieteikumi. Nekas netiek izveidots."
+  notes: "English interface, records in English. Five frames, 960×748, held 1.5 s, 1.5 s, 2.3 s, 4 s, 4 s: (1) signal SIGNAL-39973 with the Ask Wingman panel open, scope set to the signal, a prefilled prompt; (2) the question typed; (3) question sent, Wingman working; (4) start of the answer: three requirements and two controls, the Requirements list beginning with §7a; (5) end of the answer: Key issues (High: §7a has no control; Medium: the Procurement register control is linked only to §7; Low: the risk has no owner) and five recommendations. Assembled from full-frame captures, not a continuous recording; the wait of about 50 s for the answer is cut. The signal's AI brief card is collapsed. The owner field shows the name Juris Puce. The breadcrumb is squeezed to 'R. / S / SIGNAL-39973' because the panel narrows the page."
 
 - id: lv-pub-ask-recommendations
   file: media/lv-pub-ask-recommendations.gif
@@ -2340,3 +2385,4 @@
   caption:
     en: "With the audit open, Wingman is asked in Latvian which recommendations are still open and which are late. It answers that all four are open, none has passed its own deadline, and the task linked to recommendation 2 is already overdue, then lists the main risks and recommended actions."
     lv: "Atvērta revīzija, un Wingman latviski tiek jautāts, kuri ieteikumi vēl ir atvērti un kuri kavējas. Atbilde: visi četri ir atvērti, neviens nav pārsniedzis savu termiņu, bet ar 2. ieteikumu saistītais uzdevums jau kavējas; seko galvenie riski un ieteicamās darbības."
+  notes: "Latvian interface, records and conversation in Latvian; there is no English version. Five frames, 960×748, held 1.5 s, 1.5 s, 2.3 s, 4 s, 4 s: (1) audit AUD-40025 with the Ask Wingman panel open, scope set to the audit, a prefilled prompt; (2) the question 'Kuri šīs revīzijas ieteikumi vēl ir atvērti un kuri kavējas?' typed; (3) question sent, Wingman working; (4) start of the answer: the four recommendations listed by deadline with verdict and status; (5) end of the answer: main risks and recommended actions, naming task TSK-40070 as late. Assembled from full-frame captures, not a continuous recording; the wait of about 35 s for the answer is cut. The audit's AI brief card is open, in Latvian. The top bar overlaps the breadcrumb because the panel narrows the page."
