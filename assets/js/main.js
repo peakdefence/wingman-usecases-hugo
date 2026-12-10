@@ -300,9 +300,18 @@ document.querySelectorAll('form[data-contact]').forEach((f) => {
   const path = location.pathname;
   let ref = '';
   try { const h = new URL(document.referrer).hostname; ref = h && h !== location.hostname ? h : ''; } catch (e) { ref = ''; }
+  // Campaign labels from the landing link (utm_source and friends). Click ids such as li_fat_id are never read.
+  let camp = null;
+  try {
+    const q = new URLSearchParams(location.search);
+    const g = (k) => (q.get('utm_' + k) || '').slice(0, 80);
+    if (g('source')) camp = { source: g('source'), medium: g('medium'), campaign: g('campaign'), content: g('content') };
+  } catch (e) { camp = null; }
   const send = (e, s) => {
     if (off()) return;
-    const body = JSON.stringify({ p: path, e, s: s || '', r: e === 'view' ? ref : '' });
+    const o = { p: path, e, s: s || '', r: e === 'view' ? ref : '' };
+    if (e === 'view' && camp) o.c = camp;
+    const body = JSON.stringify(o);
     try {
       if (navigator.sendBeacon && navigator.sendBeacon('/api/hit', new Blob([body], { type: 'text/plain' }))) return;
       fetch('/api/hit', { method: 'POST', body, keepalive: true, headers: { 'content-type': 'text/plain' } }).catch(() => {});

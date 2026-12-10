@@ -9,6 +9,7 @@ description: Ko šī vietne uzskaita, kā, un kā no tā atteikties.
 
 - Lapa, kuru skatāt, lapas sadaļas, kas parādās ekrānā ritinot, tas, vai uzvedne vai ziņa tika nokopēta, un kuri no uzskaitītajiem jautājumiem lapā „Kam tas paredzēts” tajā brīdī bija atzīmēti. Ziņas teksts un tas, ko ierakstāt, mums netiek nosūtīts.
 - Vietne, no kuras atnācāt, tikai kā domēna vārds, ja pārlūks to nosūta.
+- Ja atnācāt pa saiti no kādas mūsu kampaņas, piemēram, no reklāmas LinkedIn, tad kampaņas apzīmējumi šajā saitē (`utm_source`, `utm_medium`, `utm_campaign`, `utm_content`). Tie apzīmē reklāmu, nevis jūs. Klikšķu identifikatori, ko reklāmas platforma var pievienot saitei, netiek nolasīti vai glabāti.
 - Jūsu valsts, ko mitināšanas pakalpojuma sniedzējs nosaka pēc IP adreses.
 - Apmeklētāja marķieris šai dienai: vienvirziena jaucējkods no jūsu IP adreses un pārlūka paraksta kopā ar nejaušu vērtību, kas katru dienu tiek ģenerēta no jauna un nākamajā dienā dzēsta. Tas ļauj atšķirt vienu apmeklētāju no desmit vienā dienā. To nevar atšifrēt, tas nekad netiek rakstīts jūsu ierīcē un divu dienu laikā tiek aizstāts ar vienkāršu skaitli.
 

@@ -10,10 +10,24 @@ const ID_RE = /^[A-Za-z0-9\-_.:]{1,80}$/;
 const HOST_RE = /^[a-z0-9.-]{1,100}$/;
 const BOT_RE = /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|fetch|curl|wget|python|java\/|go-http|okhttp|monitor|uptime|scan|facebookexternalhit|whatsapp|telegram|embedly|dataprovider|ahrefs|semrush/i;
 
+// Campaign labels from utm_* parameters on the landing URL: lower-cased, reduced to a safe alphabet, at most 60 characters.
+// Only these four labels are kept. Click ids such as li_fat_id, gclid or fbclid identify a person and are never sent or stored.
+const CAMP_KEYS = ['source', 'medium', 'campaign', 'content'];
+const label = (v) => (typeof v === 'string' ? v.toLowerCase().trim().replace(/[^a-z0-9._-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60) : '');
+
+/** Validate the campaign part of a beacon. Returns {source, medium, campaign, content} or null when there is no source. */
+export function parseCampaign(c) {
+  if (!c || typeof c !== 'object') return null;
+  const out = {};
+  for (const k of CAMP_KEYS) out[k] = label(c[k]);
+  return out.source ? out : null;
+}
+export const campaignKey = (c) => CAMP_KEYS.map((k) => c[k] || '').join('|');
+
 export const dayOf = (date = new Date()) => date.toISOString().slice(0, 10);
 const addDays = (day, n) => dayOf(new Date(Date.parse(`${day}T00:00:00Z`) + n * 86400000));
 
-/** Validate a beacon body. Returns {p, e, s, r} or null. Unknown fields are dropped. */
+/** Validate a beacon body. Returns {p, e, s, r} (plus c, the campaign, on a view that has one) or null. Unknown fields are dropped. */
 export function parseHit(raw) {
   let o;
   try { o = typeof raw === 'string' ? JSON.parse(raw) : raw; } catch { return null; }
@@ -24,7 +38,10 @@ export function parseHit(raw) {
   const s = e === 'view' ? '' : String(o.s ?? '');
   if (e !== 'view' && !ID_RE.test(s)) return null;
   const r = e === 'view' && typeof o.r === 'string' ? o.r.toLowerCase() : '';
-  return { p, e, s, r: HOST_RE.test(r) ? r : '' };
+  const hit = { p, e, s, r: HOST_RE.test(r) ? r : '' };
+  const c = e === 'view' ? parseCampaign(o.c) : null;
+  if (c) hit.c = c;
+  return hit;
 }
 
 export const isBot = (ua) => !ua || ua.length < 10 || BOT_RE.test(ua);
@@ -33,7 +50,7 @@ export function visitorHash({ salt, pepper = '', ip = '', ua = '' }) {
   return createHash('sha256').update(`${salt}|${pepper}|${ip}|${ua}`).digest('hex').slice(0, 16);
 }
 
-export const emptyDay = () => ({ v: 1, final: false, u: {}, pages: {}, countries: {} });
+export const emptyDay = () => ({ v: 1, final: false, u: {}, pages: {}, countries: {}, campaigns: {} });
 
 /** Mutates the day document with one hit. */
 export function applyHit(day, hit, hash, country = '') {
@@ -44,6 +61,12 @@ export function applyHit(day, hit, hash, country = '') {
     day.u[hash] = 1;
     if (hit.r) page.refs[hit.r] = (page.refs[hit.r] || 0) + 1;
     if (country) day.countries[country] = (day.countries[country] || 0) + 1;
+    if (hit.c) {
+      const c = ((day.campaigns ||= {})[campaignKey(hit.c)] ||= { views: 0, u: {}, pages: {} });
+      c.views += 1;
+      c.u[hash] = 1;
+      c.pages[hit.p] = (c.pages[hit.p] || 0) + 1;
+    }
   } else if (hit.e === 'section') {
     const s = (page.sections[hit.s] ||= { views: 0, u: {} });
     s.views += 1;
@@ -60,7 +83,8 @@ const size = (o) => (o ? Object.keys(o).length : 0);
 export function counts(day) {
   if (!day) return null;
   if (day.final) return structuredClone(day);
-  const out = { v: 1, final: true, uniques: size(day.u), pages: {}, countries: { ...day.countries } };
+  const out = { v: 1, final: true, uniques: size(day.u), pages: {}, countries: { ...day.countries }, campaigns: {} };
+  for (const [key, c] of Object.entries(day.campaigns || {})) out.campaigns[key] = { views: c.views, uniques: size(c.u), pages: { ...c.pages } };
   for (const [path, p] of Object.entries(day.pages)) {
     const sections = {};
     for (const [id, s] of Object.entries(p.sections || {})) sections[id] = { views: s.views, uniques: size(s.u) };
@@ -133,7 +157,14 @@ export function aggregate(dayDocs, { page = '' } = {}) {
   const sections = {};
   const referrers = {};
   const countries = {};
+  const campaigns = {};
   for (const { day, data } of dayDocs) {
+    for (const [key, c] of Object.entries(data.campaigns || {})) {
+      const [source, medium, campaign, content] = key.split('|');
+      const row = (campaigns[key] ||= { source, medium, campaign, content, views: 0, uniques: 0, pages: {} });
+      row.views += c.views; row.uniques += c.uniques;
+      for (const [path, n] of Object.entries(c.pages || {})) row.pages[path] = (row.pages[path] || 0) + n;
+    }
     let copies = 0;
     let views = 0;
     for (const [path, p] of Object.entries(data.pages)) {
@@ -163,6 +194,7 @@ export function aggregate(dayDocs, { page = '' } = {}) {
     sections: sortDesc(Object.values(sections), 'views'),
     referrers: sortDesc(Object.entries(referrers).map(([host, n]) => ({ host, views: n })), 'views'),
     countries: sortDesc(Object.entries(countries).map(([code, n]) => ({ code, views: n })), 'views'),
+    campaigns: sortDesc(Object.values(campaigns).map((c) => ({ ...c, pages: sortDesc(Object.entries(c.pages).map(([path, n]) => ({ path, views: n })), 'views') })), 'views'),
   };
 }
 
@@ -197,6 +229,7 @@ td .n{font-variant-numeric:tabular-nums}.empty{color:#75738B}.filter{font-size:.
 <section><h2>Per page</h2>${table(['Page', 'Views', 'Uniques', 'Copies', 'Days with visits'], agg.pages, (p) => [pageLink(p.path), n(p.views), n(p.uniques), n(p.copies), n(p.days)])}</section>
 <section><h2>Per section${page ? '' : ' (all pages)'}</h2><p class="muted">A section counts when it scrolls into view; a prompt block also counts copies.</p>${table(['Page', 'Section', 'Seen', 'Uniques', 'Copies'], agg.sections, (s) => [esc(s.path), `<code>${esc(s.id)}</code>`, n(s.views), n(s.uniques), n(s.copies)])}</section>
 <section><h2>Referrers</h2>${table(['Site', 'Views'], agg.referrers, (r) => [esc(r.host), n(r.views)])}</section>
+<section><h2>Campaigns</h2><p class="muted">Visits that arrived with utm_source in the link, for example from a LinkedIn ad. Counted on the landing page only; uniques are per day.</p>${table(['Source', 'Medium', 'Campaign', 'Content', 'Visits', 'Uniques', 'Landing pages'], agg.campaigns || [], (c) => [esc(c.source), esc(c.medium), esc(c.campaign), esc(c.content), n(c.views), n(c.uniques), c.pages.slice(0, 3).map((p) => `${esc(p.path)} ${n(p.views)}`).join('<br>')])}</section>
 <section><h2>Countries</h2>${table(['Country', 'Views'], agg.countries, (c) => [esc(c.code), n(c.views)])}</section>
 </main></body></html>`;
 }
