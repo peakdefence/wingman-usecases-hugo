@@ -17,8 +17,6 @@ stages:
   - requirement
   links:
   - signal-risk
-  media:
-  - sig-inbox
   ai: Apkopo izmaiņu un ierosina, kurus esošos pienākumus tā varētu skart.
   decides: Atbilstības īpašnieks izvērtē.
 - title: Salīdzināšana
@@ -29,8 +27,6 @@ stages:
   links:
   - requirement-requirement
   - requirement-document
-  media:
-  - req-detail
   ai: Ierosina pienākumus un to sasaisti ar atsaucēm uz tekstu.
   decides: Atbilstības īpašnieks apstiprina interpretāciju.
 - title: Ietekme
@@ -46,8 +42,6 @@ stages:
   - control-asset
   - control-document
   - role-control
-  media:
-  - ctl-detail
   ai: Uzskaita, kas tiek ietekmēts un kur jauno pienākumu vēl nekas neizpilda.
   decides: Kontroļu un procesu īpašnieki apstiprina.
 - title: Plāns
@@ -61,8 +55,6 @@ stages:
   - control-task
   - task-plan
   - role-plan
-  media:
-  - plan-detail
   ai: Sagatavo plānu un atgādina atbildīgajiem, tuvojoties termiņam.
   decides: Atbildīgā loma apstiprina plānu.
 - title: Apstiprināšana

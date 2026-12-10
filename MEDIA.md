@@ -94,6 +94,21 @@ card, Risk Review skill, findings, completion and accepted suggestion), `lv-isms
 A.5.9: how to implement it, and the audit evidence it needs) and `en-isms-plan` (the "Regular ISMS core activities"
 plan: tasks, activities, instruction). Not yet referenced from any `media:` list.
 
+### Non-security use-case captures (10 December 2026)
+
+42 stills and 2 recordings from the stage tenant, demo projects "Bank" (records in English) and "Valsts iestāde A"
+(records in Latvian), at 1232×960. The app collapses the sidebar below 1280 px, so these frames show the icon rail.
+Every still exists with the English interface (`fin-*`, `en-pub-*`) and the Latvian interface (`lv-fin-*`, `lv-pub-*`).
+Flows: regulatory change (`fin-signal-guideline`, `fin-req-*`, `fin-ctl-outsourcing-register`, recording
+`fin-ask-regulatory-change`), risk and control self-assessment (`fin-risk-*`, `fin-incident-loss`, `fin-signal-kri`,
+`fin-ctl-four-eyes`), audit recommendations (`*-pub-audit`, `*-pub-finding`, `*-pub-task-*`, `*-pub-ctl-conflict`,
+recording `lv-pub-ask-recommendations`), policy lifecycle (`*-pub-doc-*`, `*-pub-policy-review-task`,
+`*-pub-risk-conflict`) and the Brief of the Bank project (`fin-brief-top`). Referenced from the stages of
+regulatory-change, control-self-assessment, audit-recommendations and policy-lifecycle with the English-interface ids.
+The two recordings were assembled from five full-frame captures each (panel open, question typed, waiting, answer,
+end of answer), held 1.5–4 s; the 20–50 s wait for the answer is not shown. In the `fin-*` record stills the AI
+brief card is in Latvian, because record briefs did not regenerate in English on that day.
+
 ## How to combine captures on a stage
 
 A stage carries one idea; its media strip should show that idea in two to four frames, in the order a

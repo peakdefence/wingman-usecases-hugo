@@ -18,6 +18,9 @@ stages:
   links:
   - audit-finding
   - audit-requirement
+  media:
+  - en-pub-audit
+  - en-pub-finding
   ai: Reads an audit report and drafts one record per recommendation.
   decides: The audit coordinator confirms.
 - title: Agree the action
@@ -30,7 +33,7 @@ stages:
   - finding-task
   - person-task
   media:
-  - task-list
+  - en-pub-task-list
   ai: Proposes the action and an owner from who owns the area.
   decides: Management agrees the action and the date.
 - title: Track
@@ -43,7 +46,8 @@ stages:
   - task-plan
   - role-plan
   media:
-  - task-overdue
+  - lv-pub-ask-recommendations
+  - en-pub-task-overdue
   ai: Reminds owners and lists what is late.
   decides: Owners deliver.
 - title: Close with evidence

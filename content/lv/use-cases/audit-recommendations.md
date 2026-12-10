@@ -29,8 +29,6 @@ stages:
   links:
   - finding-task
   - person-task
-  media:
-  - task-list
   ai: Ierosina darbību un atbildīgo pēc tā, kam pieder joma.
   decides: Vadība saskaņo darbību un termiņu.
 - title: Uzraudzība
@@ -42,8 +40,6 @@ stages:
   links:
   - task-plan
   - role-plan
-  media:
-  - task-overdue
   ai: Atgādina atbildīgajiem un uzskaita kavēto.
   decides: Atbildīgie izpilda.
 - title: Slēgšana ar pierādījumu
@@ -70,8 +66,6 @@ stages:
   - plan-audit
   - plan-risk
   - control-risk
-  media:
-  - brief-gaps
   ai: Sagatavo statusa ziņojumu un norāda uz ieteikumiem, kas atkārtojas.
   decides: Vadības institūcija lemj.
 ---

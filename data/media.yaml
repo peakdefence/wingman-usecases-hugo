@@ -1690,3 +1690,653 @@
     en: "The Audit Evidence Prep skill builds the evidence log: what to collect, where to get it and what the auditor will verify."
     lv: "Prasme Audit Evidence Prep sagatavo pierādījumu žurnālu: ko savākt, kur to iegūt un ko auditors pārbaudīs."
 
+# ---------------------------------------------------------------- Non-security use cases (stage, 10 December 2026)
+# Demo projects "Bank" (records in English) and "Valsts iestāde A" (records in Latvian), 1232×960, sidebar collapsed.
+# Every still exists twice: English interface (fin-*, en-pub-*) and Latvian interface (lv-fin-*, lv-pub-*).
+
+- id: fin-signal-guideline
+  file: media/fin-signal-guideline.jpg
+  type: image
+  area: signals
+  action: false
+  entities: [signal]
+  env: stage
+  width: 1232
+  height: 960
+  title: { en: "A regulatory change recorded as a signal", lv: "Normatīvā izmaiņa reģistrēta kā signāls" }
+  caption:
+    en: "SIGNAL-39973 in the demo project Bank: the supervisor has published an amended outsourcing guideline, in force from 1 April 2027. The description gives the main change, a new §7a on sub-outsourcing chains, under the record's brief."
+    lv: "SIGNAL-39973 demo projektā Bank: uzraugs ir publicējis grozītas ārpakalpojumu vadlīnijas, kas stājas spēkā 2027. gada 1. aprīlī. Aprakstā zem ieraksta kopsavilkuma ir galvenā izmaiņa: jauns §7a par apakšuzņēmēju ķēdēm."
+
+- id: lv-fin-signal-guideline
+  file: media/lv-fin-signal-guideline.jpg
+  type: image
+  area: signals
+  action: false
+  entities: [signal]
+  env: stage
+  lang: lv
+  width: 1232
+  height: 960
+  title: { en: "A regulatory change recorded as a signal", lv: "Normatīvā izmaiņa reģistrēta kā signāls" }
+  caption:
+    en: "SIGNAL-39973 in the demo project Bank: the supervisor has published an amended outsourcing guideline, in force from 1 April 2027. The description gives the main change, a new §7a on sub-outsourcing chains, under the record's brief."
+    lv: "SIGNAL-39973 demo projektā Bank: uzraugs ir publicējis grozītas ārpakalpojumu vadlīnijas, kas stājas spēkā 2027. gada 1. aprīlī. Aprakstā zem ieraksta kopsavilkuma ir galvenā izmaiņa: jauns §7a par apakšuzņēmēju ķēdēm."
+
+- id: fin-req-list
+  file: media/fin-req-list.jpg
+  type: image
+  area: requirements
+  action: false
+  entities: [requirement]
+  env: stage
+  width: 1232
+  height: 960
+  title: { en: "Requirements: a supervisory guideline next to internal rules", lv: "Prasības: uzrauga vadlīnijas līdzās iekšējiem noteikumiem" }
+  caption:
+    en: "The six requirements of the demo project Bank, among them outsourcing guideline §7, §9 and the amended §7a, with the AI summary of the portfolio above the list."
+    lv: "Demo projekta Bank sešas prasības, to vidū ārpakalpojumu vadlīniju §7, §9 un grozītais §7a; virs saraksta ir portfeļa MI kopsavilkums."
+
+- id: lv-fin-req-list
+  file: media/lv-fin-req-list.jpg
+  type: image
+  area: requirements
+  action: false
+  entities: [requirement]
+  env: stage
+  lang: lv
+  width: 1232
+  height: 960
+  title: { en: "Requirements: a supervisory guideline next to internal rules", lv: "Prasības: uzrauga vadlīnijas līdzās iekšējiem noteikumiem" }
+  caption:
+    en: "The six requirements of the demo project Bank, among them outsourcing guideline §7, §9 and the amended §7a, with the AI summary of the portfolio above the list."
+    lv: "Demo projekta Bank sešas prasības, to vidū ārpakalpojumu vadlīniju §7, §9 un grozītais §7a; virs saraksta ir portfeļa MI kopsavilkums."
+
+- id: fin-req-outsourcing
+  file: media/fin-req-outsourcing.jpg
+  type: image
+  area: requirements
+  action: false
+  entities: [requirement, control]
+  env: stage
+  width: 1232
+  height: 960
+  title: { en: "A requirement and the control that meets it", lv: "Prasība un kontrole, kas to izpilda" }
+  caption:
+    en: "REQ-39932, outsourcing guideline §7 (keep a register of all outsourcing arrangements), with its linked control CTL-39945."
+    lv: "REQ-39932, ārpakalpojumu vadlīniju §7 (uzturēt visu ārpakalpojumu līgumu reģistru), ar saistīto kontroli CTL-39945."
+
+- id: lv-fin-req-outsourcing
+  file: media/lv-fin-req-outsourcing.jpg
+  type: image
+  area: requirements
+  action: false
+  entities: [requirement, control]
+  env: stage
+  lang: lv
+  width: 1232
+  height: 960
+  title: { en: "A requirement and the control that meets it", lv: "Prasība un kontrole, kas to izpilda" }
+  caption:
+    en: "REQ-39932, outsourcing guideline §7 (keep a register of all outsourcing arrangements), with its linked control CTL-39945."
+    lv: "REQ-39932, ārpakalpojumu vadlīniju §7 (uzturēt visu ārpakalpojumu līgumu reģistru), ar saistīto kontroli CTL-39945."
+
+- id: fin-ctl-outsourcing-register
+  file: media/fin-ctl-outsourcing-register.jpg
+  type: image
+  area: controls
+  action: false
+  entities: [control, risk, requirement]
+  env: stage
+  width: 1232
+  height: 960
+  title: { en: "A control with the requirement it meets and the risk it reduces", lv: "Kontrole ar prasību, ko tā izpilda, un risku, ko tā mazina" }
+  caption:
+    en: "CTL-39945 'Outsourcing register kept by Procurement' with the risk it reduces (RSK-39961, critical outsourcing provider) and the requirement it meets (REQ-39932, guideline §7)."
+    lv: "CTL-39945 'Outsourcing register kept by Procurement' ar risku, ko tā mazina (RSK-39961, kritisks ārpakalpojuma sniedzējs), un prasību, ko tā izpilda (REQ-39932, vadlīniju §7)."
+
+- id: lv-fin-ctl-outsourcing-register
+  file: media/lv-fin-ctl-outsourcing-register.jpg
+  type: image
+  area: controls
+  action: false
+  entities: [control, risk, requirement]
+  env: stage
+  lang: lv
+  width: 1232
+  height: 960
+  title: { en: "A control with the requirement it meets and the risk it reduces", lv: "Kontrole ar prasību, ko tā izpilda, un risku, ko tā mazina" }
+  caption:
+    en: "CTL-39945 'Outsourcing register kept by Procurement' with the risk it reduces (RSK-39961, critical outsourcing provider) and the requirement it meets (REQ-39932, guideline §7)."
+    lv: "CTL-39945 'Outsourcing register kept by Procurement' ar risku, ko tā mazina (RSK-39961, kritisks ārpakalpojuma sniedzējs), un prasību, ko tā izpilda (REQ-39932, vadlīniju §7)."
+
+- id: fin-risk-list
+  file: media/fin-risk-list.jpg
+  type: image
+  area: risks
+  action: false
+  entities: [risk]
+  env: stage
+  width: 1232
+  height: 960
+  title: { en: "A risk register with operational and conduct risks", lv: "Risku reģistrs ar operacionālajiem un rīcības riskiem" }
+  caption:
+    en: "The nine risks of the demo project Bank sorted by score: payment, client money, outsourcing, supervisory and complaints risks beside two security risks, with severity, score and status."
+    lv: "Demo projekta Bank deviņi riski, sakārtoti pēc vērtējuma: maksājumu, klientu naudas, ārpakalpojumu, uzraudzības un sūdzību riski līdzās diviem drošības riskiem, ar smagumu, vērtējumu un statusu."
+
+- id: lv-fin-risk-list
+  file: media/lv-fin-risk-list.jpg
+  type: image
+  area: risks
+  action: false
+  entities: [risk]
+  env: stage
+  lang: lv
+  width: 1232
+  height: 960
+  title: { en: "A risk register with operational and conduct risks", lv: "Risku reģistrs ar operacionālajiem un rīcības riskiem" }
+  caption:
+    en: "The nine risks of the demo project Bank sorted by score: payment, client money, outsourcing, supervisory and complaints risks beside two security risks, with severity, score and status."
+    lv: "Demo projekta Bank deviņi riski, sakārtoti pēc vērtējuma: maksājumu, klientu naudas, ārpakalpojumu, uzraudzības un sūdzību riski līdzās diviem drošības riskiem, ar smagumu, vērtējumu un statusu."
+
+- id: fin-risk-matrix
+  file: media/fin-risk-matrix.jpg
+  type: image
+  area: risks
+  action: false
+  entities: [risk]
+  env: stage
+  width: 1232
+  height: 960
+  title: { en: "Risk matrix: impact by likelihood", lv: "Risku matrica: ietekme pret varbūtību" }
+  caption:
+    en: "The same nine risks placed on the 5×5 matrix of impact and likelihood, with the list of risks and their severity on the right."
+    lv: "Tie paši deviņi riski 5×5 ietekmes un varbūtības matricā; labajā pusē risku saraksts ar smagumu."
+
+- id: lv-fin-risk-matrix
+  file: media/lv-fin-risk-matrix.jpg
+  type: image
+  area: risks
+  action: false
+  entities: [risk]
+  env: stage
+  lang: lv
+  width: 1232
+  height: 960
+  title: { en: "Risk matrix: impact by likelihood", lv: "Risku matrica: ietekme pret varbūtību" }
+  caption:
+    en: "The same nine risks placed on the 5×5 matrix of impact and likelihood, with the list of risks and their severity on the right."
+    lv: "Tie paši deviņi riski 5×5 ietekmes un varbūtības matricā; labajā pusē risku saraksts ar smagumu."
+
+- id: fin-risk-hierarchy
+  file: media/fin-risk-hierarchy.jpg
+  type: image
+  area: risks
+  action: false
+  entities: [risk]
+  env: stage
+  width: 1232
+  height: 960
+  title: { en: "An enterprise risk with its process-level risks", lv: "Uzņēmuma līmeņa risks ar procesu līmeņa riskiem" }
+  caption:
+    en: "RSK-39967 'Operational risk' (score 12) with its three child risks: critical outsourcing provider, client money reconciliation break and payment released to the wrong beneficiary."
+    lv: "RSK-39967 'Operational risk' (vērtējums 12) ar trim apakšriskiem: kritisks ārpakalpojuma sniedzējs, klientu naudas saskaņošanas kļūda un maksājums nepareizam saņēmējam."
+
+- id: lv-fin-risk-hierarchy
+  file: media/lv-fin-risk-hierarchy.jpg
+  type: image
+  area: risks
+  action: false
+  entities: [risk]
+  env: stage
+  lang: lv
+  width: 1232
+  height: 960
+  title: { en: "An enterprise risk with its process-level risks", lv: "Uzņēmuma līmeņa risks ar procesu līmeņa riskiem" }
+  caption:
+    en: "RSK-39967 'Operational risk' (score 12) with its three child risks: critical outsourcing provider, client money reconciliation break and payment released to the wrong beneficiary."
+    lv: "RSK-39967 'Operational risk' (vērtējums 12) ar trim apakšriskiem: kritisks ārpakalpojuma sniedzējs, klientu naudas saskaņošanas kļūda un maksājums nepareizam saņēmējam."
+
+- id: fin-risk-loss-event
+  file: media/fin-risk-loss-event.jpg
+  type: image
+  area: risks
+  action: false
+  entities: [risk, incident, control]
+  env: stage
+  width: 1232
+  height: 960
+  title: { en: "A risk with its loss event and its control", lv: "Risks ar zaudējumu gadījumu un kontroli" }
+  caption:
+    en: "RSK-39957 'Payment released to the wrong beneficiary' (score 9) with the linked incident, the EUR 18,400 loss event, and control CTL-39949, four-eyes approval of payments."
+    lv: "RSK-39957 'Payment released to the wrong beneficiary' (vērtējums 9) ar saistīto incidentu, 18 400 EUR zaudējumu gadījumu, un kontroli CTL-39949, četru acu principu maksājumu apstiprināšanā."
+
+- id: lv-fin-risk-loss-event
+  file: media/lv-fin-risk-loss-event.jpg
+  type: image
+  area: risks
+  action: false
+  entities: [risk, incident, control]
+  env: stage
+  lang: lv
+  width: 1232
+  height: 960
+  title: { en: "A risk with its loss event and its control", lv: "Risks ar zaudējumu gadījumu un kontroli" }
+  caption:
+    en: "RSK-39957 'Payment released to the wrong beneficiary' (score 9) with the linked incident, the EUR 18,400 loss event, and control CTL-39949, four-eyes approval of payments."
+    lv: "RSK-39957 'Payment released to the wrong beneficiary' (vērtējums 9) ar saistīto incidentu, 18 400 EUR zaudējumu gadījumu, un kontroli CTL-39949, četru acu principu maksājumu apstiprināšanā."
+
+- id: fin-incident-loss
+  file: media/fin-incident-loss.jpg
+  type: image
+  area: incidents
+  action: false
+  entities: [incident]
+  env: stage
+  width: 1232
+  height: 960
+  title: { en: "A loss event recorded as an incident", lv: "Zaudējumu gadījums, reģistrēts kā incidents" }
+  caption:
+    en: "INCIDENT-39969: on 2026-11-18 a supplier payment of EUR 18,400 was released to an outdated account; EUR 12,000 was recovered and EUR 6,400 written off. The triage fields are still empty."
+    lv: "INCIDENT-39969: 2026-11-18 piegādātāja maksājums 18 400 EUR apmērā nosūtīts uz novecojušu kontu; 12 000 EUR atgūti, 6 400 EUR norakstīti. Šķirošanas lauki vēl nav aizpildīti."
+
+- id: lv-fin-incident-loss
+  file: media/lv-fin-incident-loss.jpg
+  type: image
+  area: incidents
+  action: false
+  entities: [incident]
+  env: stage
+  lang: lv
+  width: 1232
+  height: 960
+  title: { en: "A loss event recorded as an incident", lv: "Zaudējumu gadījums, reģistrēts kā incidents" }
+  caption:
+    en: "INCIDENT-39969: on 2026-11-18 a supplier payment of EUR 18,400 was released to an outdated account; EUR 12,000 was recovered and EUR 6,400 written off. The triage fields are still empty."
+    lv: "INCIDENT-39969: 2026-11-18 piegādātāja maksājums 18 400 EUR apmērā nosūtīts uz novecojušu kontu; 12 000 EUR atgūti, 6 400 EUR norakstīti. Šķirošanas lauki vēl nav aizpildīti."
+
+- id: fin-signal-kri
+  file: media/fin-signal-kri.jpg
+  type: image
+  area: signals
+  action: false
+  entities: [signal]
+  env: stage
+  width: 1232
+  height: 960
+  title: { en: "A key risk indicator above its threshold", lv: "Galvenais riska rādītājs virs sliekšņa" }
+  caption:
+    en: "SIGNAL-39975: the monthly count of manually corrected payments reached 14 in November 2026 against a threshold of 8."
+    lv: "SIGNAL-39975: manuāli laboto maksājumu skaits 2026. gada novembrī sasniedza 14 pie sliekšņa 8."
+
+- id: lv-fin-signal-kri
+  file: media/lv-fin-signal-kri.jpg
+  type: image
+  area: signals
+  action: false
+  entities: [signal]
+  env: stage
+  lang: lv
+  width: 1232
+  height: 960
+  title: { en: "A key risk indicator above its threshold", lv: "Galvenais riska rādītājs virs sliekšņa" }
+  caption:
+    en: "SIGNAL-39975: the monthly count of manually corrected payments reached 14 in November 2026 against a threshold of 8."
+    lv: "SIGNAL-39975: manuāli laboto maksājumu skaits 2026. gada novembrī sasniedza 14 pie sliekšņa 8."
+
+- id: fin-ctl-four-eyes
+  file: media/fin-ctl-four-eyes.jpg
+  type: image
+  area: controls
+  action: false
+  entities: [control, risk]
+  env: stage
+  width: 1232
+  height: 960
+  title: { en: "A control and the risk it reduces", lv: "Kontrole un risks, ko tā mazina" }
+  caption:
+    en: "CTL-39949 'Four-eyes approval of payments above EUR 10,000' with the linked risk RSK-39957, payment released to the wrong beneficiary."
+    lv: "CTL-39949 'Four-eyes approval of payments above EUR 10,000' ar saistīto risku RSK-39957, maksājums nepareizam saņēmējam."
+
+- id: lv-fin-ctl-four-eyes
+  file: media/lv-fin-ctl-four-eyes.jpg
+  type: image
+  area: controls
+  action: false
+  entities: [control, risk]
+  env: stage
+  lang: lv
+  width: 1232
+  height: 960
+  title: { en: "A control and the risk it reduces", lv: "Kontrole un risks, ko tā mazina" }
+  caption:
+    en: "CTL-39949 'Four-eyes approval of payments above EUR 10,000' with the linked risk RSK-39957, payment released to the wrong beneficiary."
+    lv: "CTL-39949 'Four-eyes approval of payments above EUR 10,000' ar saistīto risku RSK-39957, maksājums nepareizam saņēmējam."
+
+- id: fin-brief-top
+  file: media/fin-brief-top.jpg
+  type: image
+  area: brief
+  action: false
+  entities: [risk, incident, signal, control, requirement, task, document]
+  env: stage
+  width: 1232
+  height: 960
+  title: { en: "The Brief of a non-security programme", lv: "Kopsavilkums programmai ārpus kiberdrošības" }
+  caption:
+    en: "The state of the programme for the demo project Bank: where risk concentrates (payment processing and client money, payment corrections, outsourcing), coverage and control, and a watch list."
+    lv: "Programmas stāvoklis demo projektam Bank: kur koncentrējas risks (maksājumu apstrāde un klientu nauda, maksājumu labojumi, ārpakalpojumi), pārklājums un kontrole, un novērošanas saraksts."
+
+- id: lv-fin-brief-top
+  file: media/lv-fin-brief-top.jpg
+  type: image
+  area: brief
+  action: false
+  entities: [risk, incident, signal, control, requirement, task, document]
+  env: stage
+  lang: lv
+  width: 1232
+  height: 960
+  title: { en: "The Brief of a non-security programme", lv: "Kopsavilkums programmai ārpus kiberdrošības" }
+  caption:
+    en: "The state of the programme for the demo project Bank: where risk concentrates (payment processing and client money, payment corrections, outsourcing), coverage and control, and a watch list."
+    lv: "Programmas stāvoklis demo projektam Bank: kur koncentrējas risks (maksājumu apstrāde un klientu nauda, maksājumu labojumi, ārpakalpojumi), pārklājums un kontrole, un novērošanas saraksts."
+
+- id: en-pub-audit
+  file: media/en-pub-audit.jpg
+  type: image
+  area: audits
+  action: false
+  entities: [audit, task, finding]
+  env: stage
+  lang: en
+  width: 1232
+  height: 960
+  title: { en: "A state audit with its actions and recommendations", lv: "Valsts revīzija ar uzdevumiem un ieteikumiem" }
+  caption:
+    en: "AUD-40025, a performance audit by Valsts kontrole (the State Audit Office) of procurement and contract management, with its four linked tasks and four findings rated as minor or major nonconformity or opportunity for improvement."
+    lv: "AUD-40025, Valsts kontroles lietderības revīzija par iepirkumu un līgumu pārvaldību, ar četriem saistītiem uzdevumiem un četriem konstatējumiem, kas novērtēti kā neliela vai būtiska neatbilstība vai uzlabojumu iespēja."
+
+- id: lv-pub-audit
+  file: media/lv-pub-audit.jpg
+  type: image
+  area: audits
+  action: false
+  entities: [audit, task, finding]
+  env: stage
+  lang: lv
+  width: 1232
+  height: 960
+  title: { en: "A state audit with its actions and recommendations", lv: "Valsts revīzija ar uzdevumiem un ieteikumiem" }
+  caption:
+    en: "AUD-40025, a performance audit by Valsts kontrole (the State Audit Office) of procurement and contract management, with its four linked tasks and four findings rated as minor or major nonconformity or opportunity for improvement."
+    lv: "AUD-40025, Valsts kontroles lietderības revīzija par iepirkumu un līgumu pārvaldību, ar četriem saistītiem uzdevumiem un četriem konstatējumiem, kas novērtēti kā neliela vai būtiska neatbilstība vai uzlabojumu iespēja."
+
+- id: en-pub-finding
+  file: media/en-pub-finding.jpg
+  type: image
+  area: audits
+  action: false
+  entities: [finding, audit, requirement, control]
+  env: stage
+  lang: en
+  width: 1232
+  height: 960
+  title: { en: "A recommendation with its requirement and control", lv: "Ieteikums ar prasību un kontroli" }
+  caption:
+    en: "FND-40094, recommendation 2 (document conflict-of-interest declarations before every procurement), under its audit AUD-40025, with the linked requirement REQ-40053 and control CTL-40056."
+    lv: "FND-40094, 2. ieteikums (dokumentēt interešu konflikta apliecinājumus pirms katra iepirkuma), zem revīzijas AUD-40025, ar saistīto prasību REQ-40053 un kontroli CTL-40056."
+
+- id: lv-pub-finding
+  file: media/lv-pub-finding.jpg
+  type: image
+  area: audits
+  action: false
+  entities: [finding, audit, requirement, control]
+  env: stage
+  lang: lv
+  width: 1232
+  height: 960
+  title: { en: "A recommendation with its requirement and control", lv: "Ieteikums ar prasību un kontroli" }
+  caption:
+    en: "FND-40094, recommendation 2 (document conflict-of-interest declarations before every procurement), under its audit AUD-40025, with the linked requirement REQ-40053 and control CTL-40056."
+    lv: "FND-40094, 2. ieteikums (dokumentēt interešu konflikta apliecinājumus pirms katra iepirkuma), zem revīzijas AUD-40025, ar saistīto prasību REQ-40053 un kontroli CTL-40056."
+
+- id: en-pub-task-list
+  file: media/en-pub-task-list.jpg
+  type: image
+  area: tasks
+  action: false
+  entities: [task]
+  env: stage
+  lang: en
+  width: 1232
+  height: 960
+  title: { en: "The actions from the audit in the task list", lv: "Revīzijas uzdevumi uzdevumu sarakstā" }
+  caption:
+    en: "All tasks sorted by last update: the four actions from the audit, TSK-40068 to TSK-40074, with due dates from 30.11.26 to 30.06.27, among recurring review tasks."
+    lv: "Visi uzdevumi, sakārtoti pēc pēdējā atjauninājuma: četri revīzijas uzdevumi, no TSK-40068 līdz TSK-40074, ar termiņiem no 30.11.26 līdz 30.06.27, starp atkārtotiem pārskata uzdevumiem."
+
+- id: lv-pub-task-list
+  file: media/lv-pub-task-list.jpg
+  type: image
+  area: tasks
+  action: false
+  entities: [task]
+  env: stage
+  lang: lv
+  width: 1232
+  height: 960
+  title: { en: "The actions from the audit in the task list", lv: "Revīzijas uzdevumi uzdevumu sarakstā" }
+  caption:
+    en: "All tasks sorted by last update: the four actions from the audit, TSK-40068 to TSK-40074, with due dates from 30.11.26 to 30.06.27, among recurring review tasks."
+    lv: "Visi uzdevumi, sakārtoti pēc pēdējā atjauninājuma: četri revīzijas uzdevumi, no TSK-40068 līdz TSK-40074, ar termiņiem no 30.11.26 līdz 30.06.27, starp atkārtotiem pārskata uzdevumiem."
+
+- id: en-pub-task-overdue
+  file: media/en-pub-task-overdue.jpg
+  type: image
+  area: tasks
+  action: false
+  entities: [task]
+  env: stage
+  lang: en
+  width: 1232
+  height: 960
+  title: { en: "Overdue actions", lv: "Nokavētie uzdevumi" }
+  caption:
+    en: "The Overdue view lists open tasks with a deadline before today; at the top is TSK-40070 from the audit, due 30.11.26."
+    lv: "Skats „Nokavēti” rāda atvērtos uzdevumus, kuru termiņš ir pagājis; augšā ir revīzijas uzdevums TSK-40070 ar termiņu 30.11.26."
+
+- id: lv-pub-task-overdue
+  file: media/lv-pub-task-overdue.jpg
+  type: image
+  area: tasks
+  action: false
+  entities: [task]
+  env: stage
+  lang: lv
+  width: 1232
+  height: 960
+  title: { en: "Overdue actions", lv: "Nokavētie uzdevumi" }
+  caption:
+    en: "The Overdue view lists open tasks with a deadline before today; at the top is TSK-40070 from the audit, due 30.11.26."
+    lv: "Skats „Nokavēti” rāda atvērtos uzdevumus, kuru termiņš ir pagājis; augšā ir revīzijas uzdevums TSK-40070 ar termiņu 30.11.26."
+
+- id: en-pub-ctl-conflict
+  file: media/en-pub-ctl-conflict.jpg
+  type: image
+  area: controls
+  action: false
+  entities: [control, document, risk, requirement, finding]
+  env: stage
+  lang: en
+  width: 1232
+  height: 960
+  title: { en: "A control with its document, risk, requirements and finding", lv: "Kontrole ar dokumentu, risku, prasībām un konstatējumu" }
+  caption:
+    en: "CTL-40056, the check of conflict-of-interest declarations before bids are opened, with the document that describes it (DOC-40163), risk RSK-40062, two requirements and the audit finding FND-40094."
+    lv: "CTL-40056, interešu konflikta apliecinājumu pārbaude pirms piedāvājumu atvēršanas, ar dokumentu, kas to apraksta (DOC-40163), risku RSK-40062, divām prasībām un revīzijas konstatējumu FND-40094."
+
+- id: lv-pub-ctl-conflict
+  file: media/lv-pub-ctl-conflict.jpg
+  type: image
+  area: controls
+  action: false
+  entities: [control, document, risk, requirement, finding]
+  env: stage
+  lang: lv
+  width: 1232
+  height: 960
+  title: { en: "A control with its document, risk, requirements and finding", lv: "Kontrole ar dokumentu, risku, prasībām un konstatējumu" }
+  caption:
+    en: "CTL-40056, the check of conflict-of-interest declarations before bids are opened, with the document that describes it (DOC-40163), risk RSK-40062, two requirements and the audit finding FND-40094."
+    lv: "CTL-40056, interešu konflikta apliecinājumu pārbaude pirms piedāvājumu atvēršanas, ar dokumentu, kas to apraksta (DOC-40163), risku RSK-40062, divām prasībām un revīzijas konstatējumu FND-40094."
+
+- id: en-pub-doc-list
+  file: media/en-pub-doc-list.jpg
+  type: image
+  area: documents
+  action: false
+  entities: [document, person]
+  env: stage
+  lang: en
+  width: 1232
+  height: 960
+  title: { en: "The document list with a procurement procedure", lv: "Dokumentu saraksts ar iepirkumu kārtību" }
+  caption:
+    en: "The documents of the demo project: 'Iepirkumu organizēšanas kārtība (v2.1)', with no owner or version yet, and the information security policy, with the AI summary of the portfolio above the list."
+    lv: "Demo projekta dokumenti: „Iepirkumu organizēšanas kārtība (v2.1)”, kam vēl nav īpašnieka un versijas, un informācijas drošības politika; virs saraksta ir portfeļa MI kopsavilkums."
+
+- id: lv-pub-doc-list
+  file: media/lv-pub-doc-list.jpg
+  type: image
+  area: documents
+  action: false
+  entities: [document, person]
+  env: stage
+  lang: lv
+  width: 1232
+  height: 960
+  title: { en: "The document list with a procurement procedure", lv: "Dokumentu saraksts ar iepirkumu kārtību" }
+  caption:
+    en: "The documents of the demo project: 'Iepirkumu organizēšanas kārtība (v2.1)', with no owner or version yet, and the information security policy, with the AI summary of the portfolio above the list."
+    lv: "Demo projekta dokumenti: „Iepirkumu organizēšanas kārtība (v2.1)”, kam vēl nav īpašnieka un versijas, un informācijas drošības politika; virs saraksta ir portfeļa MI kopsavilkums."
+
+- id: en-pub-doc-policy
+  file: media/en-pub-doc-policy.jpg
+  type: image
+  area: documents
+  action: false
+  entities: [document, control, requirement]
+  env: stage
+  lang: en
+  width: 1232
+  height: 960
+  title: { en: "An internal rule with its controls and requirement", lv: "Iekšējais noteikums ar kontrolēm un prasību" }
+  caption:
+    en: "DOC-40163 'Iepirkumu organizēšanas kārtība (v2.1)' with its three linked controls and requirement REQ-40053; owner, approval and last review date are still empty."
+    lv: "DOC-40163 „Iepirkumu organizēšanas kārtība (v2.1)” ar trim saistītām kontrolēm un prasību REQ-40053; īpašnieks, apstiprinājums un pēdējās pārskatīšanas datums vēl nav norādīti."
+
+- id: lv-pub-doc-policy
+  file: media/lv-pub-doc-policy.jpg
+  type: image
+  area: documents
+  action: false
+  entities: [document, control, requirement]
+  env: stage
+  lang: lv
+  width: 1232
+  height: 960
+  title: { en: "An internal rule with its controls and requirement", lv: "Iekšējais noteikums ar kontrolēm un prasību" }
+  caption:
+    en: "DOC-40163 'Iepirkumu organizēšanas kārtība (v2.1)' with its three linked controls and requirement REQ-40053; owner, approval and last review date are still empty."
+    lv: "DOC-40163 „Iepirkumu organizēšanas kārtība (v2.1)” ar trim saistītām kontrolēm un prasību REQ-40053; īpašnieks, apstiprinājums un pēdējās pārskatīšanas datums vēl nav norādīti."
+
+- id: en-pub-policy-review-task
+  file: media/en-pub-policy-review-task.jpg
+  type: image
+  area: tasks
+  action: false
+  entities: [task, document]
+  env: stage
+  lang: en
+  width: 1232
+  height: 960
+  title: { en: "The yearly review of a policy as a task", lv: "Politikas ikgadējā pārskatīšana kā uzdevums" }
+  caption:
+    en: "TSK-40076, the yearly review of the procurement procedure, due 15.12.26, with the linked document DOC-40163."
+    lv: "TSK-40076, iepirkumu organizēšanas kārtības ikgadējā pārskatīšana ar termiņu 15.12.26 un saistīto dokumentu DOC-40163."
+
+- id: lv-pub-policy-review-task
+  file: media/lv-pub-policy-review-task.jpg
+  type: image
+  area: tasks
+  action: false
+  entities: [task, document]
+  env: stage
+  lang: lv
+  width: 1232
+  height: 960
+  title: { en: "The yearly review of a policy as a task", lv: "Politikas ikgadējā pārskatīšana kā uzdevums" }
+  caption:
+    en: "TSK-40076, the yearly review of the procurement procedure, due 15.12.26, with the linked document DOC-40163."
+    lv: "TSK-40076, iepirkumu organizēšanas kārtības ikgadējā pārskatīšana ar termiņu 15.12.26 un saistīto dokumentu DOC-40163."
+
+- id: en-pub-risk-conflict
+  file: media/en-pub-risk-conflict.jpg
+  type: image
+  area: risks
+  action: false
+  entities: [risk, control, task]
+  env: stage
+  lang: en
+  width: 1232
+  height: 960
+  title: { en: "A conflict-of-interest risk with its control", lv: "Interešu konflikta risks ar kontroli" }
+  caption:
+    en: "RSK-40062 'Interešu konflikts iepirkumu komisijā netiek atklāts' (score 12) with its linked control CTL-40056, a review task, and its position on the risk matrix."
+    lv: "RSK-40062 „Interešu konflikts iepirkumu komisijā netiek atklāts” (vērtējums 12) ar saistīto kontroli CTL-40056, pārskata uzdevumu un novietojumu risku matricā."
+
+- id: lv-pub-risk-conflict
+  file: media/lv-pub-risk-conflict.jpg
+  type: image
+  area: risks
+  action: false
+  entities: [risk, control, task]
+  env: stage
+  lang: lv
+  width: 1232
+  height: 960
+  title: { en: "A conflict-of-interest risk with its control", lv: "Interešu konflikta risks ar kontroli" }
+  caption:
+    en: "RSK-40062 'Interešu konflikts iepirkumu komisijā netiek atklāts' (score 12) with its linked control CTL-40056, a review task, and its position on the risk matrix."
+    lv: "RSK-40062 „Interešu konflikts iepirkumu komisijā netiek atklāts” (vērtējums 12) ar saistīto kontroli CTL-40056, pārskata uzdevumu un novietojumu risku matricā."
+
+- id: fin-ask-regulatory-change
+  file: media/fin-ask-regulatory-change.gif
+  type: gif
+  area: ask
+  action: true
+  entities: [signal, requirement, control, risk]
+  env: stage
+  width: 960
+  height: 748
+  title: { en: "Ask which requirements and controls a regulatory change affects", lv: "Jautājiet, kuras prasības un kontroles skar normatīvā izmaiņa" }
+  caption:
+    en: "With the signal about the amended outsourcing guideline open, Wingman is asked which existing requirements and controls it affects. The answer names guideline §7 and the Procurement register control as directly affected, the related risk, and recommendations. Nothing is created."
+    lv: "Atvērts signāls par grozītajām ārpakalpojumu vadlīnijām, un Wingman tiek jautāts, kuras esošās prasības un kontroles tas skar. Atbildē nosaukts vadlīniju §7 un iepirkumu reģistra kontrole kā tieši skartās, saistītais risks un ieteikumi. Nekas netiek izveidots."
+
+- id: lv-pub-ask-recommendations
+  file: media/lv-pub-ask-recommendations.gif
+  type: gif
+  area: ask
+  action: true
+  entities: [audit, finding, task]
+  env: stage
+  lang: lv
+  width: 960
+  height: 748
+  title: { en: "Ask which audit recommendations are open and which are late", lv: "Jautājiet, kuri revīzijas ieteikumi ir atvērti un kuri kavējas" }
+  caption:
+    en: "With the audit open, Wingman is asked in Latvian which recommendations are still open and which are late. It answers that all four are open, none has passed its own deadline, and the task linked to recommendation 2 is already overdue, then lists the main risks and recommended actions."
+    lv: "Atvērta revīzija, un Wingman latviski tiek jautāts, kuri ieteikumi vēl ir atvērti un kuri kavējas. Atbilde: visi četri ir atvērti, neviens nav pārsniedzis savu termiņu, bet ar 2. ieteikumu saistītais uzdevums jau kavējas; seko galvenie riski un ieteicamās darbības."

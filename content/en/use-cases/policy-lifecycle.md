@@ -19,7 +19,8 @@ stages:
   - role-document
   - requirement-document
   media:
-  - doc-list
+  - en-pub-doc-list
+  - en-pub-doc-policy
   ai: Lists documents with no owner or no link to an obligation.
   decides: Management assigns owners.
 - title: Review on schedule
@@ -33,7 +34,7 @@ stages:
   - document-task
   - task-plan
   media:
-  - task-calendar
+  - en-pub-policy-review-task
   ai: Creates the review tasks and chases overdue ones.
   decides: The owner reviews.
 - title: Update
@@ -46,7 +47,8 @@ stages:
   - control-document
   - document-asset
   media:
-  - ctl-detail
+  - en-pub-ctl-conflict
+  - en-pub-risk-conflict
   ai: Lists the controls and processes the changed sections concern.
   decides: The owner updates the document; control owners confirm.
 - title: Approve

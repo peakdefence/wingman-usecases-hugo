@@ -18,7 +18,7 @@ stages:
   links:
   - signal-risk
   media:
-  - sig-inbox
+  - fin-signal-guideline
   ai: Summarises the change and proposes which existing obligations it may touch.
   decides: The compliance owner triages.
 - title: Compare
@@ -30,7 +30,8 @@ stages:
   - requirement-requirement
   - requirement-document
   media:
-  - req-detail
+  - fin-req-list
+  - fin-req-outsourcing
   ai: Proposes the obligations and their mappings, with references to the text.
   decides: The compliance owner confirms the interpretation.
 - title: Impact
@@ -47,7 +48,8 @@ stages:
   - control-document
   - role-control
   media:
-  - ctl-detail
+  - fin-ask-regulatory-change
+  - fin-ctl-outsourcing-register
   ai: Lists what is affected and where nothing meets the new obligation yet.
   decides: Control and process owners confirm.
 - title: Plan
