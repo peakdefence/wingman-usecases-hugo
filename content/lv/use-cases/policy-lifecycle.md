@@ -18,8 +18,6 @@ stages:
   links:
   - role-document
   - requirement-document
-  media:
-  - doc-list
   ai: Uzskaita dokumentus bez īpašnieka vai bez saites ar pienākumu.
   decides: Vadība nozīmē īpašniekus.
 - title: Pārskatīšana pēc grafika
@@ -32,8 +30,6 @@ stages:
   - plan-document
   - document-task
   - task-plan
-  media:
-  - task-calendar
   ai: Izveido pārskatīšanas uzdevumus un atgādina par kavētajiem.
   decides: Īpašnieks pārskata.
 - title: Atjaunošana
@@ -45,8 +41,6 @@ stages:
   links:
   - control-document
   - document-asset
-  media:
-  - ctl-detail
   ai: Uzskaita kontroles un procesus, uz ko attiecas mainītās sadaļas.
   decides: Īpašnieks atjauno dokumentu; kontroļu īpašnieki apstiprina.
 - title: Apstiprināšana
@@ -69,8 +63,6 @@ stages:
   links:
   - document-task
   - person-task
-  media:
-  - task-list
   ai: Izveido uzdevumus attiecīgajiem cilvēkiem un seko tiem.
   decides: Katrs cilvēks apliecina.
 ---

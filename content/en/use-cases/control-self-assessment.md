@@ -36,7 +36,9 @@ stages:
   - signal-risk
   - control-risk
   media:
-  - task-review-card
+  - fin-risk-loss-event
+  - fin-incident-loss
+  - fin-signal-kri
   ai: Prepares a brief of the changes for each risk.
   decides: The owner reads it before assessing.
 - title: Assess
@@ -51,6 +53,8 @@ stages:
   - role-control
   - control-evidence
   media:
+  - fin-risk-hierarchy
+  - fin-ctl-four-eyes
   - risk-accept-1-suggestion
   - risk-accept-2-accepted
   ai: Proposes rating changes with reasons; the owner accepts or skips each one.
@@ -82,7 +86,8 @@ stages:
   - plan-document
   - role-plan
   media:
-  - risk-matrix
+  - fin-risk-matrix
+  - fin-risk-list
   ai: Drafts the report from the completed assessments.
   decides: The management body decides on actions.
 ---

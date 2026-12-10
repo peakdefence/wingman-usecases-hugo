@@ -20,8 +20,6 @@ stages:
   - plan-asset
   - plan-risk
   - role-plan
-  media:
-  - plan-activities
   ai: Pēc grafika izveido novērtējuma uzdevumus katram procesam vai riskam.
   decides: Risku vadības funkcija nosaka ciklu.
 - title: Kas mainījies
@@ -35,8 +33,6 @@ stages:
   - incident-risk
   - signal-risk
   - control-risk
-  media:
-  - task-review-card
   ai: Sagatavo izmaiņu kopsavilkumu katram riskam.
   decides: Īpašnieks to izlasa pirms vērtēšanas.
 - title: Novērtēšana
@@ -50,9 +46,6 @@ stages:
   - role-risk
   - role-control
   - control-evidence
-  media:
-  - risk-accept-1-suggestion
-  - risk-accept-2-accepted
   ai: Ierosina vērtējuma izmaiņas ar pamatojumu; īpašnieks katru pieņem vai izlaiž.
   decides: Riska īpašnieks izlemj.
 - title: Apstrīdēšana un darbības
@@ -66,8 +59,6 @@ stages:
   - control-task
   - control-risk
   - role-control
-  media:
-  - task-overdue
   ai: Uzskaita augstus riskus bez strādājošas kontroles un sagatavo darbības.
   decides: Otrā līnija apstrīd; kontroļu īpašnieki apņemas.
 - title: Ziņošana
@@ -81,8 +72,6 @@ stages:
   - plan-risk
   - plan-document
   - role-plan
-  media:
-  - risk-matrix
   ai: Sagatavo ziņojuma projektu no pabeigtajiem novērtējumiem.
   decides: Vadības institūcija lemj par darbībām.
 ---
