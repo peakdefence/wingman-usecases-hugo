@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { aggregate, applyHit, counts, emptyDay, isBot, parseHit, readDays, recordHit, renderStats, tokenMatches, visitorHash } from './analytics.mjs';
+import { aggregate, applyHit, campaignKey, counts, emptyDay, isBot, parseCampaign, parseHit, readDays, recordHit, renderStats, tokenMatches, visitorHash } from './analytics.mjs';
 
 class MemStore {
   constructor() { this.m = new Map(); this.n = 0; }
@@ -128,4 +128,40 @@ test('token comparison', () => {
   assert.equal(tokenMatches('abd', 'abc'), false);
   assert.equal(tokenMatches('', 'abc'), false);
   assert.equal(tokenMatches('abc', ''), false);
+});
+
+test('campaign labels are cleaned, and need a source', () => {
+  assert.deepEqual(parseCampaign({ source: 'LinkedIn', medium: 'Paid Social', campaign: 'Q1 Risk & Compliance!', content: '123456' }), { source: 'linkedin', medium: 'paid-social', campaign: 'q1-risk-compliance', content: '123456' });
+  assert.equal(parseCampaign({ medium: 'paid' }), null);
+  assert.equal(parseCampaign('linkedin'), null);
+  assert.equal(parseCampaign({ source: '<script>' }).source, 'script');
+  assert.equal(parseCampaign({ source: 'x'.repeat(200) }).source.length, 60);
+  const hit = parseHit({ p: '/', e: 'view', c: { source: 'LinkedIn', li_fat_id: 'abc' } });
+  assert.deepEqual(hit.c, { source: 'linkedin', medium: '', campaign: '', content: '' });
+  assert.equal('c' in parseHit({ p: '/', e: 'section', s: 'how', c: { source: 'linkedin' } }), false);
+  assert.equal('c' in parseHit({ p: '/', e: 'view' }), false);
+});
+
+test('campaign visits are counted per day and aggregated', async () => {
+  const store = new MemStore();
+  const c = { source: 'linkedin', medium: 'paid-social', campaign: 'c1', content: 'ad7' };
+  await recordHit(store, { hit: { p: '/', e: 'view', s: '', r: '', c }, ip: '1.1.1.1', ua: UA, now: at('2026-12-10T10:00:00Z') });
+  await recordHit(store, { hit: { p: '/areas/', e: 'view', s: '', r: '', c }, ip: '1.1.1.1', ua: UA, now: at('2026-12-10T10:05:00Z') });
+  await recordHit(store, { hit: { p: '/', e: 'view', s: '', r: '', c }, ip: '2.2.2.2', ua: UA, now: at('2026-12-10T11:00:00Z') });
+  await recordHit(store, { hit: { p: '/', e: 'view', s: '', r: '' }, ip: '3.3.3.3', ua: UA, now: at('2026-12-10T12:00:00Z') });
+  const agg = aggregate(await readDays(store, { days: 2, now: at('2026-12-10T23:00:00Z') }));
+  assert.equal(agg.campaigns.length, 1);
+  assert.deepEqual({ ...agg.campaigns[0], pages: undefined }, { ...c, views: 3, uniques: 2, pages: undefined });
+  assert.deepEqual(agg.campaigns[0].pages, [{ path: '/', views: 2 }, { path: '/areas/', views: 1 }]);
+  assert.equal(campaignKey(c), 'linkedin|paid-social|c1|ad7');
+  assert.match(renderStats(agg, { days: 2, page: '', token: 't' }), /Campaigns[\s\S]*linkedin[\s\S]*paid-social/);
+});
+
+test('days stored before campaigns existed still aggregate', () => {
+  const old = { v: 1, final: true, uniques: 1, pages: { '/': { views: 1, uniques: 1, sections: {}, copies: {}, refs: {} } }, countries: {} };
+  const agg = aggregate([{ day: '2026-11-01', data: counts(old) }]);
+  assert.deepEqual(agg.campaigns, []);
+  const day = { v: 1, final: false, u: {}, pages: {}, countries: {} };
+  applyHit(day, { p: '/', e: 'view', s: '', r: '', c: { source: 'linkedin', medium: '', campaign: '', content: '' } }, 'h1');
+  assert.equal(counts(day).campaigns['linkedin|||'].views, 1);
 });
