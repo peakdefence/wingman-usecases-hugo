@@ -1,5 +1,6 @@
 # Videos. Add one entry per video; order here is display order.
 #   youtube:    the video id (the part after youtu.be/)
+#   file:       instead of youtube, a video hosted on this site (path under static/), with an optional poster image
 #   lang:       spoken / on-screen language of the video
 #   use_cases:  use-case ids (the `uc` value in content/*/use-cases/*.md) the video belongs to
 #   sectors:    sector ids (the `sector` value in content/*/sectors/*.md) the video is shown on
@@ -80,6 +81,18 @@
   description:
     en: Preparing and running the management review from live records, and turning its decisions into tracked tasks.
     lv: Vadības pārskata sagatavošana un vadīšana no aktuālajiem ierakstiem un tā lēmumu pārvēršana uzraudzītos uzdevumos.
+
+- file: media/videos/isms-operations.mp4
+  poster: media/videos/isms-operations.jpg
+  lang: en
+  sectors: [iso27001-soc2]
+  use_cases: []
+  title:
+    en: Running a certified ISO 27001 ISMS with WINGMAN
+    lv: Sertificētas ISO 27001 IDVS uzturēšana ar WINGMAN
+  description:
+    en: For organisations that already hold ISO 27001. From the yearly audit scramble to one linked record, reviews on a calendar and an internal audit that gets shorter and better.
+    lv: Organizācijām, kurām jau ir ISO 27001. No ikgadējās steigas pirms audita līdz vienam saistītam ierakstam, plānotām pārskatīšanām un iekšējam auditam, kas kļūst īsāks un labāks.
 
 - youtube: 749sjrOpnqo
   lang: en

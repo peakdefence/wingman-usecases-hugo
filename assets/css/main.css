@@ -165,7 +165,7 @@ a.ent:hover { background: var(--accent-soft); color: var(--accent) }
 .videos { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px }
 .video { margin: 0; display: flex; flex-direction: column; gap: 10px }
 .yt { position: relative; aspect-ratio: 16 / 9; max-width: 100%; border-radius: 14px; overflow: hidden; background: #1F1D2D }
-.yt img, .yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0 }
+.yt img, .yt iframe, .yt video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0 }
 .ytlink { display: block; position: absolute; inset: 0 }
 .playbtn { position: absolute; left: 50%; top: 50%; width: 68px; height: 48px; margin: -24px 0 0 -34px; border-radius: 14px; background: #C20E1A; display: grid; place-items: center; transition: transform .15s }
 .playbtn svg { width: 26px; height: 26px; fill: #fff }
