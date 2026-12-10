@@ -63,6 +63,8 @@ ask:
 - Kā pievienot mūsu valsts normatīvos aktus un mūsu līgumus
 - Kā tiek eksportēts ziņojums uzraugam
 use_cases:
+- regulatory-change
+- policy-lifecycle
 - new-requirements
 - regular-reviews
 - gdpr-dpia

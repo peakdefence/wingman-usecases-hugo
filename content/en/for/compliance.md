@@ -63,6 +63,8 @@ ask:
 - How we add our own country's regulations and our contracts
 - How a regulator report is exported
 use_cases:
+- regulatory-change
+- policy-lifecycle
 - new-requirements
 - regular-reviews
 - gdpr-dpia

@@ -62,6 +62,7 @@ ask:
 - Whether WINGMAN can use our own risk scale and categories
 - How risk reports for the board are produced
 use_cases:
+- control-self-assessment
 - risk-identification
 - risk-review
 - business-impact-analysis

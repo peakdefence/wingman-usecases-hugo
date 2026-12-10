@@ -116,6 +116,10 @@ registers:
   title: Regulējošās prasības
   text: DORA, MiCA, EBI vadlīnijas un uzraudzības gaidas kā punktu līmeņa ieraksti, sasaistīti starp ietvariem, lai viena kontrole derētu vairākām prasībām.
 use_cases:
+- uc: regulatory-change
+  text: Jaunas uzraudzības vadlīnijas un grozīti normatīvie akti tiek izsekoti līdz kontrolēm un īpašniekiem, ko tie ietekmē.
+- uc: control-self-assessment
+  text: Risku un kontroļu pašnovērtējums, ko sagaida uzraugi, veikts pēc kalendāra ar otrās līnijas apstrīdēšanu.
 - uc: risk-identification
   text: Uz intervijām balstīta risku identificēšana katram procesam, kuras rezultāti papildina operacionālo risku hierarhiju, nevis vienreizējs seminārs.
 - uc: risk-review

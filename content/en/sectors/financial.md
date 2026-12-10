@@ -132,6 +132,10 @@ registers:
   title: Regulatory obligations
   text: DORA, MiCA, EBA guidelines and supervisory expectations as clause-level records, mapped across frameworks so one control counts for several.
 use_cases:
+- uc: regulatory-change
+  text: New supervisory guidelines and amended regulations are traced to the controls and owners they affect.
+- uc: control-self-assessment
+  text: The risk and control self-assessment supervisors expect, run on a calendar with second-line challenge.
 - uc: risk-identification
   text: Interview-based risk identification per process, feeding the operational risk hierarchy instead of a one-off workshop.
 - uc: risk-review

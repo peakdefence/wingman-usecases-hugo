@@ -61,6 +61,8 @@ registers:
   title: Evidence
   text: What was examined, when and by whom.
 use_cases:
+- uc: audit-recommendations
+  text: Every recommendation, from any auditor, is followed until it is closed with evidence.
 - uc: auditing
   text: One engagement from scope to conclusions, with every statement traced to its evidence.
 - uc: audit-scopes
