@@ -63,6 +63,8 @@ registers:
   title: Atbilstības plāns
   text: Darbības nepilnību novēršanai ar atbildīgajiem un termiņiem.
 use_cases:
+- uc: regulatory-change
+  text: Likuma vai vadlīniju izmaiņa tiek izsekota līdz pienākumiem, kontrolēm un īpašniekiem, ko tā ietekmē.
 - uc: new-requirements
   text: Jauns regulējums sākas no tā, kas jau ir izpildīts, un darbā pārvēršas tikai reālās nepilnības.
 - uc: regular-reviews

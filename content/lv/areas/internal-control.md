@@ -62,6 +62,8 @@ registers:
   title: Novērtējumu kalendārs
   text: Gadam plānotie pašnovērtējumi, testi un pārskatīšanas.
 use_cases:
+- uc: control-self-assessment
+  text: Īpašnieki novērtē savas kontroles noteiktā ciklā, sākot no tā, kas noticis kopš iepriekšējās reizes.
 - uc: roles-raci
   text: Kontroļu īpašumtiesības ir skaidras, un pienākumu nodalīšanu var pārbaudīt pēc tā, kuram ir kura loma.
 - uc: regular-reviews

@@ -61,6 +61,7 @@ ask:
 - Whether self-assessment questions can follow our own template
 - How internal audit gets read-only access
 use_cases:
+- control-self-assessment
 - roles-raci
 - regular-reviews
 - auditing

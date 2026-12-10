@@ -62,6 +62,7 @@ ask:
 - Vai WINGMAN var izmantot mūsu pašu risku skalu un kategorijas
 - Kā tiek sagatavoti risku ziņojumi valdei
 use_cases:
+- control-self-assessment
 - risk-identification
 - risk-review
 - business-impact-analysis

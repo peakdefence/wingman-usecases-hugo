@@ -52,6 +52,8 @@ registers:
   title: Pārvaldības kalendārs
   text: Vadības pārskati, politiku pārskatīšanas un ziņošana valdei vienā gada plānā.
 use_cases:
+- uc: policy-lifecycle
+  text: Politikām ir īpašnieki, tās tiek laikus pārskatītas, apstiprinātas un darītas zināmas tiem, kam tās jāievēro.
 - uc: management-review
   text: Materiāli tiek salikti no ierakstiem, un katrs lēmums kļūst par uzraudzītu uzdevumu.
 - uc: roles-raci

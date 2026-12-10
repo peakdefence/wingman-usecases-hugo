@@ -77,6 +77,7 @@ ask:
 - Audita darba dokumentu eksports
 - Kur tiek glabāti dati un kurš MI modelis apstrādā dokumentus
 use_cases:
+- audit-recommendations
 - auditing
 - audit-scopes
 - supplier-evaluation

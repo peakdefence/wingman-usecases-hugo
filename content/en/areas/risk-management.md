@@ -62,6 +62,8 @@ registers:
   title: Processes and assets
   text: The processes, services and assets that risks are assessed against.
 use_cases:
+- uc: control-self-assessment
+  text: Process owners assess their risks and controls on a set cycle, and the second line challenges the result.
 - uc: risk-identification
   text: Interview each owner about the risks to their objectives, not only to IT.
 - uc: risk-review

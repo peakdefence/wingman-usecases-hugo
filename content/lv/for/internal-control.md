@@ -61,6 +61,7 @@ ask:
 - Vai pašnovērtējuma jautājumi var sekot mūsu pašu veidnei
 - Kā iekšējais audits saņem piekļuvi tikai lasīšanai
 use_cases:
+- control-self-assessment
 - roles-raci
 - regular-reviews
 - auditing

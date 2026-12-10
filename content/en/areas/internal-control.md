@@ -62,6 +62,8 @@ registers:
   title: Assessment calendar
   text: Self-assessments, tests and reviews planned for the year.
 use_cases:
+- uc: control-self-assessment
+  text: Owners assess their controls on a cycle, starting from what happened since last time.
 - uc: roles-raci
   text: Control ownership is explicit, and segregation of duties can be checked from who holds which role.
 - uc: regular-reviews

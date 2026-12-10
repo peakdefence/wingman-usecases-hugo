@@ -61,6 +61,8 @@ registers:
   title: Pierādījumi
   text: Kas tika izvērtēts, kad un kurš to darīja.
 use_cases:
+- uc: audit-recommendations
+  text: Katrs jebkura auditora ieteikums tiek uzraudzīts, līdz to slēdz ar pierādījumu.
 - uc: auditing
   text: Viens audits no tvēruma līdz secinājumiem, katrs apgalvojums izsekojams līdz pierādījumam.
 - uc: audit-scopes

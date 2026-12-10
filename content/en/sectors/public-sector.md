@@ -76,6 +76,10 @@ registers:
   title: Responsibilities
   text: Who answers for each function, risk and control, independent of who holds the post.
 use_cases:
+- uc: regulatory-change
+  text: A new or amended law or government regulation shows which internal rules and controls it affects.
+- uc: audit-recommendations
+  text: Recommendations from internal audit and the national audit institution are followed until they are closed with evidence.
 - uc: risk-identification
   text: Risk interviews with the owners of each function, covering more than IT.
 - uc: roles-raci

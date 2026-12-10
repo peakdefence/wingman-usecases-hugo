@@ -52,6 +52,8 @@ registers:
   title: Governance calendar
   text: Management reviews, policy reviews and board reporting in one yearly plan.
 use_cases:
+- uc: policy-lifecycle
+  text: Policies are owned, reviewed on time, approved and made known to the people who follow them.
 - uc: management-review
   text: The pack is assembled from the records, and each decision becomes a tracked task.
 - uc: roles-raci

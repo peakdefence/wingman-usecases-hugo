@@ -77,6 +77,7 @@ ask:
 - Export of audit working papers
 - Where data is hosted and which AI model processes documents
 use_cases:
+- audit-recommendations
 - auditing
 - audit-scopes
 - supplier-evaluation

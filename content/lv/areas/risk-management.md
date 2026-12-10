@@ -62,6 +62,8 @@ registers:
   title: Procesi un aktīvi
   text: Procesi, pakalpojumi un aktīvi, attiecībā pret kuriem tiek vērtēti riski.
 use_cases:
+- uc: control-self-assessment
+  text: Procesu īpašnieki noteiktā ciklā novērtē savus riskus un kontroles, un otrā līnija rezultātu apstrīd.
 - uc: risk-identification
   text: Intervējiet katru īpašnieku par riskiem viņa mērķiem, ne tikai IT.
 - uc: risk-review

@@ -1,4 +1,4 @@
 ---
 title: Ko tas dara
-description: Sešpadsmit GRC un kiberdrošības procesi, katrs parādīts pa posmiem WINGMAN datu modelī.
+description: Risku, atbilstības, audita un drošības procesi, katrs parādīts pa posmiem WINGMAN datu modelī.
 ---

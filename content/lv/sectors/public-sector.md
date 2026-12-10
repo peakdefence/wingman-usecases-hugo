@@ -76,6 +76,10 @@ registers:
   title: Atbildības
   text: Kurš atbild par katru funkciju, risku un kontroli, neatkarīgi no tā, kurš ieņem amatu.
 use_cases:
+- uc: regulatory-change
+  text: Jauns vai grozīts likums vai Ministru kabineta noteikumi parāda, kurus iekšējos noteikumus un kontroles tie ietekmē.
+- uc: audit-recommendations
+  text: Iekšējā audita un Valsts kontroles ieteikumi tiek uzraudzīti, līdz tos slēdz ar pierādījumu.
 - uc: risk-identification
   text: Risku intervijas ar katras funkcijas īpašnieku, aptverot vairāk nekā IT.
 - uc: roles-raci

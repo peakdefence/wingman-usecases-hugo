@@ -14,7 +14,7 @@ situations:
   - { id: consultant, icon: people, page: /for/consultant }
 
 promises:
-  - { id: knowledge, icon: record, model: true, use_cases: [roles-raci, new-requirements] }
+  - { id: knowledge, icon: record, model: true, use_cases: [roles-raci, new-requirements, policy-lifecycle] }
   - { id: projects, icon: flag, use_cases: [risk-identification, business-impact-analysis, auditing, audit-scopes, eu-ai-act, gdpr-dpia] }
-  - { id: regular, icon: calendar, use_cases: [regular-reviews, risk-review, supplier-evaluation, management-review, security-operations, change-management] }
-  - { id: events, icon: bell, use_cases: [incident-handling, vulnerability-impact] }
+  - { id: regular, icon: calendar, use_cases: [regular-reviews, risk-review, supplier-evaluation, management-review, security-operations, change-management, control-self-assessment, audit-recommendations] }
+  - { id: events, icon: bell, use_cases: [incident-handling, vulnerability-impact, regulatory-change] }

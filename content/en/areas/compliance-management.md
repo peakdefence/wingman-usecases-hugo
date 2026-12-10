@@ -63,6 +63,8 @@ registers:
   title: Compliance plan
   text: The actions that close gaps, with owners and dates.
 use_cases:
+- uc: regulatory-change
+  text: A change in a law or guideline is traced to the obligations, controls and owners it affects.
 - uc: new-requirements
   text: A new regulation starts from what is already covered, and only the real gaps become work.
 - uc: regular-reviews
