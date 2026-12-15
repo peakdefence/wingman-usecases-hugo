@@ -1,7 +1,7 @@
 lang_name: English
 money: "EUR {n}"
 meta_title: "Move your ISO 27001 ISMS into WINGMAN in 30 days"
-meta_desc: "Baltic launch offer: move an existing ISO 27001 management system out of documents and spreadsheets into WINGMAN in 30 days, for EUR 600 a month."
+meta_desc: "Baltic launch offer: move an existing ISO 27001 management system out of documents and spreadsheets into WINGMAN, the AI-driven security management platform, in 30 days, for EUR 600 a month."
 skip: Skip to content
 bar_note: Launch offer for Latvia, Lithuania and Estonia
 bar_order: Order
@@ -9,7 +9,7 @@ ended_strong: The launch offer ended on 28 February 2027.
 ended_text: The prices below are shown for reference. Talk to us about current terms.
 eyebrow: ISMS move-in · Baltic launch offer
 h1: Certification is day one
-lede: Move your ISO 27001 management system out of documents and spreadsheets and into WINGMAN in 30 days.
+lede: Move your ISO 27001 management system out of documents and spreadsheets and into WINGMAN, the AI-driven security management platform, in 30 days.
 price_strong: EUR 600 a month
 price_rest: instead of EUR 2,400, for orders until 28 February 2027
 cta_order: Order now
@@ -65,8 +65,8 @@ proof:
     d: Peak Defence is ISO/IEC 27001 certified and runs its own management system in WINGMAN, including the internal audit and the management review.
   - t: Built and hosted in the EU
     d: With an option to run fully locally in the Baltics on Peak Defence's own AI model.
-  - t: In WINGMAN or from your AI assistant
-    d: Work in the WINGMAN interface or from the assistant you already use, under the same roles and change record.
+  - t: AI proposes, people decide
+    d: Every AI suggestion waits for the record owner to accept or reject it, and every change is kept in the record's history.
 order_title: Order your ISMS move-in
 order_lede: Send the order and we reply with the agreement and the invoice. Nothing is charged on this page.
 required: required
@@ -132,3 +132,15 @@ thanks_steps:
   - Once the agreement is signed we send the invoice and open your WINGMAN environment.
   - You send your registers and ISMS documents. The 30 days start on that day.
 thanks_back: Back to the offer
+ai_eyebrow: Built around AI
+ai_title: AI prepares the work. Your people decide.
+ai_lede: A traditional GRC platform is a database with forms. It holds what people type into it, so it is only as current as the last person who had time. WINGMAN is built around AI, and each owner receives the work already prepared.
+ai:
+  - t: Reviews arrive prepared
+    d: "When a review is due, WINGMAN shows the owner what changed since the last one, such as a linked incident or a finished task, and suggests a change with its reason. The owner accepts or skips it."
+  - t: Skills for the recurring work
+    d: "Incident triage, risk analysis, audit planning, management review and business impact analysis run as guided skills on your own records. They end in concrete suggestions, not in an empty form."
+  - t: Every record explains itself
+    d: "WINGMAN's AI writes a short summary of each risk, requirement and control, and refreshes it when the record changes."
+  - t: Works from the AI assistant you already use
+    d: "Connect your own AI assistant to WINGMAN and read or update records in conversation, under the same roles and change history as in the interface."

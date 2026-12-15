@@ -44,12 +44,19 @@
 </section>
 
 <section class="mi-band"><div class="wrap mi-sec">
-  <h2>{{ $t.s2_title }}</h2>
-  <p class="lede">{{ $t.s2_lede }}</p>
-  <ol class="mi-weeks">{{ range $t.weeks }}<li class="mi-card"><p class="eyebrow">{{ .k }}</p><h3>{{ .t }}</h3><p>{{ .d }}</p></li>{{ end }}</ol>
+  <p class="eyebrow">{{ $t.ai_eyebrow }}</p>
+  <h2>{{ $t.ai_title }}</h2>
+  <p class="lede">{{ $t.ai_lede }}</p>
+  <div class="mi-ai">{{ range $t.ai }}<div class="mi-card"><h3>{{ .t }}</h3><p>{{ .d }}</p></div>{{ end }}</div>
 </div></section>
 
 <section class="wrap mi-sec">
+  <h2>{{ $t.s2_title }}</h2>
+  <p class="lede">{{ $t.s2_lede }}</p>
+  <ol class="mi-weeks">{{ range $t.weeks }}<li class="mi-card"><p class="eyebrow">{{ .k }}</p><h3>{{ .t }}</h3><p>{{ .d }}</p></li>{{ end }}</ol>
+</section>
+
+<section class="mi-band"><div class="wrap mi-sec">
   <h2>{{ $t.s3_title }}</h2>
   <p class="lede">{{ $t.s3_lede }}</p>
   <div class="mi-prices">
@@ -58,7 +65,7 @@
     <div class="mi-card mi-audit"><h3>{{ $t.audit_title }}</h3><p class="mi-amount"><b>{{ partial "movein/money.html" (dict "n" $p.audit "t" $t "lang" $lang) }}</b></p><p class="mi-was"><s>{{ partial "movein/money.html" (dict "n" $p.audit_regular "t" $t "lang" $lang) }}</s></p><p class="mi-save">{{ $t.audit_save }}</p><p class="fine">{{ $t.audit_text }}</p></div>
   </div>
   <p class="fine mi-center">{{ $t.price_note }}</p>
-</section>
+</div></section>
 
 <section class="cta mi-proof"><div class="wrap mi-proofin">{{ range $t.proof }}<div><h3>{{ .t }}</h3><p>{{ .d }}</p></div>{{ end }}</div></section>
 

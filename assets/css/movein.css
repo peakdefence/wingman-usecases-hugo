@@ -77,3 +77,6 @@ html.mi-ended .mi-open { display: none }
 @media (max-width: 560px) { .mi-weeks, .mi-billing { grid-template-columns: 1fr } .mi-barnote { display: none } }
 .mi-barin > * { order: 0 }
 @media (max-width: 560px) { .mi-bar .brand { margin-right: auto } }
+.mi-ai { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 12px }
+.mi-ai p { color: var(--ink-2) }
+@media (max-width: 720px) { .mi-ai { grid-template-columns: 1fr } }
