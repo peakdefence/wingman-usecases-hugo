@@ -1,0 +1,9 @@
+{{/* The notice shown once the campaign page has closed. Context: dict t, u. */}}
+<main id="main" class="mi-closedpage">
+  <div class="mi-closedin">
+    {{ partial "logo.html" . }}
+    <h1>{{ .t.closed_title }}</h1>
+    <p>{{ .t.closed_text }}</p>
+    <div class="ctas"><a class="btn" href="{{ .u.home }}">{{ .t.closed_btn_site }}</a><a class="btn ghost" href="{{ .u.contact }}">{{ .t.closed_btn_contact }}</a></div>
+  </div>
+</main>

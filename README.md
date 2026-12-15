@@ -132,3 +132,23 @@ The language switcher and the `hreflang` tags pick up new languages automaticall
 - `/#e-risk` opens an entity in the explorer.
 - `/#questions` and `/#gaps` open those explorer modes.
 - `/use-cases/<id>/#stage-3` opens a use case at a stage.
+
+## Campaign page: ISMS move-in
+
+A standalone offer page at `/iso27001-move-in/` in English, Latvian (`/lv/` under it), Lithuanian (`/lt/`) and Estonian (`/et/`), with an order form. It is not in the menu, the footer sitemap or `sitemap.xml`, and it carries `noindex`: it is reached only from campaign links.
+
+| What | Where |
+|---|---|
+| Dates, prices, video, form name, links to the terms | `data/movein/config.yaml` |
+| Texts per language | `data/movein/<lang>.yaml` (same keys in each) |
+| Pages (front matter only) and confirmation pages | `content/en/iso27001-move-in/` |
+| Layout, styles, script | `layouts/movein/`, `layouts/_partials/movein/`, `assets/css/movein.css`, `assets/js/movein.js` |
+| Video and poster | `static/movein/` |
+
+Switch-off: after `offer_ends_at` the order form is replaced by "talk to us"; after `closes_at` every language shows the "offer has ended" notice. Both are checked in the visitor's browser and again at build time, so no rebuild is needed on the day. To take the page down for good, delete the folders above.
+
+Order form: Netlify Forms, form name `move-in-order` (company, name and work email required; honeypot `bot-field`). Set the notification email in Netlify under Forms > Form notifications. No payment is taken. While `terms_url` and `dpa_url` are empty the confirmation box says the agreement is sent for signature; fill both in to switch it to "I accept the subscription terms and the data processing agreement".
+
+The pages live in the English content tree on purpose: Lithuanian and Estonian are not site languages, and adding them would publish half-translated copies of the whole site.
+
+Language check: before changing a `data/movein/<lang>.yaml` file, run the `language-check` agent (`.claude/agents/language-check.md`) on it and apply what it confirms.

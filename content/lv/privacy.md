@@ -25,6 +25,10 @@ Video tiek iegulti no youtube-nocookie.com un ielādējas tikai pēc atskaņoša
 
 Ja nosūtāt saziņas formu, mēs saņemam jūsu e-pasta adresi un ziņu, kā arī vārdu un organizāciju, ja tos norādāt, lapu, no kuras rakstījāt, un vietnes valodu. Formu apstrādā vietnes mitināšanas pakalpojuma sniedzējs Netlify un nodod to Peak Defence. To izmantojam tikai, lai jums atbildētu un turpinātu sarunu par to, ko jautājāt. Netlify surogātpasta filtrs pārbauda katru ziņu; citiem tā netiek nodota. Forma neielādē trešo pušu skriptus un neiestata sīkdatnes.
 
+## Pasūtījuma forma {#order-form}
+
+Ja nosūtāt pasūtījuma formu IDVS pārcelšanas piedāvājuma lapā, mēs saņemam uzņēmuma nosaukumu, jūsu vārdu, uzvārdu un darba e-pasta adresi, kā arī, ja tos norādāt, PVN reģistrācijas numuru, valsti, tālruņa numuru un piezīmes, kopā ar norēķinu izvēli, lapas valodu un kampaņas apzīmējumu no saites, pa kuru atnācāt. Formu apstrādā vietnes mitināšanas pakalpojuma sniedzējs Netlify un nodod Peak Defence. Datus izmantojam tikai līguma un rēķina sagatavošanai un saziņai ar jums par pasūtījumu. Lapā maksājums netiek veikts, forma neielādē trešo pušu skriptus un neizmanto sīkdatnes.
+
 ## Tiesiskais pamats un mitināšana
 
 Skaitītājs darbojas pie vietnes mitināšanas pakalpojuma sniedzēja Netlify, kas arī izsniedz lapas un šim nolūkam apstrādā jūsu IP adresi. Mēs balstāmies uz savām leģitīmajām interesēm saprast, kā publicētais materiāls tiek lietots, veidā, kas jūs būtiski neietekmē. Jūsu pārlūka Global Privacy Control vai Do Not Track signāls tiek ievērots automātiski.

@@ -1,0 +1,140 @@
+{{/* Whole document of the ISMS move-in campaign page. Context: the page. Standalone: no site header, menu or footer sitemap. */}}
+{{ $c := site.Data.movein.config }}{{ $lang := .Params.movein_lang | default "en" }}{{ $t := index site.Data.movein $lang }}
+{{ $u := partial "movein/urls.html" $lang }}{{ $p := $c.price }}
+{{ $closed := ge now (time $c.closes_at) }}{{ $ended := ge now (time $c.offer_ends_at) }}
+<!doctype html>
+<html lang="{{ $lang }}"{{ if $closed }} class="mi-closed"{{ else if $ended }} class="mi-ended"{{ end }}>
+<head>
+{{ partial "movein/head.html" . }}
+</head>
+<body class="mi">
+<a class="skip" href="#main">{{ $t.skip }}</a>
+<div class="mi-only-closed">{{ partial "movein/closed.html" (dict "t" $t "u" $u) }}</div>
+{{ if not $closed }}
+<div class="mi-live">
+<header class="mi-bar"><div class="wrap mi-barin">
+  <span class="brand">{{ partial "logo.html" . }}<b>WINGMAN</b><span>{{ site.Params.company }}</span></span>
+  <span class="mi-barnote">{{ $t.bar_note }}</span>
+  <nav class="langs" aria-label="Language">{{ range $c.languages }}{{ $lu := partial "movein/urls.html" . }}{{ if eq . $lang }}<span aria-current="true">{{ upper . }}</span>{{ else }}<a href="{{ $lu.page }}" hreflang="{{ . }}" lang="{{ . }}" title="{{ (index site.Data.movein .).lang_name }}">{{ upper . }}</a>{{ end }}{{ end }}</nav>
+  <a class="btn mi-open" href="#order">{{ $t.bar_order }}</a>
+</div></header>
+<div class="mi-banner mi-only-ended" role="status"><div class="wrap"><b>{{ $t.ended_strong }}</b> {{ $t.ended_text }}</div></div>
+<main id="main">
+<section class="mi-hero"><div class="wrap mi-herogrid">
+  <div class="mi-herotext">
+    <p class="eyebrow">{{ $t.eyebrow }}</p>
+    <h1>{{ $t.h1 }}</h1>
+    <p class="mi-lede">{{ $t.lede }}</p>
+    <p class="mi-price"><b>{{ $t.price_strong }}</b> <span>{{ $t.price_rest }}</span></p>
+    <div class="ctas"><a class="btn mi-open" href="#order">{{ $t.cta_order }}</a><a class="btn ghost" href="#walkthrough">{{ $t.cta_walk }}</a></div>
+  </div>
+  <figure class="video mi-video">
+    <div class="yt"><video controls preload="none" playsinline src="{{ $c.video.file | relURL }}" poster="{{ $c.video.poster | relURL }}" aria-label="{{ $t.video_label }}"></video></div>
+    <figcaption><span>{{ $t.video_label }}{{ with $t.video_note }} · {{ . }}{{ end }}</span></figcaption>
+  </figure>
+</div></section>
+
+<section class="wrap mi-sec">
+  <h2>{{ $t.s1_title }}</h2>
+  <p class="lede">{{ $t.s1_lede }}</p>
+  <div class="mi-two">
+    <div class="mi-card mi-before"><h3>{{ $t.today_title }}</h3><ul>{{ range $t.today }}<li>{{ . }}</li>{{ end }}</ul></div>
+    <div class="mi-card mi-after"><h3>{{ $t.with_title }}</h3><ul>{{ range $t.with }}<li>{{ . }}</li>{{ end }}</ul></div>
+  </div>
+</section>
+
+<section class="mi-band"><div class="wrap mi-sec">
+  <h2>{{ $t.s2_title }}</h2>
+  <p class="lede">{{ $t.s2_lede }}</p>
+  <ol class="mi-weeks">{{ range $t.weeks }}<li class="mi-card"><p class="eyebrow">{{ .k }}</p><h3>{{ .t }}</h3><p>{{ .d }}</p></li>{{ end }}</ol>
+</div></section>
+
+<section class="wrap mi-sec">
+  <h2>{{ $t.s3_title }}</h2>
+  <p class="lede">{{ $t.s3_lede }}</p>
+  <div class="mi-prices">
+    <div class="mi-card"><h3>{{ $t.monthly_title }}</h3><p class="mi-amount"><b>{{ partial "movein/money.html" (dict "n" $p.monthly "t" $t "lang" $lang) }}</b> {{ $t.per_month }}</p><p class="mi-was"><s>{{ partial "movein/money.html" (dict "n" $p.monthly_regular "t" $t "lang" $lang) }} {{ $t.per_month }}</s></p><p class="mi-save">{{ $t.monthly_save }}</p><p class="fine">{{ $t.included }}</p></div>
+    <div class="mi-card mi-pick"><h3>{{ $t.annual_title }}</h3><p class="mi-amount"><b>{{ partial "movein/money.html" (dict "n" $p.annual "t" $t "lang" $lang) }}</b> {{ $t.per_year }}</p><p class="mi-was"><s>{{ partial "movein/money.html" (dict "n" $p.annual_regular "t" $t "lang" $lang) }} {{ $t.per_year }}</s></p><p class="mi-save">{{ $t.annual_save }}</p><p class="fine">{{ $t.included }}</p></div>
+    <div class="mi-card mi-audit"><h3>{{ $t.audit_title }}</h3><p class="mi-amount"><b>{{ partial "movein/money.html" (dict "n" $p.audit "t" $t "lang" $lang) }}</b></p><p class="mi-was"><s>{{ partial "movein/money.html" (dict "n" $p.audit_regular "t" $t "lang" $lang) }}</s></p><p class="mi-save">{{ $t.audit_save }}</p><p class="fine">{{ $t.audit_text }}</p></div>
+  </div>
+  <p class="fine mi-center">{{ $t.price_note }}</p>
+</section>
+
+<section class="cta mi-proof"><div class="wrap mi-proofin">{{ range $t.proof }}<div><h3>{{ .t }}</h3><p>{{ .d }}</p></div>{{ end }}</div></section>
+
+<section class="wrap mi-sec" id="order">
+  <div class="mi-only-ended mi-card mi-closedorder"><h2>{{ $t.closed_order_title }}</h2><p>{{ $t.closed_order_text }}</p><p><a class="btn" href="{{ $u.contact }}?msg={{ $t.walk_msg | urlquery }}&amp;from=iso27001-move-in">{{ $t.closed_order_btn }}</a></p></div>
+  {{ if not $ended }}
+  <div class="mi-open">
+  <h2>{{ $t.order_title }}</h2>
+  <p class="lede">{{ $t.order_lede }}</p>
+  <div class="mi-ordergrid">
+    <form class="contact mi-form" name="{{ $c.form_name }}" method="POST" action="{{ $u.thanks }}" data-netlify="true" netlify-honeypot="bot-field" data-movein data-money="{{ $t.money }}" data-save="{{ $t.sum_save }}"
+      data-monthly="{{ $p.monthly }}" data-monthly-regular="{{ $p.monthly_regular }}" data-annual="{{ $p.annual }}" data-annual-regular="{{ $p.annual_regular }}" data-audit="{{ $p.audit }}" data-audit-regular="{{ $p.audit_regular }}">
+      <input type="hidden" name="form-name" value="{{ $c.form_name }}">
+      <input type="hidden" name="language" value="{{ $lang }}">
+      <input type="hidden" name="campaign" value="" data-movein-campaign>
+      <p class="hp" aria-hidden="true"><label>{{ $t.f_hp }} <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <div class="two">
+        <label class="field"><span>{{ $t.f_company }} <b class="req">{{ $t.required }}</b></span><input type="text" name="company" required autocomplete="organization" maxlength="200"></label>
+        <label class="field"><span>{{ $t.f_vat }} <i class="opt">{{ $t.optional }}</i></span><input type="text" name="vat-number" maxlength="40"></label>
+      </div>
+      <div class="two">
+        <label class="field"><span>{{ $t.f_name }} <b class="req">{{ $t.required }}</b></span><input type="text" name="name" required autocomplete="name" maxlength="200"></label>
+        <label class="field"><span>{{ $t.f_email }} <b class="req">{{ $t.required }}</b></span><input type="email" name="email" required autocomplete="email" maxlength="200"></label>
+      </div>
+      <div class="two">
+        <label class="field"><span>{{ $t.f_country }}</span><select name="country">{{ range $t.countries }}<option>{{ . }}</option>{{ end }}</select></label>
+        <label class="field"><span>{{ $t.f_phone }} <i class="opt">{{ $t.optional }}</i></span><input type="tel" name="phone" autocomplete="tel" maxlength="40"></label>
+      </div>
+      <fieldset class="mi-billing"><legend>{{ $t.f_billing }}</legend>
+        <label class="mi-choice"><input type="radio" name="billing" value="monthly"><span><b>{{ $t.f_monthly }}</b><br>{{ $t.f_monthly_price }}</span></label>
+        <label class="mi-choice"><input type="radio" name="billing" value="annual" checked><span><b>{{ $t.f_annual }}</b><br>{{ $t.f_annual_price }}</span></label>
+      </fieldset>
+      <label class="mi-choice mi-wide"><input type="checkbox" name="internal-audit" value="yes"><span><b>{{ $t.f_audit }}</b><br>{{ $t.f_audit_note }}</span></label>
+      <label class="field"><span>{{ $t.f_notes }} <i class="opt">{{ $t.optional }}</i></span><textarea name="notes" rows="3" maxlength="3000"></textarea></label>
+      <label class="mi-confirm"><input type="checkbox" name="confirmation" value="yes" required><span>{{ if and $c.terms_url $c.dpa_url }}{{ $t.f_confirm_pre }} <a href="{{ $c.terms_url }}">{{ $t.f_terms }}</a> {{ $t.f_and }} <a href="{{ $c.dpa_url }}">{{ $t.f_dpa }}</a>.{{ else }}{{ $t.f_confirm_plain }}{{ end }} <b class="req">{{ $t.required }}</b></span></label>
+      <div class="sendrow"><button type="submit" class="btn">{{ $t.f_send }}</button></div>
+      <p class="note">{{ $t.f_privacy }} <a href="{{ $u.privacy }}#order-form">{{ $t.f_privacy_link }}</a>{{ with $t.privacy_en_only }} ({{ . }}){{ end }}.</p>
+    </form>
+    <aside class="mi-card mi-summary" aria-live="polite">
+      <h3>{{ $t.sum_title }}</h3>
+      <dl>
+        <div data-sum-plan="monthly" hidden><dt>{{ $t.sum_monthly }}</dt><dd>12 × {{ partial "movein/money.html" (dict "n" $p.monthly "t" $t "lang" $lang) }}</dd></div>
+        <div data-sum-plan="annual"><dt>{{ $t.sum_annual }}</dt><dd>{{ partial "movein/money.html" (dict "n" $p.annual "t" $t "lang" $lang) }}</dd></div>
+        <div><dt>{{ $t.sum_movein }}</dt><dd>{{ $t.sum_included }}</dd></div>
+        <div data-sum-audit hidden><dt>{{ $t.sum_audit }}</dt><dd>{{ partial "movein/money.html" (dict "n" $p.audit "t" $t "lang" $lang) }}</dd></div>
+        <div class="mi-total"><dt>{{ $t.sum_total }}</dt><dd data-sum-total>{{ partial "movein/money.html" (dict "n" $p.annual "t" $t "lang" $lang) }}</dd></div>
+        <div class="mi-reg"><dt>{{ $t.sum_regular }}</dt><dd><s data-sum-regular>{{ partial "movein/money.html" (dict "n" $p.annual_regular "t" $t "lang" $lang) }}</s></dd></div>
+      </dl>
+      <p class="mi-save" data-sum-save>{{ replace $t.sum_save "{n}" (partial "movein/money.html" (dict "n" (sub $p.annual_regular $p.annual) "t" $t "lang" $lang)) }}</p>
+      <p class="fine">{{ $t.sum_pay }}</p>
+    </aside>
+  </div>
+  </div>
+  {{ end }}
+</section>
+
+<section class="mi-band" id="walkthrough"><div class="wrap mi-sec mi-center">
+  <h2>{{ $t.walk_title }}</h2>
+  <p class="lede">{{ $t.walk_text }}</p>
+  <p><a class="btn ghost" href="{{ $u.contact }}?msg={{ $t.walk_msg | urlquery }}&amp;from=iso27001-move-in">{{ $t.cta_walk }}</a></p>
+</div></section>
+
+<section class="wrap mi-sec mi-faq">
+  <h2>{{ $t.faq_title }}</h2>
+  {{ range $t.faq }}<h3>{{ .q }}</h3><p>{{ .a }}</p>{{ end }}
+</section>
+</main>
+<footer class="site"><div class="wrap foot">
+  <span>{{ partial "logo.html" . }} © {{ now.Year }} {{ site.Params.company }} · WINGMAN</span>
+  <span>{{ $t.footer_note }} · <a href="{{ $u.privacy }}">{{ $t.f_privacy_link }}</a></span>
+</div></footer>
+</div>
+{{ $js := resources.Get "js/main.js" | js.Build (dict "minify" true) | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{ $mjs := resources.Get "js/movein.js" | js.Build (dict "minify" true) | fingerprint }}
+<script src="{{ $mjs.RelPermalink }}" integrity="{{ $mjs.Data.Integrity }}" defer></script>
+{{ end }}
+</body>
+</html>

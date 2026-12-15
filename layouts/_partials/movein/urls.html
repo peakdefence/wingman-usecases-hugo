@@ -1,0 +1,6 @@
+{{/* Returns the campaign URLs for one language. Context: language code. */}}
+{{ $base := "iso27001-move-in/" }}
+{{ $page := cond (eq . "en") $base (printf "%s%s/" $base .) }}
+{{ $thanks := cond (eq . "en") (printf "%sthanks/" $base) (printf "%sthanks-%s/" $base .) }}
+{{ $site := cond (eq . "lv") "lv/" "" }}
+{{ return (dict "page" ($page | relURL) "thanks" ($thanks | relURL) "home" ($site | relURL) "contact" (printf "%scontact/" $site | relURL) "privacy" (printf "%sprivacy/" $site | relURL)) }}
