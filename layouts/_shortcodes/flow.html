@@ -1,0 +1,42 @@
+{{- /* Decision flow read from the page's front matter (`flow`, `outcomes`). Usage: {{< flow >}}
+     flow:     list of steps {id, q, hint, more: [{q, a}], answers: [{label, to, kind}]}; `to` is a step id or an outcome id
+     outcomes: list of {id, tone (in|side|out), title, text, means: [..], links: [page paths]} */ -}}
+{{- $p := .Page -}}
+{{- $steps := $p.Params.flow -}}
+{{- $outs := $p.Params.outcomes -}}
+{{- $idx := dict -}}{{- range $i, $s := $steps }}{{ $idx = merge $idx (dict $s.id (add $i 1)) }}{{ end -}}
+{{- $otitle := dict -}}{{- range $outs }}{{ $otitle = merge $otitle (dict .id .title) }}{{ end -}}
+<div class="flow">
+  <ol class="fsteps">
+  {{- range $i, $s := $steps }}
+    <li class="fstep{{ if $s.branch }} branch{{ end }}" id="step-{{ $s.id }}">
+      <p class="eyebrow">{{ i18n "flow_step" }} {{ add $i 1 }}{{ with $s.branch }} · {{ . }}{{ end }}</p>
+      <h3>{{ $s.q }}</h3>
+      {{ with $s.hint }}<p class="fhint">{{ . | $p.RenderString }}</p>{{ end }}
+      {{ with $s.more }}<div class="fmore">{{ range . }}<details><summary>{{ .q }}</summary><div>{{ .a | $p.RenderString (dict "display" "block") }}</div></details>{{ end }}</div>{{ end }}
+      <div class="fans">
+        {{- range $s.answers }}
+        {{- $n := index $idx .to }}
+        <a class="fa {{ .kind | default "yes" }}" href="#{{ if $n }}step-{{ else }}out-{{ end }}{{ .to }}"><b>{{ .label }}</b><span>{{ if $n }}↓ {{ i18n "flow_step" }} {{ $n }}{{ else }}→ {{ index $otitle .to }}{{ end }}</span></a>
+        {{- end }}
+      </div>
+    </li>
+  {{- end }}
+  </ol>
+  <h2 id="outcomes">{{ i18n "flow_outcomes" }}</h2>
+  <div class="fouts">
+  {{- range $outs }}
+    <section class="fout {{ .tone | default "in" }}" id="out-{{ .id }}">
+      <p class="eyebrow">{{ i18n "flow_result" }}</p>
+      <h3>{{ .title }}</h3>
+      <p>{{ .text | $p.RenderString }}</p>
+      {{ with .means }}<p class="fmeans">{{ i18n "flow_means" }}</p><ul>{{ range . }}<li>{{ . | $p.RenderString }}</li>{{ end }}</ul>{{ end }}
+      <p class="fnext">
+        {{- range .links }}{{ with site.GetPage . }}<a href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}{{ end }}
+        {{- if .wheel }}<a href="#wheel">{{ i18n "flow_to_wheel" }} ↓</a>{{ end }}
+        <a class="quiet" href="#step-{{ (index $steps 0).id }}">{{ i18n "flow_restart" }} ↑</a>
+      </p>
+    </section>
+  {{- end }}
+  </div>
+</div>

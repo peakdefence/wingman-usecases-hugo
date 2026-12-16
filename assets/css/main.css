@@ -433,3 +433,69 @@ h1.forq { font-size: clamp(1.8rem, 3.6vw, 2.7rem); max-width: 22ch }
 @media (max-width: 480px) { .stages ol, .prose .stages ol, .sample .prose .stages ol { grid-template-columns: minmax(0, 1fr) } .stages li a::after, .stages li > span::after { display: none } }
 .sample .prose pre { overflow-x: auto; max-width: 100% }
 @media (max-width: 760px) { .sample .prose table { display: block; overflow-x: auto; max-width: 100% } .sample .prose td code { overflow-wrap: anywhere } }
+
+/* decision flow (knowledge base) */
+.flow { display: flex; flex-direction: column; gap: 14px }
+.fsteps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 34px }
+.kb .prose .fsteps { padding-left: 0 }
+.fstep, .fout { scroll-margin-top: 96px }
+.fstep { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px }
+.fstep + .fstep::before { content: ""; position: absolute; left: 50%; top: -34px; height: 34px; border-left: 2px solid var(--line) }
+.fstep + .fstep::after { content: ""; position: absolute; left: 50%; top: -11px; width: 9px; height: 9px; margin-left: -4px; border-right: 2px solid var(--line); border-bottom: 2px solid var(--line); transform: rotate(45deg); background: transparent }
+.fstep.branch { border-style: dashed }
+.fstep.branch::before { border-left-style: dashed }
+.fstep h3, .fout h3 { margin: 0 }
+.fhint { color: var(--ink-2); margin: 0 }
+.fmore { display: flex; flex-direction: column }
+.fmore details { border-top: 1px solid var(--line) }
+.fmore details:last-child { border-bottom: 1px solid var(--line) }
+.fmore summary { cursor: pointer; list-style: none; padding: 9px 0; font-family: var(--f-label); font-weight: 700; font-size: .95rem; color: var(--accent); display: flex; gap: 10px; align-items: baseline }
+.fmore summary::-webkit-details-marker { display: none }
+.fmore summary::before { content: "+"; flex: 0 0 1em; text-align: center; font-size: 1.1rem; line-height: 1 }
+.fmore details[open] > summary::before { content: "–" }
+.fmore details > div { padding: 0 0 12px 1.6em; color: var(--ink-2); display: flex; flex-direction: column; gap: 8px }
+.fmore details > div p { margin: 0 }
+.fans { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px }
+.fa { flex: 1 1 200px; display: flex; flex-direction: column; gap: 2px; padding: 10px 14px; border-radius: 12px; border: 2px solid var(--accent); text-decoration: none; color: var(--ink); background: var(--accent-soft) }
+.fa b { font-family: var(--f-display); font-weight: 600 }
+.fa span { font-size: .88rem; color: var(--ink-2) }
+.fa.no { border-color: var(--line); background: var(--surface-2) }
+.fa:hover, .fa:focus-visible { border-color: var(--ink) }
+.fstep:target, .fout:target { outline: 3px solid var(--accent); outline-offset: 3px }
+.fouts { display: flex; flex-direction: column; gap: 14px }
+.fout { background: var(--surface); border: 1px solid var(--line); border-left: 6px solid var(--accent); border-radius: 16px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px }
+.fout.side { border-left-color: var(--muted) }
+.fout.out { border-left-color: var(--line) }
+.fout p { margin: 0 }
+.fmeans { font-family: var(--f-label); font-weight: 700; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted) }
+.fnext { display: flex; flex-wrap: wrap; gap: 8px 18px; font-family: var(--f-label); font-weight: 700; font-size: .95rem }
+.fnext .quiet { color: var(--muted); font-weight: 400 }
+
+/* annual wheel (knowledge base) */
+.wheel { display: flex; flex-direction: column; gap: 14px; scroll-margin-top: 96px }
+.wtypes { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: center }
+.wtypes legend { float: left; margin-right: 10px; padding: 0; font-family: var(--f-label); font-weight: 700; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted) }
+.wtypes input { position: absolute; opacity: 0; pointer-events: none }
+.wtypes span { display: inline-block; cursor: pointer; padding: 7px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); font-family: var(--f-label); font-weight: 700; font-size: .92rem }
+.wtypes input:checked + span { background: var(--accent); border-color: var(--accent); color: var(--on-accent) }
+.wtypes input:focus-visible + span { outline: 3px solid var(--ink); outline-offset: 2px }
+.wnote { margin: 0; color: var(--ink-2) }
+.wgrid { display: grid; grid-template-columns: minmax(0, 1fr) 230px minmax(0, 1fr); grid-template-areas: "q4 ring q1" "q3 ring q2"; gap: 14px; align-items: stretch }
+.wring { grid-area: ring; width: 100%; height: auto; align-self: center }
+.wring g path { stroke: var(--accent) }
+.wring .wsep path { stroke: var(--bg) }
+.wsep path { stroke-width: 5 }
+.wring text.wq { font-family: var(--f-display); font-weight: 600; font-size: 15px; fill: var(--on-accent) }
+.wring text.wc { font-family: var(--f-label); font-weight: 700; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; fill: var(--ink-2) }
+.warrow { stroke: var(--line); stroke-width: 2 }
+.warrowh { fill: var(--line) }
+.wgrid section, .walways { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; display: flex; flex-direction: column; gap: 8px }
+.wq1 { grid-area: q1 } .wq2 { grid-area: q2 } .wq3 { grid-area: q3 } .wq4 { grid-area: q4 }
+.wheel h3 { margin: 0; font-size: 1.05rem }
+.wheel h3 span { color: var(--accent) }
+.wheel ul, .kb .prose .wheel ul { margin: 0; padding-left: 1.1em; display: flex; flex-direction: column; gap: 6px; font-size: .95rem }
+.walways { border-style: dashed }
+.wheel:has(input[value="essential"]:checked) :is(li, .wnote):not(.f-essential),
+.wheel:has(input[value="important"]:checked) :is(li, .wnote):not(.f-important),
+.wheel:has(input[value="supplier"]:checked) :is(li, .wnote):not(.f-supplier) { display: none }
+@media (max-width: 760px) { .wgrid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "ring" "q1" "q2" "q3" "q4" } .wring { max-width: 240px; justify-self: center } }
