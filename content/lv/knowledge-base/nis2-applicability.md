@@ -2,65 +2,312 @@
 title: Vai NIS2 attiecas uz jums?
 kb: nis2-applicability
 weight: 50
-summary: "Kā NIS2 direktīva nosaka, kas ietilpst tās tvērumā, kas mainās starp būtiskām un svarīgām vienībām, kā tā netieši skar piegādātājus, un uzvedne, kas palīdz jūsu organizācijai nonākt pie pamatotas pirmās atbildes."
+summary: "Lēmumu shēma, kas soli pa solim aizved līdz pirmajai atbildei, vai NIS2 uz jums attiecas, ko rezultāts jums nozīmē un kā izskatās gads, ja ietilpstat tvērumā."
 regulations:
 - NIS2 2. un 3. pants
 - NIS2 I un II pielikums
 - Nacionālās kiberdrošības likums
 audience: Valdes priekšsēdētāji, tehnoloģiju vadītāji, drošības vadītāji
 uc: new-requirements
-updated: 2026-11-25
+updated: 2026-12-16
+flow:
+- id: activity
+  q: Vai vismaz viena jūsu darbība ir uzskaitīta I vai II pielikumā?
+  hint: Nozīme ir darbībai, nevis uzņēmuma nosaukumam vai galvenās darbības kodam.
+  more:
+  - q: Kuras nozares ir I pielikumā (augsta kritiskuma pakāpe)?
+    a: Enerģētika; transports; banku darbība; finanšu tirgus infrastruktūras; veselība; dzeramais ūdens; notekūdeņi; digitālā infrastruktūra; IKT pakalpojumu pārvaldība (uzņēmumu starpā); valsts pārvalde; kosmoss.
+  - q: Kuras nozares ir II pielikumā (citas kritiskas nozares)?
+    a: Pasta un kurjeru pakalpojumi; atkritumu apsaimniekošana; ķīmisko vielu ražošana un izplatīšana; pārtikas ražošana, pārstrāde un izplatīšana; ražošana (tostarp medicīniskās ierīces, datori, elektroniskās un optiskās iekārtas, elektroiekārtas, mašīnas, mehāniskie transportlīdzekļi un citi transportlīdzekļi); digitālo pakalpojumu sniedzēji (tiešsaistes tirdzniecības vietas, meklētājprogrammas, sociālo tīklu platformas); pētniecība.
+  - q: Mēs darām vairākas lietas. Kura no tām skaitās?
+    a: 'Katru darbību vērtē atsevišķi. Ražotājs, kas citiem sniedz arī datu centra pakalpojumu, attiecībā uz šo darbību var ietilpt tvērumā.
+
+
+      Pašā pielikumā katra nozare ir sadalīta apakšnozarēs un vienību veidos. Lasiet rindu, kas atbilst jūsu darbībai, nevis tikai nozares nosaukumu.'
+  answers:
+  - label: Jā
+    to: special
+  - label: Nē
+    to: supplier
+    kind: 'no'
+- id: special
+  q: Vai esat kāds no veidiem, ko aptver neatkarīgi no lieluma?
+  hint: Daži vienību veidi ietilpst tvērumā arī tad, ja ir mazi.
+  more:
+  - q: Kuri veidi tie ir?
+    a: '- Publisko elektronisko sakaru tīklu vai publiski pieejamu elektronisko sakaru pakalpojumu sniedzēji
+
+      - Uzticamības pakalpojumu sniedzēji
+
+      - Augstākā līmeņa domēna nosaukumu reģistri un DNS pakalpojumu sniedzēji
+
+      - Centrālās valdības līmeņa valsts pārvaldes vienības, kā tās definē dalībvalsts (dalībvalstis var aptvert arī reģionālo un vietējo valsts pārvaldi)
+
+      - Vienības, kas identificētas kā kritiskas vienības saskaņā ar Kritisko vienību noturības direktīvu
+
+      - Vienīgais tāda pakalpojuma sniedzējs dalībvalstī, kurš ir būtisks kritisku sabiedrisku vai ekonomisku darbību uzturēšanai vai kura darbības traucējumi varētu būtiski ietekmēt sabiedrisko drošību, drošumu vai veselību'
+  answers:
+  - label: Jā
+    to: exclusion
+  - label: Nē
+    to: size
+    kind: 'no'
+- id: size
+  q: Vai organizācija ir vismaz vidēja lieluma?
+  hint: Parasti direktīva aptver vienības, kas ir vismaz vidējas saskaņā ar ES definīciju. Skaitiet grupu, nevis tikai savu uzņēmumu.
+  more:
+  - q: Kādas ir robežvērtības?
+    a: 'Tās nosaka Komisijas Ieteikums 2003/361/EK.
+
+
+      - **Mazs uzņēmums:** mazāk nekā 50 darbinieku, un gada apgrozījums vai bilances kopsumma nepārsniedz 10 miljonus eiro.
+
+      - **Vidējs uzņēmums:** mazāk nekā 250 darbinieku, un gada apgrozījums nepārsniedz 50 miljonus eiro vai bilances kopsumma nepārsniedz 43 miljonus eiro.
+
+      - **Liels uzņēmums:** pārsniedz vidējā uzņēmuma robežas.
+
+
+      Ja neesat mazs uzņēmums, atbildiet „jā”.'
+  - q: Esam mazs uzņēmums lielākā grupā. Vai esam mazi?
+    a: Ne vienmēr. Saskaņā ar ieteikumu jūsu skaitļiem var nākties pieskaitīt partneruzņēmumu un saistīto uzņēmumu skaitļus, tāpēc lielas grupas mazs meitasuzņēmums var neskaitīties mazs.
+  answers:
+  - label: Jā
+    to: exclusion
+  - label: Nē, esam mazi
+    to: supplier
+    kind: 'no'
+- id: exclusion
+  q: Vai uz jums attiecas izņēmums vai nozarei specifisks ES tiesību akts?
+  hint: Divas situācijas organizāciju pilnībā vai daļēji izņem no NIS2.
+  more:
+  - q: Kas ir izslēgts?
+    a: Valsts pārvaldes vienības, kas veic darbības valsts drošības, sabiedriskās drošības, aizsardzības vai tiesībaizsardzības jomā.
+  - q: Kas ir nozarei specifisks tiesību akts?
+    a: Ja nozarei specifisks ES tiesību akts nosaka prasības, kas ir vismaz līdzvērtīgas NIS2, attiecīgo NIS2 noteikumu vietā piemēro šīs prasības. Zināmākais piemērs ir DORA finanšu vienībām.
+  answers:
+  - label: Nē
+    to: category
+  - label: Jā
+    to: other
+    kind: 'no'
+- id: category
+  q: Kurš no šiem jūs raksturo?
+  hint: Ja ietilpstat tvērumā, esat vai nu būtiska, vai svarīga vienība. Pienākumi ir tie paši; atšķiras uzraudzība un naudas sodi.
+  more:
+  - q: Kuri veidi ir būtiski neatkarīgi no lieluma?
+    a: To vidū kvalificēti uzticamības pakalpojumu sniedzēji, augstākā līmeņa domēna nosaukumu reģistri, DNS pakalpojumu sniedzēji un centrālās valdības vienības. Arī vidēja lieluma publisko elektronisko sakaru sniedzēji ir būtiski. Dalībvalstis var noteikt citas vienības kā būtiskas.
+  - q: Kas ir liela vienība?
+    a: 250 vai vairāk darbinieku, vai gada apgrozījums virs 50 miljoniem eiro un vienlaikus bilances kopsumma virs 43 miljoniem eiro. Var skaitīties arī grupas skaitļi.
+  answers:
+  - label: I pielikuma nozare un liela vienība
+    to: essential
+  - label: Veids, kas ir būtisks neatkarīgi no lieluma
+    to: essential
+  - label: 'Viss pārējais tvērumā: I pielikums un vidēja vienība vai II pielikums'
+    to: important
+- id: supplier
+  branch: ja paši neietilpstat tvērumā
+  q: Vai esat piegādātājs organizācijām, kas ietilpst tvērumā?
+  hint: Piemēram, IT, programmatūra, mitināšana, pārvaldītie pakalpojumi vai komponentes būtiskām vai svarīgām vienībām.
+  more:
+  - q: Kāpēc tas ir svarīgi, ja likums uz mums neattiecas?
+    a: Tvērumā esošām vienībām jārūpējas par piegādes ķēdes drošību, tostarp par attiecību drošību ar tiešajiem piegādātājiem un pakalpojumu sniedzējiem. Tās šīs prasības nodod jums ar līgumiem.
+  answers:
+  - label: Jā
+    to: indirect
+  - label: Nē
+    to: none
+    kind: 'no'
+outcomes:
+- id: essential
+  tone: in
+  wheel: true
+  title: Visticamāk, būtiska vienība
+  text: Jūs ietilpstat tvērumā, kategorijā ar visciešāko uzraudzību.
+  means:
+  - '**Pienākumi:** kiberdrošības riska pārvaldības pasākumi (21. pants), ziņošana par incidentiem (23. pants) un vadības institūcijas pienākumi (20. pants).'
+  - '**Uzraudzība ir proaktīva:** pārbaudes, revīzijas un informācijas pieprasījumi iespējami jebkurā laikā.'
+  - '**Naudas sodi:** maksimums ir vismaz 10 miljoni eiro vai 2 % no kopējā pasaules gada apgrozījuma, atkarībā no tā, kura summa ir lielāka.'
+  - '**Vadība:** kā galējais līdzeklis ir iespējams pagaidu aizliegums personai valdes priekšsēdētāja vai likumiskā pārstāvja līmenī pildīt vadības funkcijas.'
+  - '**Tālāk:** apstipriniet kategoriju un reģistrējieties, kā to prasa nacionālais likums.'
+  links:
+  - /sectors/nis2
+  - /knowledge-base/management-body-nis2
+  - /knowledge-base/incident-handling
+- id: important
+  tone: in
+  wheel: true
+  title: Visticamāk, svarīga vienība
+  text: Jūs ietilpstat tvērumā ar tādiem pašiem pienākumiem kā būtiskai vienībai un vieglāku uzraudzību.
+  means:
+  - '**Pienākumi:** tie paši, kas būtiskām vienībām: riska pārvaldības pasākumi (21. pants), ziņošana par incidentiem (23. pants) un vadības institūcijas pienākumi (20. pants).'
+  - '**Uzraudzība ir reaktīva:** iestāde rīkojas pēc pierādījumiem vai norādēm, ka vienība neievēro prasības.'
+  - '**Naudas sodi:** maksimums ir vismaz 7 miljoni eiro vai 1,4 % no kopējā pasaules gada apgrozījuma, atkarībā no tā, kura summa ir lielāka.'
+  - '**Tālāk:** apstipriniet kategoriju un reģistrējieties, kā to prasa nacionālais likums.'
+  links:
+  - /sectors/nis2
+  - /knowledge-base/management-body-nis2
+  - /knowledge-base/incident-handling
+- id: other
+  tone: side
+  title: NIS2 vietā piemēro citus noteikumus
+  text: Vai nu esat izslēgti, vai arī attiecīgo NIS2 noteikumu vietā piemēro nozarei specifisku ES tiesību aktu, piemēram, DORA.
+  means:
+  - Jūsu drošības un ziņošanas pienākumus nosaka šis tiesību akts un tā uzraugs.
+  - Jautājiet juristam, kuri NIS2 noteikumi uz jums tomēr attiecas un vai nacionālais likums jūsu gadījumu regulē citādi.
+  links:
+  - /sectors/financial
+- id: indirect
+  tone: side
+  wheel: true
+  title: Paši neietilpstat tvērumā, bet jūs skar klienti
+  text: Likums jūs tieši nesaista. Tvērumā esošie klienti savus piegādes ķēdes pienākumus nodos jums.
+  means:
+  - Gaidiet drošības anketas, līguma noteikumus par paziņošanu par incidentiem un revīzijas tiesībām, kā arī pieprasījumus pēc kontroļu pierādījumiem.
+  - 'Plānojiet tās tāpat kā jebkuru klienta prasību: viens atbilžu un pierādījumu kopums, kas tiek uzturēts aktuāls.'
+  - Atbildi pārbaudiet vēlreiz, kad mainās jūsu darbības, lielums vai grupa.
+  links:
+  - /knowledge-base/security-questionnaire
+- id: none
+  tone: out
+  title: Pagaidām, visticamāk, jūs tas neskar
+  text: Pēc šīm atbildēm NIS2 jūs neskar ne tieši, ne caur klientiem.
+  means:
+  - Pārbaudiet vēlreiz, kad mainās jūsu darbības, lielums, grupas struktūra vai klienti.
+  - Nacionālais likums var pievienot nozares vai vienības, tāpēc pārbaudiet spēkā esošo likumu valstī, kurā esat reģistrēti.
+wheel:
+  types:
+  - id: essential
+    label: Būtiska vienība
+    note: Uzraudzība ir proaktīva. Revīzija, pārbaude vai informācijas pieprasījums var pienākt jebkurā laikā, tāpēc pierādījumiem jābūt aktuāliem visu gadu.
+  - id: important
+    label: Svarīga vienība
+    note: 'Tie paši pienākumi, uzraudzība pēc fakta: iestāde rīkojas pēc pierādījumiem vai norādēm par prasību neievērošanu.'
+  - id: supplier
+    label: Piegādātājs tvērumā esošām vienībām
+    note: Pienākumu no paša likuma nav. Ritmu nosaka klientu līgumi un anketas.
+  quarters:
+  - label: 1. cet.
+    theme: Lemt
+    items:
+    - text: Vadības institūcija apstiprina riska pārvaldības pasākumus un gada plānu.
+      for:
+      - essential
+      - important
+    - text: Vadības institūcijas locekļi apgūst apmācību.
+      for:
+      - essential
+      - important
+    - text: Pārbaudiet, vai tvērums un reģistrācijas dati joprojām ir pareizi (pakalpojumi, lielums, kontaktpersonas), un ziņojiet par izmaiņām, kā to prasa nacionālais likums.
+      for:
+      - essential
+      - important
+    - text: Uzskaitiet klientus, kas ietilpst tvērumā, un drošības noteikumus viņu līgumos.
+      for:
+      - supplier
+    - text: Vadība vienojas, ko šogad apņematies pret klientiem.
+      for:
+      - supplier
+  - label: 2. cet.
+    theme: Novērtēt
+    items:
+    - text: Pārskatiet riska novērtējumu katram tvērumā esošam pakalpojumam.
+      for:
+      - essential
+      - important
+    - text: Pārskatiet kritiskos piegādātājus un drošības noteikumus viņu līgumos.
+      for:
+      - essential
+      - important
+    - text: Pārskatiet savus riskus un kontroles, uz kurām paļaujas klienti.
+      for:
+      - supplier
+    - text: 'Atjaunojiet pierādījumus, ko prasa klienti: politikas, sertifikātus, testu ziņojumus.'
+      for:
+      - supplier
+  - label: 3. cet.
+    theme: Pārbaudīt
+    items:
+    - text: Incidentu reaģēšanas mācības, tostarp kurš un līdz kuram laikam ziņo iestādei.
+      for:
+      - essential
+      - important
+    - text: Pārbaudiet, vai spējat paziņot klientiem līgumos noteiktajā termiņā.
+      for:
+      - supplier
+    - text: Rezerves kopiju atjaunošanas un darbības nepārtrauktības testi.
+      for:
+      - essential
+      - important
+      - supplier
+    - text: Drošības apmācība darbiniekiem.
+      for:
+      - essential
+      - important
+      - supplier
+  - label: 4. cet.
+    theme: Izvērtēt
+    items:
+    - text: 'Novērtējiet pasākumu efektivitāti: iekšējais audits vai pašvērtējums pret prasībām.'
+      for:
+      - essential
+      - important
+    - text: Vadības institūcija izskata rezultātus un apstiprina nākamā gada prioritātes un budžetu.
+      for:
+      - essential
+      - important
+    - text: 'Turiet gatavu audita materiālu kopumu: iestāde var veikt revīziju vai pārbaudi arī bez iepriekšēja incidenta.'
+      for:
+      - essential
+    - text: Atjaunojiet standarta atbildes uz anketām un pārskatiet, ko klienti gada laikā prasīja.
+      for:
+      - supplier
+  always:
+  - text: 'Būtisks incidents: agrīnais brīdinājums 24 stundu laikā, paziņojums 72 stundu laikā, galīgais ziņojums mēneša laikā.'
+    for:
+    - essential
+    - important
+  - text: Katru ceturksni vadības institūcija redz risku ekspozīciju, incidentus un kavētos darbus.
+    for:
+    - essential
+    - important
+  - text: 'Incidents, kas skar klientu: paziņojiet līgumā noteiktajā termiņā.'
+    for:
+    - supplier
+  - text: 'Būtiskas izmaiņas (jauna sistēma, piegādātājs vai pakalpojums): atjaunojiet riska novērtējumu.'
+    for:
+    - essential
+    - important
+    - supplier
+  note: Direktīva nosaka pienākumus, nevis mēnešus, tāpēc šis ir ritma piemērs. Daļu datumu nosaka nacionālais likums. Latvijā kiberdrošības pašvērtējuma ziņojumu un kiberdrošības pārvaldnieka pienākumus nosaka Nacionālās kiberdrošības likums un Ministru kabineta noteikumi Nr. 397; to biežumu un termiņus pārbaudiet spēkā esošajā normatīvajā aktā.
 ---
 
-Daudzas organizācijas nav pārliecinātas, vai NIS2 uz tām attiecas, un šo jautājumu parasti uzdod cilvēks, kuram jāizlemj, vai tam tērēt naudu. Direktīvai ir skaidra loģika, taču galīgā atbilde ir atkarīga no nacionālā likuma, kas to pārņem, un dažās valstīs arī no kompetentās iestādes lēmuma. Šis ceļvedis izskaidro loģiku, bet zemāk esošā uzvedne pa vienam jautājumam izskata jūsu gadījumu un sniedz pamatotu pirmo atbildi ar to, kas jāpārbauda tālāk.
+Tas, vai NIS2 uz jums attiecas, izriet no īsas lēmumu ķēdes: ko jūs darāt, cik liela ir organizācija un vai kāds īpašs noteikums jūs iekļauj vai izslēdz. Sekojiet soļiem no augšas uz leju. Katram solim ir atverami skaidrojumi, un katra atbilde norāda uz nākamo soli vai rezultātu. Rezultāts ir pirmā atbilde; izšķir nacionālais likums un dažās valstīs arī kompetentā iestāde.
 
-## Kā lietot šo ceļvedi
+## Sekojiet lēmumiem
 
-1. Vienreiz izlasiet zemāk aprakstīto loģiku, lai uzvednes jautājumi būtu saprotami.
-2. Atveriet jaunu sarunu jebkurā pietiekami spējīgā valodas modelī, ielīmējiet uzvedni un atbildiet uz tās jautājumiem. Turiet pa rokai darbinieku skaitu, gada apgrozījumu un bilances kopsummu, kā arī galveno darbības veidu un klientu sarakstu.
-3. Rezultātu uztveriet kā sākumpunktu. Pārbaudiet to spēkā esošajā nacionālajā likumā katrā dalībvalstī, kurā darbojaties, un, ja atbilde ir „iespējams”, jautājiet kompetentajai iestādei vai juristam.
+{{< flow >}}
 
-Pirms jebkā ielīmēšanas publiskā valodas modeļa pakalpojumā izņemiet vārdus, klientu identifikatorus un skaitļus, kas nav nepieciešami. Šim jautājumam pietiek ar diapazoniem (piemēram, „no 50 līdz 249 darbiniekiem”).
-
-## Direktīvas loģika
-
-NIS2 vispirms uzdod divus jautājumus: ko jūs darāt un cik liela ir jūsu organizācija.
-
-**Nozare.** Organizācijai jābūt tāda veida vienībai, kas uzskaitīta I pielikumā (augstas kritiskuma pakāpes nozares) vai II pielikumā (citas kritiskas nozares). Nozīme ir darbībai, nevis uzņēmuma nosaukumam vai galvenās darbības kodam: ražotājs, kas citiem sniedz arī datu centra pakalpojumu, attiecībā uz šo darbību var ietilpt tvērumā.
-
-| I pielikums: augstas kritiskuma pakāpes nozares | II pielikums: citas kritiskas nozares |
-|---|---|
-| Enerģētika; transports; banku darbība; finanšu tirgus infrastruktūras; veselība; dzeramais ūdens; notekūdeņi; digitālā infrastruktūra; IKT pakalpojumu pārvaldība (uzņēmumu starpā); valsts pārvalde; kosmoss | Pasta un kurjeru pakalpojumi; atkritumu apsaimniekošana; ķīmisko vielu ražošana un izplatīšana; pārtikas ražošana, pārstrāde un izplatīšana; ražošana (tostarp medicīniskās ierīces, datori, elektroniskās un optiskās iekārtas, elektroiekārtas, mašīnas, mehāniskie transportlīdzekļi un citi transportlīdzekļi); digitālo pakalpojumu sniedzēji (tiešsaistes tirdzniecības vietas, meklētājprogrammas, sociālo tīklu platformas); pētniecība |
-
-Pašā pielikumā katra nozare ir sadalīta apakšnozarēs un vienību veidos. Lasiet rindu, kas atbilst jūsu darbībai, nevis tikai nozares nosaukumu.
-
-**Lielums.** Parasti direktīva aptver vienības, kas ir vismaz vidējas saskaņā ar ES definīciju Komisijas Ieteikumā 2003/361/EK. Vidējam uzņēmumam ir mazāk nekā 250 darbinieku un gada apgrozījums nepārsniedz 50 miljonus eiro vai gada bilances kopsumma nepārsniedz 43 miljonus eiro; mazam uzņēmumam ir mazāk nekā 50 darbinieku un apgrozījums vai bilances kopsumma nepārsniedz 10 miljonus eiro. Vienība, kas pārsniedz vidējā uzņēmuma robežas, ir liela. Saskaņā ar ieteikumu jūsu skaitļiem var nākties pieskaitīt partneruzņēmumu un saistīto uzņēmumu skaitļus, tāpēc lielas grupas mazs meitasuzņēmums var neskaitīties mazs.
-
-**Kad lielumam nav nozīmes.** Dažas vienības tiek aptvertas neatkarīgi no lieluma. Tās ietver publisko elektronisko sakaru tīklu vai publiski pieejamu elektronisko sakaru pakalpojumu sniedzējus, uzticamības pakalpojumu sniedzējus, augstākā līmeņa domēna nosaukumu reģistrus un DNS pakalpojumu sniedzējus. Dalībvalstīm neatkarīgi no lieluma jāiekļauj arī vienība, kas valstī ir vienīgā tāda pakalpojuma sniedzēja, kurš ir būtisks kritisku sabiedrisku vai ekonomisku darbību uzturēšanai, vai kuras darbības traucējumi varētu būtiski ietekmēt sabiedrisko drošību, drošumu vai veselību. Centrālās valdības līmeņa valsts pārvaldes vienības tiek aptvertas tā, kā tās definē dalībvalsts, un dalībvalstis var aptvert arī reģionālo un vietējo valsts pārvaldi. Aptvertas ir arī vienības, kas identificētas kā kritiskas vienības saskaņā ar Kritisko vienību noturības direktīvu.
-
-**Izņēmumi un pārklāšanās.** Valsts pārvaldes vienības, kas veic darbības valsts drošības, sabiedriskās drošības, aizsardzības vai tiesībaizsardzības jomā, ir izslēgtas. Ja nozarei specifisks ES tiesību akts nosaka prasības, kas ir vismaz līdzvērtīgas NIS2, piemēram, DORA finanšu vienībām, NIS2 attiecīgo noteikumu vietā piemēro šīs prasības.
-
-## Būtiska vai svarīga vienība
-
-Ja ietilpstat tvērumā, jūs esat vai nu būtiska, vai svarīga vienība. Vispārīgi runājot, lielas I pielikuma nozaru vienības ir būtiskas, bet vidējas I pielikuma vienības un vidējas vai lielas II pielikuma vienības ir svarīgas. Vairāki veidi ir būtiski neatkarīgi no lieluma, to vidū kvalificēti uzticamības pakalpojumu sniedzēji, augstākā līmeņa domēna nosaukumu reģistri, DNS pakalpojumu sniedzēji un centrālās valdības vienības; arī vidēja lieluma publisko elektronisko sakaru sniedzēji ir būtiski. Dalībvalstis var noteikt citas vienības kā būtiskas.
-
-| | Būtiskās vienības | Svarīgās vienības |
-|---|---|---|
-| Pienākumi | Riska pārvaldības pasākumi (21. pants), ziņošana par incidentiem (23. pants), vadības institūcijas pienākumi (20. pants) | Tie paši |
-| Uzraudzība | Proaktīva: pārbaudes, revīzijas un informācijas pieprasījumi iespējami jebkurā laikā | Reaktīva: pēc pierādījumiem vai norādēm, ka vienība neievēro prasības |
-| Maksimālie administratīvie naudas sodi | Vismaz 10 miljoni eiro vai 2 % no kopējā pasaules gada apgrozījuma, atkarībā no tā, kura summa ir lielāka | Vismaz 7 miljoni eiro vai 1,4 % no kopējā pasaules gada apgrozījuma, atkarībā no tā, kura summa ir lielāka |
-
-Pienākumi ir tie paši; atšķiras tas, cik cieši iestāde uzrauga un cik augsta ir naudas sodu robeža. Būtiskām vienībām direktīva kā galējo līdzekli pieļauj arī pagaidu aizliegumu personai valdes priekšsēdētāja vai likumiskā pārstāvja līmenī pildīt vadības funkcijas.
-
-## Netiešā ietekme caur klientiem
-
-Pat ja likums uz jums neattiecas, NIS2 jūs tomēr var skart. Tvērumā esošām vienībām jārūpējas par piegādes ķēdes drošību, tostarp par attiecību drošību ar tiešajiem piegādātājiem un pakalpojumu sniedzējiem. Praksē tas nonāk pie jums kā drošības anketas, līguma noteikumi par paziņošanu par incidentiem un revīzijas tiesībām, kā arī pieprasījumi pēc kontroļu pierādījumiem. Ja sniedzat IT, programmatūru, mitināšanu, pārvaldītos pakalpojumus vai komponentes tvērumā esošām vienībām, gaidiet šīs prasības neatkarīgi no tā, vai paši ietilpstat tvērumā, un plānojiet tās tāpat kā jebkuru klienta prasību.
-
-## Izšķir nacionālais likums
+## Pēc tam pārbaudiet nacionālo likumu
 
 NIS2 ir direktīva, tāpēc saistoši ir tie pienākumi, kurus nosaka nacionālais likums katrā dalībvalstī, kurā esat reģistrēti vai, dažiem digitālajiem pakalpojumiem, kurā ir jūsu galvenā uzņēmējdarbības vieta. Nacionālie likumi var pievienot nozares vai vienības, definēt valsts pārvaldi un noteikt, kā notiek reģistrācija.
 
 Latvijā direktīvu pārņem Nacionālās kiberdrošības likums un tam pakārtotie Ministru kabineta noteikumi. Par būtisko un svarīgo subjektu reģistrāciju lemj kompetentā iestāde, un likums nosaka arī savus nacionālos pienākumus, piemēram, norīkotu kiberdrošības pārvaldnieku. Robežvērtības, reģistrācijas soļus un termiņus pārbaudiet spēkā esošajā normatīvajā aktā, nevis šajā lapā.
+
+## Kā izskatās gads
+
+Ietilpšana tvērumā nav vienreizējs projekts. Tie paši darbi atkārtojas katru gadu, un tas, kādi tie ir, ir atkarīgs no rezultāta, pie kura nonācāt. Izvēlieties savu.
+
+{{< wheel >}}
+
+## Pamatota atbilde jūsu gadījumam
+
+Soļi augstāk parāda vispārīgo loģiku. Jūsu faktiem zemāk esošā uzvedne pa vienam uzdod piecus līdz astoņus jautājumus un sniedz pamatotu pirmo atbildi ar to, kas jāpārbauda tālāk.
+
+1. Atveriet jaunu sarunu jebkurā pietiekami spējīgā valodas modelī, ielīmējiet uzvedni un atbildiet uz tās jautājumiem. Turiet pa rokai darbinieku skaitu, gada apgrozījumu un bilances kopsummu, kā arī galveno darbības veidu un klientu sarakstu.
+2. Rezultātu uztveriet kā sākumpunktu. Pārbaudiet to spēkā esošajā nacionālajā likumā katrā dalībvalstī, kurā darbojaties, un, ja atbilde ir „iespējams”, jautājiet kompetentajai iestādei vai juristam.
+
+Pirms jebkā ielīmēšanas publiskā valodas modeļa pakalpojumā izņemiet vārdus, klientu identifikatorus un skaitļus, kas nav nepieciešami. Šim jautājumam pietiek ar diapazoniem (piemēram, „no 50 līdz 249 darbiniekiem”).
 
 ## Uzvedne: pirmais piemērojamības novērtējums
 

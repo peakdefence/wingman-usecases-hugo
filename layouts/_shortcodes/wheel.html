@@ -1,0 +1,38 @@
+{{- /* Annual wheel read from the page's front matter (`wheel`). Usage: {{< wheel >}}
+     wheel: {types: [{id, label, note}], quarters: [{label, theme, items: [{text, for: [type ids]}]}], always: [{text, for}], note} */ -}}
+{{- $p := .Page -}}
+{{- $w := $p.Params.wheel -}}
+<div class="wheel" id="wheel">
+  <fieldset class="wtypes">
+    <legend>{{ i18n "wheel_type" }}</legend>
+    {{- range $i, $t := $w.types }}
+    <label><input type="radio" name="wheel-type" value="{{ $t.id }}"{{ if eq $i 0 }} checked{{ end }}><span>{{ $t.label }}</span></label>
+    {{- end }}
+  </fieldset>
+  {{- range $w.types }}<p class="wnote f-{{ .id }}">{{ .note | $p.RenderString }}</p>{{ end }}
+  <div class="wgrid">
+    <svg class="wring" viewBox="0 0 240 240" role="img" aria-label="{{ range $i, $q := $w.quarters }}{{ if $i }}, {{ end }}{{ $q.label }} {{ $q.theme }}{{ end }}">
+      <g fill="none" stroke-width="46">
+        <path class="q1" d="M120 34 A86 86 0 0 1 206 120"/><path class="q2" d="M206 120 A86 86 0 0 1 120 206"/><path class="q3" d="M120 206 A86 86 0 0 1 34 120"/><path class="q4" d="M34 120 A86 86 0 0 1 120 34"/>
+      </g>
+      <g class="wsep"><path d="M120 8 V66 M232 120 H174 M120 232 V174 M8 120 H66"/></g>
+      {{- $pos := slice (slice 181 55) (slice 181 177) (slice 59 177) (slice 59 55) }}
+      {{- range $i, $q := $w.quarters }}{{ $xy := index $pos $i }}
+      <text x="{{ index $xy 0 }}" y="{{ add (index $xy 1) 9 }}" text-anchor="middle" class="wq">{{ $q.label }}</text>
+      {{- end }}
+      <path class="warrow" d="M120 76 A44 44 0 1 1 82 98" fill="none"/><path class="warrowh" d="M74 90 L84 100 L88 86 Z"/>
+      <text x="120" y="125" text-anchor="middle" class="wc">{{ i18n "wheel_always" }}</text>
+    </svg>
+    {{- range $i, $q := $w.quarters }}
+    <section class="wq wq{{ add $i 1 }}">
+      <h3><span>{{ $q.label }}</span> {{ $q.theme }}</h3>
+      <ul>{{ range $q.items }}<li class="{{ range .for }}f-{{ . }} {{ end }}">{{ .text | $p.RenderString }}</li>{{ end }}</ul>
+    </section>
+    {{- end }}
+  </div>
+  <section class="walways">
+    <h3>{{ i18n "wheel_always" }}</h3>
+    <ul>{{ range $w.always }}<li class="{{ range .for }}f-{{ . }} {{ end }}">{{ .text | $p.RenderString }}</li>{{ end }}</ul>
+  </section>
+  {{ with $w.note }}<p class="fine">{{ . | $p.RenderString }}</p>{{ end }}
+</div>
