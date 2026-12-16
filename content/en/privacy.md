@@ -27,7 +27,7 @@ If you send the contact form, we receive your email address and your message, pl
 
 ## Order form {#order-form}
 
-If you send the order form on the ISMS move-in offer page, we receive the company name, your name and work email, and, if you give them, the VAT number, country, phone number and notes, together with the subscription period and billing choice, the page language and the campaign label of the link you arrived from. The form is processed by Netlify, the site's hosting provider, and passed to Peak Defence. We use it only to prepare the agreement and the invoice and to contact you about the order. No payment is taken on the page, and the form loads no third-party script and sets no cookie.
+If you send the order form on a campaign offer page (the ISMS move-in offer or the MK 397 offer), we receive the company name, your name and work email, and, if you give them, the VAT number, country, phone number and notes, together with the subscription period and billing choice, the page language and the campaign label of the link you arrived from. The form is processed by Netlify, the site's hosting provider, and passed to Peak Defence. We use it only to prepare the agreement and the invoice and to contact you about the order. No payment is taken on the page, and the form loads no third-party script and sets no cookie.
 
 ## Legal basis and hosting
 

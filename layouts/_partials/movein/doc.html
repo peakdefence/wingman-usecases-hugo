@@ -1,6 +1,6 @@
-{{/* Whole document of the ISMS move-in campaign page. Context: the page. Standalone: no site header, menu or footer sitemap. */}}
-{{ $c := site.Data.movein.config }}{{ $lang := .Params.movein_lang | default "en" }}{{ $t := index site.Data.movein $lang }}
-{{ $u := partial "movein/urls.html" $lang }}{{ $p := $c.price }}
+{{/* Whole document of a campaign page (ISMS move-in, MK 397). Context: the page. Standalone: no site header, menu or footer sitemap. */}}
+{{ $ds := .Params.movein_data | default "movein" }}{{ $d := index site.Data $ds }}{{ $c := $d.config }}{{ $lang := .Params.movein_lang | default ($c.default_lang | default "en") }}{{ $t := index $d $lang }}
+{{ $u := partial "movein/urls.html" (dict "lang" $lang "c" $c) }}{{ $p := $c.price }}
 {{ $closed := ge now (time $c.closes_at) }}{{ $ended := ge now (time $c.offer_ends_at) }}
 <!doctype html>
 <html lang="{{ $lang }}"{{ if $closed }} class="mi-closed"{{ else if $ended }} class="mi-ended"{{ end }}>
@@ -15,7 +15,7 @@
 <header class="mi-bar"><div class="wrap mi-barin">
   <span class="brand">{{ partial "logo.html" . }}<b>WINGMAN</b><span>{{ site.Params.company }}</span></span>
   <span class="mi-barnote">{{ $t.bar_note }}</span>
-  <nav class="langs" aria-label="Language">{{ range $c.languages }}{{ $lu := partial "movein/urls.html" . }}{{ if eq . $lang }}<span aria-current="true">{{ upper . }}</span>{{ else }}<a href="{{ $lu.page }}" hreflang="{{ . }}" lang="{{ . }}" title="{{ (index site.Data.movein .).lang_name }}">{{ upper . }}</a>{{ end }}{{ end }}</nav>
+  {{ if gt (len $c.languages) 1 }}<nav class="langs" aria-label="Language">{{ range $c.languages }}{{ $lu := partial "movein/urls.html" (dict "lang" . "c" $c) }}{{ if eq . $lang }}<span aria-current="true">{{ upper . }}</span>{{ else }}<a href="{{ $lu.page }}" hreflang="{{ . }}" lang="{{ . }}" title="{{ (index $d .).lang_name }}">{{ upper . }}</a>{{ end }}{{ end }}</nav>{{ end }}
   <a class="btn mi-open" href="#order">{{ $t.bar_order }}</a>
 </div></header>
 <div class="mi-banner mi-only-ended" role="status"><div class="wrap"><b>{{ $t.ended_strong }}</b> {{ $t.ended_text }}</div></div>
@@ -28,10 +28,14 @@
     <p class="mi-price"><b>{{ $t.price_strong }}</b> <span>{{ $t.price_rest }}</span></p>
     <div class="ctas"><a class="btn mi-open" href="#order">{{ $t.cta_order }}</a><a class="btn ghost" href="#walkthrough">{{ $t.cta_walk }}</a></div>
   </div>
-  <figure class="video mi-video">
-    <div class="yt"><video controls preload="none" playsinline src="{{ $c.video.file | relURL }}" poster="{{ $c.video.poster | relURL }}" aria-label="{{ $t.video_label }}"></video></div>
+  {{ with $c.video }}<figure class="video mi-video">
+    <div class="yt"><video controls preload="none" playsinline src="{{ .file | relURL }}" poster="{{ .poster | relURL }}" aria-label="{{ $t.video_label }}"></video></div>
     <figcaption><span>{{ $t.video_label }}{{ with $t.video_note }} · {{ . }}{{ end }}</span></figcaption>
-  </figure>
+  </figure>{{ else }}{{ with $t.hero_facts }}<aside class="mi-facts">
+    <h2>{{ $t.hero_facts_title }}</h2>
+    <dl>{{ range . }}<div><dt>{{ .k }}</dt><dd>{{ .d }}</dd></div>{{ end }}</dl>
+    {{ with $t.hero_facts_source }}<p class="fine">{{ . }}{{ with $c.source_url }} <a href="{{ . }}" rel="noopener">likumi.lv</a>{{ end }}</p>{{ end }}
+  </aside>{{ end }}{{ end }}
 </div></section>
 
 <section class="wrap mi-sec">
@@ -50,6 +54,14 @@
   <div class="mi-ai">{{ range $t.ai }}<div class="mi-card"><h3>{{ .t }}</h3><p>{{ .d }}</p></div>{{ end }}</div>
 </div></section>
 
+{{ range $i, $b := $t.blocks }}<section class="{{ if modBool $i 2 }}wrap mi-sec{{ else }}mi-band{{ end }}">{{ if not (modBool $i 2) }}<div class="wrap mi-sec">{{ end }}
+  {{ with $b.eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}
+  <h2>{{ $b.title }}</h2>
+  {{ with $b.lede }}<p class="lede">{{ . }}</p>{{ end }}
+  <div class="mi-ai">{{ range $b.cards }}<div class="mi-card"><h3>{{ .t }}</h3><p>{{ .d }}</p></div>{{ end }}</div>
+  {{ with $b.note }}<p class="fine">{{ . }}</p>{{ end }}
+{{ if not (modBool $i 2) }}</div>{{ end }}</section>
+{{ end }}
 <section class="wrap mi-sec">
   <h2>{{ $t.s2_title }}</h2>
   <p class="lede">{{ $t.s2_lede }}</p>
@@ -71,7 +83,7 @@
 <section class="cta mi-proof"><div class="wrap mi-proofin">{{ range $t.proof }}<div><h3>{{ .t }}</h3><p>{{ .d }}</p></div>{{ end }}</div></section>
 
 <section class="wrap mi-sec" id="order">
-  <div class="mi-only-ended mi-card mi-closedorder"><h2>{{ $t.closed_order_title }}</h2><p>{{ $t.closed_order_text }}</p><p><a class="btn" href="{{ $u.contact }}?msg={{ $t.walk_msg | urlquery }}&amp;from=iso27001-move-in">{{ $t.closed_order_btn }}</a></p></div>
+  <div class="mi-only-ended mi-card mi-closedorder"><h2>{{ $t.closed_order_title }}</h2><p>{{ $t.closed_order_text }}</p><p><a class="btn" href="{{ $u.contact }}?msg={{ $t.walk_msg | urlquery }}&amp;from={{ $u.tag }}">{{ $t.closed_order_btn }}</a></p></div>
   {{ if not $ended }}
   <div class="mi-open">
   <h2>{{ $t.order_title }}</h2>
@@ -131,7 +143,7 @@
 <section class="mi-band" id="walkthrough"><div class="wrap mi-sec mi-center">
   <h2>{{ $t.walk_title }}</h2>
   <p class="lede">{{ $t.walk_text }}</p>
-  <p><a class="btn ghost" href="{{ $u.contact }}?msg={{ $t.walk_msg | urlquery }}&amp;from=iso27001-move-in">{{ $t.cta_walk }}</a></p>
+  <p><a class="btn ghost" href="{{ $u.contact }}?msg={{ $t.walk_msg | urlquery }}&amp;from={{ $u.tag }}">{{ $t.cta_walk }}</a></p>
 </div></section>
 
 <section class="wrap mi-sec mi-faq">

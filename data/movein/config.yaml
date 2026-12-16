@@ -3,6 +3,8 @@
 # after closes_at the whole page shows the "offer has ended" notice. Checked at build time and again in the browser.
 offer_ends_at: "2027-03-01T00:00:00+02:00"   # i.e. orders until the end of 28 February 2027
 closes_at: "2027-04-01T00:00:00+03:00"       # i.e. page open until the end of 31 March 2027
+base: "iso27001-move-in/"
+default_lang: en
 languages: [en, lv, lt, et]
 form_name: move-in-order
 # Prices in EUR, excl. VAT. The order summary is calculated from these.

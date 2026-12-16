@@ -1,5 +1,5 @@
-{{/* Head of the standalone ISMS move-in campaign pages. Context: the page. */}}
-{{ $c := site.Data.movein.config }}{{ $lang := .Params.movein_lang | default "en" }}{{ $t := index site.Data.movein $lang }}
+{{/* Head of a standalone campaign page (ISMS move-in, MK 397). Context: the page. The data set is data/<movein_data>/. */}}
+{{ $ds := .Params.movein_data | default "movein" }}{{ $d := index site.Data $ds }}{{ $c := $d.config }}{{ $lang := .Params.movein_lang | default ($c.default_lang | default "en") }}{{ $t := index $d $lang }}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
@@ -9,7 +9,7 @@
 <meta property="og:description" content="{{ $t.meta_desc }}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{{ .Permalink }}">
-<meta property="og:image" content="{{ $c.video.poster | absURL }}">
+{{ with $c.video }}<meta property="og:image" content="{{ .poster | absURL }}">{{ end }}
 <link rel="canonical" href="{{ .Permalink }}">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="{{ "favicon.svg" | absURL }}" type="image/svg+xml">
