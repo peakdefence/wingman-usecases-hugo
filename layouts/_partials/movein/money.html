@@ -1,0 +1,5 @@
+{{- /* Formats an amount in EUR for one language. Context: dict n, t, lang. English groups thousands with a comma, the others with a no-break space. */ -}}
+{{- $sep := cond (eq .lang "en") "," " " -}}
+{{- $s := lang.FormatNumberCustom 0 .n (printf "-|.|%s" $sep) "|" -}}
+{{- if and (eq .lang "et") (lt .n 10000) }}{{ $s = printf "%d" (int .n) }}{{ end -}}
+{{- replace .t.money "{n}" $s -}}

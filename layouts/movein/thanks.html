@@ -1,0 +1,17 @@
+{{/* Confirmation after the ISMS move-in order form. Standalone, like the campaign page. */}}
+{{ $lang := .Params.movein_lang | default "en" }}{{ $t := index site.Data.movein $lang }}{{ $u := partial "movein/urls.html" $lang }}
+<!doctype html>
+<html lang="{{ $lang }}">
+<head>
+{{ partial "movein/head.html" . }}
+</head>
+<body class="mi">
+<main id="main" class="wrap mi-sec mi-thanks">
+  <span class="brand">{{ partial "logo.html" . }}<b>WINGMAN</b><span>{{ site.Params.company }}</span></span>
+  <h1>{{ $t.thanks_title }}</h1>
+  <p class="lede">{{ $t.thanks_text }}</p>
+  <ol>{{ range $t.thanks_steps }}<li>{{ . }}</li>{{ end }}</ol>
+  <p><a class="btn ghost" href="{{ $u.page }}">{{ $t.thanks_back }}</a></p>
+</main>
+</body>
+</html>

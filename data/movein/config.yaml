@@ -1,0 +1,21 @@
+# ISMS move-in campaign page (/iso27001-move-in/). See README, "Campaign page: ISMS move-in".
+# Both moments are local time in Riga. After offer_ends_at the order form is replaced by "talk to us";
+# after closes_at the whole page shows the "offer has ended" notice. Checked at build time and again in the browser.
+offer_ends_at: "2027-03-01T00:00:00+02:00"   # i.e. orders until the end of 28 February 2027
+closes_at: "2027-04-01T00:00:00+03:00"       # i.e. page open until the end of 31 March 2027
+languages: [en, lv, lt, et]
+form_name: move-in-order
+# Prices in EUR, excl. VAT. The order summary is calculated from these.
+price:
+  monthly: 600
+  monthly_regular: 1200
+  annual: 6000
+  annual_regular: 12000
+  audit: 1000
+  audit_regular: 4800
+video:
+  file: movein/certification-is-day-one.mp4
+  poster: movein/certification-is-day-one.jpg
+# Leave empty until the documents are published. While empty, the form says the agreement is sent for signature.
+terms_url: ""
+dpa_url: ""

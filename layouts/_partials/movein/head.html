@@ -1,0 +1,21 @@
+{{/* Head of the standalone ISMS move-in campaign pages. Context: the page. */}}
+{{ $c := site.Data.movein.config }}{{ $lang := .Params.movein_lang | default "en" }}{{ $t := index site.Data.movein $lang }}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>{{ $t.meta_title }} · WINGMAN</title>
+<meta name="description" content="{{ $t.meta_desc }}">
+<meta property="og:title" content="{{ $t.meta_title }}">
+<meta property="og:description" content="{{ $t.meta_desc }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ $c.video.poster | absURL }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="{{ "favicon.svg" | absURL }}" type="image/svg+xml">
+{{ range slice "rubik-latin-600-normal.woff2" "nunito-latin-400-normal.woff2" }}<link rel="preload" href="{{ printf "fonts/%s" . | absURL }}" as="font" type="font/woff2" crossorigin>
+{{ end }}
+{{ $css := slice (resources.Get "css/fonts.css") (resources.Get "css/main.css") (resources.Get "css/movein.css") | resources.Concat "css/movein-site.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{/* Switch the page off by date before it paints. Same check runs at build time in the layouts. */}}
+<script>(function(){var d=document.documentElement,n=Date.now();if(n>=Date.parse("{{ $c.closes_at }}"))d.classList.add("mi-closed");else if(n>=Date.parse("{{ $c.offer_ends_at }}"))d.classList.add("mi-ended");})();</script>
