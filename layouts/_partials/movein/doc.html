@@ -54,7 +54,19 @@
   <div class="mi-ai">{{ range $t.ai }}<div class="mi-card"><h3>{{ .t }}</h3><p>{{ .d }}</p></div>{{ end }}</div>
 </div></section>
 
-{{ range $i, $b := $t.blocks }}<section class="{{ if modBool $i 2 }}wrap mi-sec{{ else }}mi-band{{ end }}">{{ if not (modBool $i 2) }}<div class="wrap mi-sec">{{ end }}
+{{ with $t.cycle }}<section class="wrap mi-sec" id="cycle">
+  {{ with .eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}
+  <h2>{{ .title }}</h2>
+  {{ with .lede }}<p class="lede">{{ . }}</p>{{ end }}
+  <div class="mi-cycle" role="table">
+    <div class="mi-cyclehead" role="row"><span role="columnheader">{{ .col_when }}</span><span role="columnheader">{{ .col_what }}</span><span role="columnheader">{{ .col_how }}</span></div>
+    {{ range .rows }}<div class="mi-cyclerow" role="row"><span role="cell" class="mi-when">{{ .when }}</span><span role="cell"><b>{{ .what }}</b>{{ with .ref }} <i>{{ . }}</i>{{ end }}</span><span role="cell">{{ .how }}</span></div>{{ end }}
+  </div>
+  {{ with .note }}<p class="fine">{{ . }}{{ with $c.source_url }} <a href="{{ . }}" rel="noopener">likumi.lv</a>{{ end }}</p>{{ end }}
+</section>
+{{ end }}
+{{ $off := cond (isset $t "cycle") 1 0 }}
+{{ range $j, $b := $t.blocks }}{{ $i := add $j $off }}<section class="{{ if modBool $i 2 }}wrap mi-sec{{ else }}mi-band{{ end }}">{{ if not (modBool $i 2) }}<div class="wrap mi-sec">{{ end }}
   {{ with $b.eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}
   <h2>{{ $b.title }}</h2>
   {{ with $b.lede }}<p class="lede">{{ . }}</p>{{ end }}

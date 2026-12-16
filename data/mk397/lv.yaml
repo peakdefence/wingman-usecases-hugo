@@ -174,6 +174,22 @@ hero_facts:
   d: Kiberrisku pārvaldības un IKT darbības nepārtrauktības plāna pārskatīšana atkarībā no statusa; politikas pārskatīšana vismaz reizi trijos gados.
 hero_facts_source: MK noteikumi Nr. 397, 28., 40., 47., 76., 141. un 142. punkts.
 blocks:
+- eyebrow: Kiberdrošības pārvaldniekam
+  title: Atbildība ir jūsu. Darbs nav jādara vienam.
+  lede: 'MK 397 pats nosaka, ka par žurnālfailiem un rezerves kopijām atbild cits cilvēks, nevis kiberdrošības pārvaldnieks (20. punkts). WINGMAN to pašu principu attiecina uz pārējo: katram ierakstam ir savs īpašnieks, bet pārvaldnieks redz kopainu.'
+  cards:
+  - t: Riski ir pie to īpašniekiem
+    d: Katram riskam ir īpašnieks. Pārskatīšanas uzdevumu saņem viņš, kopā ar to, kas mainījies, un ieteikto izmaiņu. Viņš novērtē risku un izvēlas rīcību, bet jūs redzat rezultātu.
+  - t: Resursus atjaunina tie, kas tos pārzina
+    d: Katram IKT resursam un informācijas sistēmai ir biznesa un tehniskais īpašnieks. Kataloga ierakstu atjaunina viņi, tāpēc jums tas nav jāpārraksta pirms katra ziņojuma.
+  - t: Pienākumi ir piesaistīti lomām
+    d: Uzdevumi, riski un kontroles ir piesaistīti lomām, tāpēc darbinieku maiņa nepārtrauc atbildības ķēdi. Ieraksti bez atbildīgā ir redzami vienā sarakstā.
+  - t: Informācija pienāk pati
+    d: 'WINGMAN apkopo, kas mainījies: pabeigtie un kavētie uzdevumi, jauni incidenti, riski ar mainītu novērtējumu. Jums nav jāapzvana kolēģi, lai uzzinātu stāvokli.'
+  - t: Analīze ar MI
+    d: 'Jautājiet WINGMAN vai savam MI asistentam par vienu ierakstu vai visu reģistru: kurām prasībām trūkst pierādījumu, kuri riski saistīti ar konkrētu piegādātāju, kas jāpabeidz līdz pašvērtējumam.'
+  - t: Lēmums paliek cilvēkam
+    d: MI sagatavo un iesaka, bet neko nemaina pats. Katru ieteikumu pieņem vai noraida ieraksta īpašnieks, un izmaiņa saglabājas vēsturē.
 - eyebrow: Ziņošana un audits
   title: Pašvērtējums, ziņošana un audits bez steigas pēdējā nedēļā
   lede: Regulārie pienākumi ir zināmi iepriekš. WINGMAN tos sagatavo no ierakstiem, kas jau ir sistēmā, tāpēc ziņojuma vai audita brīdī nekas nav jāmeklē.
@@ -204,3 +220,52 @@ blocks:
     d: Būtisko un svarīgo pakalpojumu sniedzējiem, arī valsts un pašvaldību kapitālsabiedrībām un tiem, kas par subjektiem kļuva 2026. gadā. Par prasību neizpildi likums paredz soda naudu, un NKDC veic pārbaudes. Pasūtiet šajā lapā.
   - t: Valsts un pašvaldību iestādēm
     d: Iestādēm soda naudu nepiemēro, taču par prasību nepildīšanu tiek ziņots Ministru kabineta noteiktajā kārtībā, un par kiberdrošības pārvaldību atbild iestādes vadītājs. Ja pērkat iepirkuma kārtībā, sazinieties ar mums par piemērotāko veidu.
+cycle:
+  eyebrow: Gada cikls
+  title: Kas atkārtojas, cik bieži un kas to sagatavo
+  lede: Šīs ir MK noteikumu Nr. 397 prasības, kurām noteikts biežums vai termiņš. WINGMAN katrai izveido uzdevumu ar atbildīgo un termiņu un sagatavo visu, ko var sagatavot no ierakstiem. Izpildi apstiprina cilvēks.
+  col_when: Kad
+  col_what: Prasība
+  col_how: Kas notiek WINGMAN
+  rows:
+  - when: 24 stundu laikā
+    what: Kiberincidenta ieraksts kiberincidentu žurnālā
+    ref: 47. punkts
+    how: Incidents ir ieraksts ar konstatēšanas laiku, veidu, cēloni un ietekmi. Visi incidenti kopā veido žurnālu.
+  - when: 24 un 72 stundu laikā
+    what: Agrīnais brīdinājums un sākotnējais ziņojums par nozīmīgu kiberincidentu
+    ref: 119. punkts, 10. un 11. pielikums
+    how: MI iesaka klasifikāciju, seko termiņiem un no incidenta ieraksta sagatavo ziņojumus. Par ko ziņot, izlemj incidentu vadītājs.
+  - when: Mēneša laikā pēc izmaiņām
+    what: IKT resursu un informācijas sistēmu kataloga aktualizēšana
+    ref: 31. punkts
+    how: Ierakstu atjaunina resursa īpašnieks. Izmaiņu vēsture parāda, kas un kad mainīts.
+  - when: Mēneša laikā pēc konta reģistrācijas
+    what: Jauna lietotāja kiberdrošības apmācība
+    ref: 76. punkts
+    how: Uzdevums ar termiņu atbildīgajam. Apmācības apliecinājums pievienots kā pierādījums.
+  - when: Reizi kalendāra gadā
+    what: Apmācības visiem lietotājiem un IT personālam, apmācību satura pārskatīšana
+    ref: 76. un 78. punkts
+    how: Plāns katru gadu izveido uzdevumus. Pabeigts uzdevums ar pielikumu ir pierādījums.
+  - when: Reizi 6 mēnešos vai reizi gadā
+    what: Rezerves kopiju nolasīšanas pārbaude A un B klases sistēmām
+    ref: 74. punkts
+    how: Plāns izveido uzdevumu par rezerves kopijām atbildīgajam. Pārbaudes rezultāts paliek pie kontroles.
+  - when: Reizi gadā, divos vai trijos gados
+    what: Kiberrisku pārvaldības un IKT darbības nepārtrauktības plāna pārskatīšana
+    ref: 40. punkts
+    how: Risku īpašnieki saņem pārskatīšanas uzdevumus ar to, kas mainījies kopš iepriekšējās reizes, un ieteiktajām izmaiņām.
+  - when: Līdz 1. oktobrim, katru gadu vai reizi trijos gados
+    what: Pašvērtējuma ziņojums
+    ref: 141. un 142. punkts
+    how: Novērtējums par katru prasību tiek sagatavots no kontrolēm un datētiem pierādījumiem. Nepilnības kļūst par uzdevumiem.
+  - when: Reizi trijos gados
+    what: Kiberdrošības politikas pārskatīšana
+    ref: 28. punkts
+    how: Plāns izveido pārskatīšanas uzdevumu politikas īpašniekam. Apstiprinātā versija ir piesaistīta prasībām.
+  - when: Reizi trijos gados
+    what: Ielaušanās tests A klases sistēmām
+    ref: 131. punkts
+    how: Plāns izveido uzdevumu. Testa konstatējumi kļūst par uzdevumiem ar atbildīgo un termiņu.
+  note: Biežums ir atkarīgs no subjekta statusa un sistēmas drošības klases. Punkti norādīti pēc MK noteikumiem Nr. 397.
