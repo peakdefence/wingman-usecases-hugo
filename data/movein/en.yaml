@@ -59,7 +59,7 @@ included: ISMS move-in included.
 audit_title: Independent internal audit
 audit_save: You save EUR 3,800
 audit_text: Up to 24 audit hours and up to two sites, for customers on a subscription of at least 12 months. The auditor starts from the risks, controls and evidence already in WINGMAN, so the hours go into judgement, not into chasing files.
-term_note: "The launch price applies to the first year. If you order a longer subscription period, it applies to every year you order: say so in the notes field of the order form."
+term_note: "The launch price applies to the first year. If you order a longer subscription period, it applies to every year you order. Write the period you want in the “Anything we should know” field of the order form."
 price_note: "Prices exclude VAT. Optional local deployment in Peak Defence's Baltic data centre: + EUR 1,200 a month."
 proof:
   - t: We run our own ISMS in it

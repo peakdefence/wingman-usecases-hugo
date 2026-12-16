@@ -59,7 +59,7 @@ included: "IDVS pārcelšana iekļauta."
 audit_title: "Neatkarīgs iekšējais audits"
 audit_save: "Ietaupījums: 3 800 EUR"
 audit_text: "Līdz 24 audita stundām un līdz divām atrašanās vietām, klientiem ar abonementu vismaz uz 12 mēnešiem. Auditors sāk no riskiem, kontrolēm un pierādījumiem, kas jau ir WINGMAN, tāpēc stundas tiek veltītas izvērtēšanai, nevis failu meklēšanai."
-term_note: "Iepazīšanās piedāvājuma cena attiecas uz pirmo gadu. Ja pasūtāt abonementu uz ilgāku laiku, tā attiecas uz visiem pasūtītajiem gadiem: norādiet to pasūtījuma formas piezīmēs."
+term_note: "Iepazīšanās piedāvājuma cena attiecas uz pirmo gadu. Ja pasūtāt abonementu uz ilgāku laiku, tā attiecas uz visiem pasūtītajiem gadiem. Vēlamo termiņu norādiet pasūtījuma formas laukā „Kas mums būtu jāzina“."
 price_note: "Cenas norādītas bez PVN. Pēc izvēles: lokāla izvietošana Peak Defence datu centrā Baltijā, papildus 1 200 EUR mēnesī."
 proof:
   - t: "Savu IDVS uzturam tajā paši"
