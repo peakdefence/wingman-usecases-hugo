@@ -184,7 +184,7 @@ blocks:
     d: Katram IKT resursam un informācijas sistēmai ir biznesa un tehniskais īpašnieks. Kataloga ierakstu atjaunina viņi, tāpēc jums tas nav jāpārraksta pirms katra ziņojuma.
   - t: Pienākumi ir piesaistīti lomām
     d: Uzdevumi, riski un kontroles ir piesaistīti lomām, tāpēc darbinieku maiņa nepārtrauc atbildības ķēdi. Ieraksti bez atbildīgā ir redzami vienā sarakstā.
-  - t: Informācija pienāk pati
+  - t: Informācija tiek ievākta automātiski, kur tas ir iespējams
     d: 'WINGMAN apkopo, kas mainījies: pabeigtie un kavētie uzdevumi, jauni incidenti, riski ar mainītu novērtējumu. Jums nav jāapzvana kolēģi, lai uzzinātu stāvokli.'
   - t: Analīze ar MI
     d: 'Jautājiet platformai WINGMAN vai savam MI asistentam par vienu ierakstu vai visu reģistru: kurām prasībām trūkst pierādījumu, kuri riski saistīti ar konkrētu piegādātāju, kas jāpabeidz līdz pašvērtējumam.'
