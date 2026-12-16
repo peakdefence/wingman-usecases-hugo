@@ -1,6 +1,6 @@
 # WINGMAN use cases site
 # Set baseURL to where the site is served. A sub-path works too, e.g. https://peakdefence.com/use-cases/
-baseURL = "https://usecases.wingman.peakdefence.com/"
+baseURL = "https://peakdefence.ai/"
 title = "WINGMAN use cases"
 enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
