@@ -1,5 +1,5 @@
 // ISMS move-in campaign page: live order summary and campaign label on the order form.
-// The page works without this script; the summary then shows the default choice (one year, paid upfront).
+// The page works without this script; the summary then shows the default choice (one year, paid upfront each year).
 document.querySelectorAll('form[data-movein]').forEach((f) => {
   const d = f.dataset, lang = document.documentElement.lang || 'en';
   const num = (n) => {
@@ -12,12 +12,16 @@ document.querySelectorAll('form[data-movein]').forEach((f) => {
   const box = document.querySelector('.mi-summary');
   const paint = () => {
     const monthly = f.elements.billing.value === 'monthly', audit = f.elements['internal-audit'].checked;
-    const sub = monthly ? 12 * +d.monthly : +d.annual;
-    const reg = (monthly ? 12 * +d.monthlyRegular : +d.annualRegular) + (audit ? +d.auditRegular : 0);
+    const pr = f.querySelector('input[name="period-years"]:checked'), years = pr ? +pr.value : 1;
+    const sub = years * (monthly ? 12 * +d.monthly : +d.annual);
+    const reg = years * (monthly ? 12 * +d.monthlyRegular : +d.annualRegular) + (audit ? +d.auditRegular : 0);
     const total = sub + (audit ? +d.audit : 0);
     if (!box) return;
     box.querySelectorAll('[data-sum-plan]').forEach((r) => { r.hidden = r.dataset.sumPlan !== (monthly ? 'monthly' : 'annual'); });
     box.querySelector('[data-sum-audit]').hidden = !audit;
+    if (pr) box.querySelector('[data-sum-period]').textContent = pr.closest('label').textContent.trim();
+    box.querySelector('[data-sum-sub="monthly"]').textContent = (12 * years) + ' × ' + money(+d.monthly);
+    box.querySelector('[data-sum-sub="annual"]').textContent = (years > 1 ? years + ' × ' : '') + money(+d.annual);
     box.querySelector('[data-sum-total]').textContent = money(total);
     box.querySelector('[data-sum-regular]').textContent = money(reg);
     box.querySelector('[data-sum-save]').textContent = d.save.replace('{n}', money(reg - total));

@@ -27,7 +27,7 @@ Ja nosūtāt saziņas formu, mēs saņemam jūsu e-pasta adresi un ziņu, kā ar
 
 ## Pasūtījuma forma {#order-form}
 
-Ja nosūtāt pasūtījuma formu IDVS pārcelšanas piedāvājuma lapā, mēs saņemam uzņēmuma nosaukumu, jūsu vārdu, uzvārdu un darba e-pasta adresi, kā arī, ja tos norādāt, PVN reģistrācijas numuru, valsti, tālruņa numuru un piezīmes, kopā ar norēķinu izvēli, lapas valodu un kampaņas apzīmējumu no saites, pa kuru atnācāt. Formu apstrādā vietnes mitināšanas pakalpojuma sniedzējs Netlify un nodod Peak Defence. Datus izmantojam tikai līguma un rēķina sagatavošanai un saziņai ar jums par pasūtījumu. Lapā maksājums netiek veikts, forma neielādē trešo pušu skriptus un neizmanto sīkdatnes.
+Ja nosūtāt pasūtījuma formu IDVS pārcelšanas piedāvājuma lapā, mēs saņemam uzņēmuma nosaukumu, jūsu vārdu, uzvārdu un darba e-pasta adresi, kā arī, ja tos norādāt, PVN reģistrācijas numuru, valsti, tālruņa numuru un piezīmes, kopā ar abonēšanas perioda un norēķinu izvēli, lapas valodu un kampaņas apzīmējumu no saites, pa kuru atnācāt. Formu apstrādā vietnes mitināšanas pakalpojuma sniedzējs Netlify un nodod Peak Defence. Datus izmantojam tikai līguma un rēķina sagatavošanai un saziņai ar jums par pasūtījumu. Lapā maksājums netiek veikts, forma neielādē trešo pušu skriptus un neizmanto sīkdatnes.
 
 ## Tiesiskais pamats un mitināšana
 

@@ -54,12 +54,12 @@ per_month: a month
 monthly_save: You save EUR 600 a month (50 %)
 annual_title: Paid upfront for a year
 per_year: a year
-annual_save: You save EUR 6,000 in the first year
+annual_save: "You save EUR 6,000 a year"
 included: ISMS move-in included.
 audit_title: Independent internal audit
 audit_save: You save EUR 3,800
 audit_text: Up to 24 audit hours and up to two sites, for customers on a subscription of at least 12 months. The auditor starts from the risks, controls and evidence already in WINGMAN, so the hours go into judgement, not into chasing files.
-term_note: "The launch price applies to the first year. If you order a longer subscription period, it applies to every year you order. Write the period you want in the “Anything we should know” field of the order form."
+term_note: "The launch price applies for the period you order: one, two or three years. You choose the period in the order form."
 price_note: "Prices exclude VAT. Optional local deployment in Peak Defence's Baltic data centre: + EUR 1,200 a month."
 proof:
   - t: We run our own ISMS in it
@@ -98,14 +98,14 @@ f_privacy: We use these details only to prepare your agreement and invoice. See
 f_privacy_link: Privacy
 privacy_en_only: ""
 sum_title: Your order
-sum_monthly: WINGMAN subscription, 12 months, paid monthly
-sum_annual: WINGMAN subscription, one year, paid upfront
+sum_monthly: "WINGMAN subscription, paid monthly"
+sum_annual: "WINGMAN subscription, paid upfront each year"
 sum_movein: ISMS move-in, 30 days
 sum_included: Included
 sum_audit: Independent internal audit
-sum_total: First year, excl. VAT
+sum_total: "Total for the period, excl. VAT"
 sum_regular: At regular prices
-sum_save: "You save {n} in the first year"
+sum_save: "You save {n} over the period"
 sum_pay: Payment by invoice and bank transfer. Card payment is not available yet.
 closed_order_title: Ordering at the launch price has closed
 closed_order_text: The offer ran until 28 February 2027. We are glad to talk about moving your ISMS into WINGMAN on current terms.
@@ -122,7 +122,7 @@ faq:
   - q: Where is our data?
     a: In the EU. If you need it in the Baltics only, choose local deployment in Peak Defence's Baltic data centre.
   - q: "What happens after the first year?"
-    a: "The launch price covers the first year. If you order a longer period now, it covers every year you order. After that, the subscription continues at the regular price of EUR 1,200 a month or EUR 12,000 a year."
+    a: "The launch price covers the period you order: one, two or three years. We agree the terms for what follows with you before that period ends."
 footer_note: This page belongs to a limited offer and closes on 31 March 2027.
 closed_title: This offer has ended
 closed_text: The Baltic launch offer for the ISMS move-in has ended. WINGMAN is still here, and so are we.
@@ -147,3 +147,7 @@ ai:
     d: "WINGMAN's AI writes a short summary of each risk, requirement and control, and refreshes it when the record changes."
   - t: Works from the AI assistant you already use
     d: "Connect your own AI assistant to WINGMAN and read or update records in conversation, under the same roles and change history as in the interface."
+f_period: Subscription period
+f_period_opts: ["1 year", "2 years", "3 years"]
+f_period_note: The launch price applies for the whole period you choose.
+sum_period: Period

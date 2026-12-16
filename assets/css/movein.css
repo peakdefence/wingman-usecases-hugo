@@ -81,3 +81,6 @@ html.mi-ended .mi-open { display: none }
 .mi-ai p { color: var(--ink-2) }
 @media (max-width: 720px) { .mi-ai { grid-template-columns: 1fr } }
 .mi-term { margin: 20px auto 6px; max-width: 760px; font-weight: 600 }
+.mi-period { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+.mi-periodnote { grid-column: 1 / -1; margin: 0 }
+@media (max-width: 560px) { .mi-period { grid-template-columns: repeat(3, minmax(0, 1fr)) } }

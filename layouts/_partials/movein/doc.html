@@ -95,6 +95,10 @@
         <label class="field"><span>{{ $t.f_country }}</span><select name="country">{{ range $t.countries }}<option>{{ . }}</option>{{ end }}</select></label>
         <label class="field"><span>{{ $t.f_phone }} <i class="opt">{{ $t.optional }}</i></span><input type="tel" name="phone" autocomplete="tel" maxlength="40"></label>
       </div>
+      <fieldset class="mi-billing mi-period"><legend>{{ $t.f_period }}</legend>
+        {{ range $i, $o := $t.f_period_opts }}<label class="mi-choice"><input type="radio" name="period-years" value="{{ add $i 1 }}"{{ if eq $i 0 }} checked{{ end }}><span><b>{{ $o }}</b></span></label>{{ end }}
+        <p class="note mi-periodnote">{{ $t.f_period_note }}</p>
+      </fieldset>
       <fieldset class="mi-billing"><legend>{{ $t.f_billing }}</legend>
         <label class="mi-choice"><input type="radio" name="billing" value="monthly"><span><b>{{ $t.f_monthly }}</b><br>{{ $t.f_monthly_price }}</span></label>
         <label class="mi-choice"><input type="radio" name="billing" value="annual" checked><span><b>{{ $t.f_annual }}</b><br>{{ $t.f_annual_price }}</span></label>
@@ -108,8 +112,9 @@
     <aside class="mi-card mi-summary" aria-live="polite">
       <h3>{{ $t.sum_title }}</h3>
       <dl>
-        <div data-sum-plan="monthly" hidden><dt>{{ $t.sum_monthly }}</dt><dd>12 × {{ partial "movein/money.html" (dict "n" $p.monthly "t" $t "lang" $lang) }}</dd></div>
-        <div data-sum-plan="annual"><dt>{{ $t.sum_annual }}</dt><dd>{{ partial "movein/money.html" (dict "n" $p.annual "t" $t "lang" $lang) }}</dd></div>
+        <div><dt>{{ $t.sum_period }}</dt><dd data-sum-period>{{ index $t.f_period_opts 0 }}</dd></div>
+        <div data-sum-plan="monthly" hidden><dt>{{ $t.sum_monthly }}</dt><dd data-sum-sub="monthly">12 × {{ partial "movein/money.html" (dict "n" $p.monthly "t" $t "lang" $lang) }}</dd></div>
+        <div data-sum-plan="annual"><dt>{{ $t.sum_annual }}</dt><dd data-sum-sub="annual">{{ partial "movein/money.html" (dict "n" $p.annual "t" $t "lang" $lang) }}</dd></div>
         <div><dt>{{ $t.sum_movein }}</dt><dd>{{ $t.sum_included }}</dd></div>
         <div data-sum-audit hidden><dt>{{ $t.sum_audit }}</dt><dd>{{ partial "movein/money.html" (dict "n" $p.audit "t" $t "lang" $lang) }}</dd></div>
         <div class="mi-total"><dt>{{ $t.sum_total }}</dt><dd data-sum-total>{{ partial "movein/money.html" (dict "n" $p.annual "t" $t "lang" $lang) }}</dd></div>
