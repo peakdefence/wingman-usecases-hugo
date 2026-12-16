@@ -92,6 +92,9 @@ html.mi-ended .mi-open { display: none }
 .mi-facts dt { font-family: var(--f-head, inherit); font-weight: 700; color: #7fd3e0 }
 .mi-facts dd { margin: 0; color: rgba(255,255,255,.88); font-size: .97rem }
 .mi-facts .fine, .mi-facts .fine a { color: rgba(255,255,255,.7); margin: 14px 0 0 }
+.mi-facts-row { grid-column: 1 / -1 }
+.mi-facts-row dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 20px }
+.mi-facts-row dl > div { grid-template-columns: 1fr; gap: 4px; border-top: 0; padding-top: 0 }
 @media (max-width: 560px) { .mi-facts dl > div { grid-template-columns: 1fr; gap: 2px } }
 .mi-cycle { margin-top: 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); overflow: hidden }
 .mi-cyclehead, .mi-cyclerow { display: grid; grid-template-columns: 13rem minmax(0, 1.1fr) minmax(0, 1.3fr); gap: 20px; padding: 14px 20px }

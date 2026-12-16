@@ -31,11 +31,12 @@
   {{ with $c.video }}<figure class="video mi-video">
     <div class="yt"><video controls preload="none" playsinline src="{{ .file | relURL }}" poster="{{ .poster | relURL }}" aria-label="{{ $t.video_label }}"></video></div>
     <figcaption><span>{{ $t.video_label }}{{ with $t.video_note }} · {{ . }}{{ end }}</span></figcaption>
-  </figure>{{ else }}{{ with $t.hero_facts }}<aside class="mi-facts">
+  </figure>{{ end }}
+  {{ with $t.hero_facts }}<aside class="mi-facts{{ if $c.video }} mi-facts-row{{ end }}">
     <h2>{{ $t.hero_facts_title }}</h2>
     <dl>{{ range . }}<div><dt>{{ .k }}</dt><dd>{{ .d }}</dd></div>{{ end }}</dl>
     {{ with $t.hero_facts_source }}<p class="fine">{{ . }}{{ with $c.source_url }} <a href="{{ . }}" rel="noopener">likumi.lv</a>{{ end }}</p>{{ end }}
-  </aside>{{ end }}{{ end }}
+  </aside>{{ end }}
 </div></section>
 {{ with $t.nav }}<nav class="mi-anchors" aria-label="{{ $t.nav_label }}"><div class="wrap">{{ range . }}<a href="{{ .href }}">{{ .label }}</a>{{ end }}</div></nav>{{ end }}
 {{ with $t.audiences }}<section class="wrap mi-sec mi-aud">

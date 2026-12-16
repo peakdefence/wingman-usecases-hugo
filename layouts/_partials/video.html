@@ -1,7 +1,8 @@
 {{/* Context: a video map from data/videos.yaml */}}
 {{ $l := site.Language.Lang }}
-{{ $title := index .title $l | default .title.en }}
+{{ $title := index .title $l | default .title.en | default .title.lv }}
 {{ $desc := index (.description | default dict) $l | default (index (.description | default dict) "en") }}
+{{ if or (not .only_langs) (in .only_langs $l) }}
 <figure class="video">
   {{ if .file }}
   <div class="yt"><video controls preload="none" playsinline src="{{ .file | relURL }}"{{ with .poster }} poster="{{ . | relURL }}"{{ end }} aria-label="{{ $title }}"></video></div>
@@ -18,3 +19,4 @@
     {{ with $desc }}<span>{{ . }}</span>{{ end }}
   </figcaption>
 </figure>
+{{ end }}

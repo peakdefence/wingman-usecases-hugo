@@ -15,6 +15,10 @@ price:
   annual_regular: 12000
   audit: 1000
   audit_regular: 4800
+# Hero video; the same file is listed in data/videos.yaml for the Latvian NIS2 / NKDL sector page.
+video:
+  file: media/videos/wingman-mk397-lv.mp4
+  poster: media/videos/wingman-mk397-lv.jpg
 # Leave empty until the documents are published. While empty, the form says the agreement is sent for signature.
 terms_url: ""
 dpa_url: ""
