@@ -11,7 +11,7 @@ eyebrow: ISMS move-in · Baltic launch offer
 h1: Certification is day one
 lede: Move your ISO 27001 management system out of documents and spreadsheets and into WINGMAN, the AI-driven security management platform, in 30 days.
 price_strong: EUR 600 a month
-price_rest: instead of EUR 2,400, for orders until 28 February 2027
+price_rest: instead of EUR 1,200, for orders until 28 February 2027
 cta_order: Order now
 cta_walk: Book a 30-minute walk-through
 video_label: "Video: Certification is day one (57 seconds)"
@@ -51,14 +51,15 @@ s3_title: The Baltic launch offer
 s3_lede: We are bringing WINGMAN to certified companies in Latvia, Lithuania and Estonia, and we have priced the first customers' subscriptions to make that decision easy. That is the whole reason for the price.
 monthly_title: Paid monthly
 per_month: a month
-monthly_save: You save EUR 1,800 a month (75 %)
+monthly_save: You save EUR 600 a month (50 %)
 annual_title: Paid upfront for a year
 per_year: a year
-annual_save: You save EUR 18,000 in the first year
+annual_save: You save EUR 6,000 in the first year
 included: ISMS move-in included.
 audit_title: Independent internal audit
 audit_save: You save EUR 3,800
 audit_text: Up to 24 audit hours and up to two sites, for customers on a subscription of at least 12 months. The auditor starts from the risks, controls and evidence already in WINGMAN, so the hours go into judgement, not into chasing files.
+term_note: "The launch price applies to the first year. If you order a longer subscription period, it applies to every year you order: say so in the notes field of the order form."
 price_note: "Prices exclude VAT. Optional local deployment in Peak Defence's Baltic data centre: + EUR 1,200 a month."
 proof:
   - t: We run our own ISMS in it
@@ -120,6 +121,8 @@ faq:
     a: We import and link what you provide, set up the year's reviews as plans and hand over with a quality report. Rewriting policies and fixing gaps are separate work.
   - q: Where is our data?
     a: In the EU. If you need it in the Baltics only, choose local deployment in Peak Defence's Baltic data centre.
+  - q: "What happens after the first year?"
+    a: "The launch price covers the first year. If you order a longer period now, it covers every year you order. After that, the subscription continues at the regular price of EUR 1,200 a month or EUR 12,000 a year."
 footer_note: This page belongs to a limited offer and closes on 31 March 2027.
 closed_title: This offer has ended
 closed_text: The Baltic launch offer for the ISMS move-in has ended. WINGMAN is still here, and so are we.

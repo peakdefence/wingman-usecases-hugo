@@ -64,6 +64,7 @@
     <div class="mi-card mi-pick"><h3>{{ $t.annual_title }}</h3><p class="mi-amount"><b>{{ partial "movein/money.html" (dict "n" $p.annual "t" $t "lang" $lang) }}</b> {{ $t.per_year }}</p><p class="mi-was"><s>{{ partial "movein/money.html" (dict "n" $p.annual_regular "t" $t "lang" $lang) }} {{ $t.per_year }}</s></p><p class="mi-save">{{ $t.annual_save }}</p><p class="fine">{{ $t.included }}</p></div>
     <div class="mi-card mi-audit"><h3>{{ $t.audit_title }}</h3><p class="mi-amount"><b>{{ partial "movein/money.html" (dict "n" $p.audit "t" $t "lang" $lang) }}</b></p><p class="mi-was"><s>{{ partial "movein/money.html" (dict "n" $p.audit_regular "t" $t "lang" $lang) }}</s></p><p class="mi-save">{{ $t.audit_save }}</p><p class="fine">{{ $t.audit_text }}</p></div>
   </div>
+  <p class="mi-term mi-center">{{ $t.term_note }}</p>
   <p class="fine mi-center">{{ $t.price_note }}</p>
 </div></section>
 
