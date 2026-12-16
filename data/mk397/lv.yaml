@@ -243,7 +243,7 @@ blocks:
 - id: komandai
   band: true
   eyebrow: Auditoriem, risku vadītājiem un IKT komandai
-  title: Mazāk laika uzskaitei un atgādinājumiem, vairāk tiešajam darbam
+  title: Mazāk laika tiek tērēts birokrātijai, vairāk tiešajam darbam
   lede: Visvairāk laika parasti aizņem pierādījumu meklēšana, atgādinājumi un tabulu saskaņošana. Šo darbu WINGMAN veic jūsu vietā, lai jūs varētu pievērsties svarīgākajam.
   cards:
   - icon: search
