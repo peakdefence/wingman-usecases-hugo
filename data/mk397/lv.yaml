@@ -178,17 +178,17 @@ blocks:
   band: false
   eyebrow: Vadībai
   title: Jūs atbildat par kiberdrošību. Jums jāredz, ka tā tiek pārvaldīta.
-  lede: Par kiberdrošības pārvaldību atbild organizācijas vadītājs (Nacionālās kiberdrošības likuma 25. pants). WINGMAN šo atbildību neatceļ. Tas parāda, kas ir izdarīts, kas nav un kurš par to atbild.
+  lede: Par kiberdrošības pārvaldību atbild organizācijas vadītājs (Nacionālās kiberdrošības likuma 25. panta pirmā daļa). WINGMAN šo atbildību nenoņem. Platforma parāda, kas ir izdarīts, kas nav un kurš par to atbild.
   cards:
   - icon: scale
-    t: Atbildība ir sadalīta un pierādāma
+    t: Pienākumi ir sadalīti, izpilde ir pierādāma
     d: Katram riskam, kontrolei un uzdevumam ir atbildīgais un termiņš, un katrs lēmums paliek vēsturē. Ja jautā NKDC vai auditors, varat parādīt, kas un kad ir izdarīts.
   - icon: pulse
     t: Mazāka incidentu varbūtība
-    d: Riski tiek pārskatīti, kontroles pārbaudītas, un nepilnības kļūst par uzdevumiem, nevis paliek ziņojumā. Ja incidents tomēr notiek, tas tiek reģistrēts un paziņots laikā.
+    d: Riski tiek pārskatīti, kontroles pārbaudītas, un nepilnības kļūst par uzdevumiem, nevis paliek ziņojumā. Ja incidents tomēr notiek, WINGMAN seko reģistrēšanas un ziņošanas termiņiem.
   - icon: checklist
     t: Laba pārvaldība bez liekām sapulcēm
-    d: 'Jūs apstiprināt risku pārvaldības pasākumus un redzat to izpildi: atvērtās nepilnības, kavētos uzdevumus un lēmumus, kas gaida jūs.'
+    d: 'Jūs apstiprināt risku pārvaldības pasākumus un redzat to izpildi: nenovērstās nepilnības, kavētos uzdevumus un lēmumus, kas jāpieņem jums.'
   - icon: people
     t: Mazāka atkarība no viena eksperta
     d: Zināšanas ir sistēmā, nevis viena cilvēka galvā vai datorā. Pienākumi ir piesaistīti lomām, tāpēc kiberdrošības pārvaldnieka vai IT vadītāja maiņa darbu nepārtrauc.
@@ -217,7 +217,7 @@ blocks:
   id: parvaldniekam
   band: true
   hub:
-    label: Kā darbs sadalās starp cilvēkiem
+    label: Kā ir sadalīts darbs
     icon: shield
     center: Kiberdrošības pārvaldnieks
     sub: Redz kopainu, pārbauda un apstiprina
@@ -230,10 +230,10 @@ blocks:
       d: Uztur kataloga ierakstus
     - icon: bolt
       t: Incidentu vadītājs
-      d: Reģistrē un lemj par ziņošanu
+      d: Reģistrē incidentus un lemj par ziņošanu
     - icon: history
       t: Par rezerves kopijām un žurnālfailiem atbildīgie
-      d: Izpilda un pievieno pierādījumus
+      d: Izpilda uzdevumus un pievieno pierādījumus
     - icon: briefcase
       t: Vadība
       d: Apstiprina pasākumus un redz izpildi
@@ -243,8 +243,8 @@ blocks:
 - id: komandai
   band: true
   eyebrow: Auditoriem, risku vadītājiem un IKT komandai
-  title: Mazāk laika kiberdrošības uzturēšanai, vairāk pašam darbam
-  lede: Visvairāk laika parasti aizņem pierādījumu meklēšana, atgādinājumi un tabulu saskaņošana. To WINGMAN paveic jūsu vietā, lai organizācija var nodarboties ar svarīgāko.
+  title: Mazāk laika uzskaitei un atgādinājumiem, vairāk tiešajam darbam
+  lede: Visvairāk laika parasti aizņem pierādījumu meklēšana, atgādinājumi un tabulu saskaņošana. Šo darbu WINGMAN veic jūsu vietā, lai jūs varētu pievērsties svarīgākajam.
   cards:
   - icon: search
     t: Auditoriem
@@ -258,7 +258,7 @@ blocks:
   - t: Neatkarīgs iekšējais audits, ko veic Peak Defence
     d: 'Pirms pašvērtējuma vai gadījumam, ja tiek noteikts atbilstības audits: līdz 24 audita stundām un divām atrašanās vietām par 1 000 EUR parasto 4 800 EUR vietā. Auditors sāk no ierakstiem, kas jau ir WINGMAN.'
     icon: shield
-  note: Atbilstības auditu pēc NKDC vai Satversmes aizsardzības biroja lēmuma veic neatkarīgs kiberdrošības auditors no auditoru saraksta. Peak Defence iekšējais audits to neaizstāj.
+  note: Atbilstības auditu veic vai uzdod veikt NKDC vai Satversmes aizsardzības birojs; ārēju auditu veic neatkarīgs kiberdrošības auditors no auditoru saraksta. Peak Defence iekšējais audits to neaizstāj.
 - eyebrow: Pakalpojumi
   title: Ko izdarām kopā ar jums
   lede: Platforma ir pamats. Ja jums nav sava cilvēka, kas to iekārtotu, sākumā to izdarām mēs.
@@ -285,7 +285,7 @@ blocks:
   band: true
 cycle:
   eyebrow: Gada cikls
-  title: 'Gads kā plāns: kas atkārtojas un kas to sagatavo'
+  title: 'Gads kā plāns: kas atkārtojas un ko sagatavo WINGMAN'
   lede: Šīs ir MK noteikumu Nr. 397 un Nacionālās kiberdrošības likuma prasības, kurām noteikts biežums vai termiņš. WINGMAN katrai izveido uzdevumu ar atbildīgo un termiņu un sagatavo visu, ko var sagatavot no ierakstiem. Izpildi apstiprina cilvēks.
   col_when: Kad
   col_what: Prasība
@@ -336,18 +336,18 @@ cycle:
   table_summary: Rādīt visas prasības ar punktiem un termiņiem
   plan:
     months:
-    - Jan
-    - Feb
-    - Mar
-    - Apr
-    - Mai
-    - Jūn
-    - Jūl
-    - Aug
-    - Sep
-    - Okt
-    - Nov
-    - Dec
+    - Janv.
+    - Febr.
+    - Marts
+    - Apr.
+    - Maijs
+    - Jūn.
+    - Jūl.
+    - Aug.
+    - Sept.
+    - Okt.
+    - Nov.
+    - Dec.
     lanes:
     - icon: bolt
       t: Kiberincidentu žurnāls un ziņošana
@@ -367,7 +367,7 @@ cycle:
       - 9
       when: reizi 6 mēnešos
     - icon: scale
-      t: Plāna pārskatīšana
+      t: Kiberrisku un nepārtrauktības plāna pārskatīšana
       marks:
       - 5
       when: reizi gadā
@@ -382,7 +382,7 @@ cycle:
       label: 1. oktobris
       when: līdz 1. oktobrim
     every3: 'Reizi trijos gados: kiberdrošības politikas pārskatīšana un ielaušanās testi A klases sistēmām.'
-    caption: Piemērs subjektam ar A klases sistēmu. Normatīvajos aktos noteikts tikai 1. oktobris; pārējos mēnešus izvēlaties paši, un biežums ir atkarīgs no statusa un sistēmas klases.
+    caption: 'Piemērs subjektam ar A klases sistēmu. No attēlotajiem darbiem konkrēts datums noteikts tikai pašvērtējuma ziņojumam: 1. oktobris (MK noteikumu Nr. 397 142. punkts). Pārējiem noteikts biežums, tāpēc mēnešus izvēlaties paši. Biežums ir atkarīgs no subjekta statusa un sistēmas klases.'
 nav_label: Lapas sadaļas
 nav:
 - href: '#vadibai'
@@ -398,23 +398,23 @@ nav:
 - href: '#order'
   label: Pasūtīt
 audiences:
-  title: Ko WINGMAN dod jūsu lomai
+  title: Ieguvumi katrai lomai
   items:
   - icon: briefcase
     t: Vadībai
-    d: Atbildība ir sakārtota un pierādāma, un drošība nav atkarīga no viena cilvēka.
+    d: Pienākumi ir sadalīti, izpilde ir pierādāma, un drošība nav atkarīga no viena cilvēka.
     href: '#vadibai'
-    cta: Skatīt vadībai
+    cta: Skatīt sadaļu vadībai
   - icon: shield
     t: Kiberdrošības pārvaldniekam
-    d: Darbs ir sadalīts starp īpašniekiem, gads ir plānā, un informācija ir vienuviet.
+    d: Darbs ir sadalīts starp īpašniekiem, gads ir saplānots, un informācija ir vienuviet.
     href: '#parvaldniekam'
-    cta: Skatīt pārvaldniekam
+    cta: Skatīt sadaļu pārvaldniekam
   - icon: people
     t: Auditoriem, risku vadītājiem un IKT komandai
-    d: Mazāk laika pierādījumu meklēšanai un atgādinājumiem, vairāk pašam darbam.
+    d: Mazāk laika pierādījumu meklēšanai un atgādinājumiem, vairāk tiešajam darbam.
     href: '#komandai'
-    cta: Skatīt komandai
+    cta: Skatīt sadaļu komandai
 chain:
 - icon: flag
   t: Prasība
