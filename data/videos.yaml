@@ -4,6 +4,7 @@
 #   lang:       spoken / on-screen language of the video
 #   use_cases:  use-case ids (the `uc` value in content/*/use-cases/*.md) the video belongs to
 #   sectors:    sector ids (the `sector` value in content/*/sectors/*.md) the video is shown on
+#   only_langs: site languages the video is shown in; leave out to show it in all
 #   model:      true if the video explains the data model itself (shown on the home page)
 #   title / description: per site language; missing languages fall back to en
 
@@ -48,6 +49,17 @@
   description:
     en: Live signals on critical functions, ICT and supply-chain risk, major incidents decided by people, and supervisor reports drafted for submission.
     lv: Signāli par kritiskajām funkcijām reāllaikā, IKT un piegādes ķēdes riski, cilvēku pieņemti lēmumi par nozīmīgiem incidentiem un uzraugam sagatavoti ziņojumu melnraksti iesniegšanai.
+
+- file: media/videos/wingman-mk397-lv.mp4
+  poster: media/videos/wingman-mk397-lv.jpg
+  lang: lv
+  only_langs: [lv]
+  sectors: [nis2]
+  use_cases: []
+  title:
+    lv: NKDL un MK 397 prasību izpilde ar WINGMAN
+  description:
+    lv: Kā MK 397 prasības kļūst par ierakstiem ar kontrolēm un atbildīgajiem, kā tiek reģistrēti incidenti, plānotas regulārās pārbaudes un sagatavots pašvērtējuma ziņojums.
 
 - youtube: JU9-xG1nrjY
   lang: en

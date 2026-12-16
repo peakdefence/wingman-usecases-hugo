@@ -152,3 +152,11 @@ Order form: Netlify Forms, form name `move-in-order` (company, name and work ema
 The pages live in the English content tree on purpose: Lithuanian and Estonian are not site languages, and adding them would publish half-translated copies of the whole site.
 
 Language check: before changing a `data/movein/<lang>.yaml` file, run the `language-check` agent (`.claude/agents/language-check.md`) on it and apply what it confirms.
+
+### Second campaign page: MK 397 (Latvian only)
+
+`/mk397/` uses the same layouts with its own data set: `data/mk397/config.yaml` (dates, prices, form name `mk397-order`, `base`, `default_lang`) and `data/mk397/lv.yaml` (texts). A campaign page picks its data set with the front matter key `movein_data` (default `movein`); pages are in `content/en/mk397/`. Differences from the ISMS move-in page, all driven by data: no video (the hero shows `hero_facts`, the recurring deadlines with their MK 397 points), no language switcher (one language), and extra sections from `blocks` (reporting and audit, services, sectors). The legal facts on the page were checked against MK noteikumi Nr. 397 on likumi.lv; recheck them when the regulation changes.
+
+To add another campaign page: copy `data/mk397/` to a new folder, set `base` and `form_name`, and add a `content/en/<name>/_index.md` and `thanks.md` with `movein_data: <folder>`.
+
+The hero video is `static/media/videos/wingman-mk397-lv.mp4` (set under `video` in `data/mk397/config.yaml`). The same file is listed in `data/videos.yaml` with `only_langs: [lv]` and `sectors: [nis2]`, so it also appears on the Latvian NIS2 / NKDL sector page and in the Latvian video lists; that entry does not link to the campaign page.

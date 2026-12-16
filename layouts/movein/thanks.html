@@ -1,5 +1,5 @@
-{{/* Confirmation after the ISMS move-in order form. Standalone, like the campaign page. */}}
-{{ $lang := .Params.movein_lang | default "en" }}{{ $t := index site.Data.movein $lang }}{{ $u := partial "movein/urls.html" $lang }}
+{{/* Confirmation after a campaign order form. Standalone, like the campaign page. */}}
+{{ $ds := .Params.movein_data | default "movein" }}{{ $d := index site.Data $ds }}{{ $c := $d.config }}{{ $lang := .Params.movein_lang | default ($c.default_lang | default "en") }}{{ $t := index $d $lang }}{{ $u := partial "movein/urls.html" (dict "lang" $lang "c" $c) }}
 <!doctype html>
 <html lang="{{ $lang }}">
 <head>
