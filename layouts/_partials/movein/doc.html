@@ -37,6 +37,11 @@
     {{ with $t.hero_facts_source }}<p class="fine">{{ . }}{{ with $c.source_url }} <a href="{{ . }}" rel="noopener">likumi.lv</a>{{ end }}</p>{{ end }}
   </aside>{{ end }}{{ end }}
 </div></section>
+{{ with $t.nav }}<nav class="mi-anchors" aria-label="{{ $t.nav_label }}"><div class="wrap">{{ range . }}<a href="{{ .href }}">{{ .label }}</a>{{ end }}</div></nav>{{ end }}
+{{ with $t.audiences }}<section class="wrap mi-sec mi-aud">
+  <h2>{{ .title }}</h2>
+  <div class="mi-audgrid">{{ range .items }}<a class="mi-card mi-audcard" href="{{ .href }}"><span class="pico">{{ partial "icon.html" .icon }}</span><h3>{{ .t }}</h3><p>{{ .d }}</p><span class="mi-more">{{ .cta }} {{ partial "icon.html" "start" }}</span></a>{{ end }}</div>
+</section>{{ end }}
 
 <section class="wrap mi-sec">
   <h2>{{ $t.s1_title }}</h2>
@@ -45,34 +50,29 @@
     <div class="mi-card mi-before"><h3>{{ $t.today_title }}</h3><ul>{{ range $t.today }}<li>{{ . }}</li>{{ end }}</ul></div>
     <div class="mi-card mi-after"><h3>{{ $t.with_title }}</h3><ul>{{ range $t.with }}<li>{{ . }}</li>{{ end }}</ul></div>
   </div>
+  {{ with $t.chain }}<ol class="mi-chain">{{ range . }}<li><span class="pico">{{ partial "icon.html" .icon }}</span><b>{{ .t }}</b><span>{{ .d }}</span></li>{{ end }}</ol>{{ end }}
 </section>
 
 <section class="mi-band"><div class="wrap mi-sec">
   <p class="eyebrow">{{ $t.ai_eyebrow }}</p>
   <h2>{{ $t.ai_title }}</h2>
   <p class="lede">{{ $t.ai_lede }}</p>
-  <div class="mi-ai">{{ range $t.ai }}<div class="mi-card"><h3>{{ .t }}</h3><p>{{ .d }}</p></div>{{ end }}</div>
+  <div class="mi-ai">{{ range $t.ai }}<div class="mi-card">{{ with .icon }}<span class="pico">{{ partial "icon.html" . }}</span>{{ end }}<h3>{{ .t }}</h3><p>{{ .d }}</p></div>{{ end }}</div>
 </div></section>
 
-{{ with $t.cycle }}<section class="wrap mi-sec" id="cycle">
-  {{ with .eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}
-  <h2>{{ .title }}</h2>
-  {{ with .lede }}<p class="lede">{{ . }}</p>{{ end }}
-  <div class="mi-cycle" role="table">
-    <div class="mi-cyclehead" role="row"><span role="columnheader">{{ .col_when }}</span><span role="columnheader">{{ .col_what }}</span><span role="columnheader">{{ .col_how }}</span></div>
-    {{ range .rows }}<div class="mi-cyclerow" role="row"><span role="cell" class="mi-when">{{ .when }}</span><span role="cell"><b>{{ .what }}</b>{{ with .ref }} <i>{{ . }}</i>{{ end }}</span><span role="cell">{{ .how }}</span></div>{{ end }}
-  </div>
-  {{ with .note }}<p class="fine">{{ . }}{{ with $c.source_url }} <a href="{{ . }}" rel="noopener">likumi.lv</a>{{ end }}</p>{{ end }}
-</section>
-{{ end }}
-{{ $off := cond (isset $t "cycle") 1 0 }}
-{{ range $j, $b := $t.blocks }}{{ $i := add $j $off }}<section class="{{ if modBool $i 2 }}wrap mi-sec{{ else }}mi-band{{ end }}">{{ if not (modBool $i 2) }}<div class="wrap mi-sec">{{ end }}
+{{ if and $t.cycle (not $t.cycle.after) }}{{ partial "movein/cycle.html" (dict "cy" $t.cycle "c" $c) }}{{ end }}
+{{ range $b := $t.blocks }}<section class="{{ if $b.band }}mi-band{{ else }}wrap mi-sec{{ end }}"{{ with $b.id }} id="{{ . }}"{{ end }}>{{ if $b.band }}<div class="wrap mi-sec">{{ end }}
   {{ with $b.eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}
   <h2>{{ $b.title }}</h2>
   {{ with $b.lede }}<p class="lede">{{ . }}</p>{{ end }}
-  <div class="mi-ai">{{ range $b.cards }}<div class="mi-card"><h3>{{ .t }}</h3><p>{{ .d }}</p></div>{{ end }}</div>
+  {{ with $b.hub }}<figure class="mi-hub" aria-label="{{ .label }}">
+    <div class="mi-hubcenter"><span class="pico">{{ partial "icon.html" (.icon | default "shield") }}</span><b>{{ .center }}</b><span>{{ .sub }}</span></div>
+    <ul class="mi-hubnodes">{{ range .nodes }}<li><span class="pico">{{ partial "icon.html" .icon }}</span><b>{{ .t }}</b><span>{{ .d }}</span></li>{{ end }}</ul>
+  </figure>{{ end }}
+  <div class="mi-ai">{{ range $b.cards }}<div class="mi-card">{{ with .icon }}<span class="pico">{{ partial "icon.html" . }}</span>{{ end }}<h3>{{ .t }}</h3><p>{{ .d }}</p></div>{{ end }}</div>
   {{ with $b.note }}<p class="fine">{{ . }}</p>{{ end }}
-{{ if not (modBool $i 2) }}</div>{{ end }}</section>
+{{ if $b.band }}</div>{{ end }}</section>
+{{ if and $t.cycle (eq $t.cycle.after $b.id) }}{{ partial "movein/cycle.html" (dict "cy" $t.cycle "c" $c) }}{{ end }}
 {{ end }}
 <section class="wrap mi-sec">
   <h2>{{ $t.s2_title }}</h2>
@@ -80,7 +80,7 @@
   <ol class="mi-weeks">{{ range $t.weeks }}<li class="mi-card"><p class="eyebrow">{{ .k }}</p><h3>{{ .t }}</h3><p>{{ .d }}</p></li>{{ end }}</ol>
 </section>
 
-<section class="mi-band"><div class="wrap mi-sec">
+<section class="mi-band" id="offer"><div class="wrap mi-sec">
   <h2>{{ $t.s3_title }}</h2>
   <p class="lede">{{ $t.s3_lede }}</p>
   <div class="mi-prices">

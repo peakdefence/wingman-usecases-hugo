@@ -1,0 +1,22 @@
+{{/* The recurring-requirements section of a campaign page: a year-plan picture and the full table. Context: dict cy (the cycle data), c (config). */}}
+{{ $cy := .cy }}{{ $c := .c }}
+<section class="wrap mi-sec" id="cycle">
+  {{ with $cy.eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}
+  <h2>{{ $cy.title }}</h2>
+  {{ with $cy.lede }}<p class="lede">{{ . }}</p>{{ end }}
+  {{ with $cy.plan }}<figure class="mi-plan">
+    <div class="mi-planrow mi-planhead" aria-hidden="true"><span></span>{{ range .months }}<span>{{ . }}</span>{{ end }}</div>
+    {{ range .lanes }}{{ $l := . }}<div class="mi-planrow"><span class="mi-planlabel"{{ if not .full }} data-when="{{ .when }}"{{ end }}>{{ with .icon }}<span class="pico">{{ partial "icon.html" . }}</span>{{ end }}<b>{{ .t }}</b></span>
+      {{ if .full }}<span class="mi-planfull">{{ .full }}</span>{{ else }}{{ range $m := seq 12 }}<span class="mi-plancell">{{ if in $l.marks $m }}<i class="mi-dot{{ if $l.strong }} mi-strong{{ end }}">{{ with $l.label }}<em>{{ . }}</em>{{ end }}</i>{{ else if in ($l.prep | default slice) $m }}<i class="mi-prep"></i>{{ end }}</span>{{ end }}{{ end }}
+    </div>{{ end }}
+    {{ with .every3 }}<p class="mi-plan3"><span class="pico">{{ partial "icon.html" "history" }}</span><span>{{ . }}</span></p>{{ end }}
+    <figcaption class="fine">{{ .caption }}</figcaption>
+  </figure>{{ end }}
+  <details class="mi-cycledetails"><summary>{{ $cy.table_summary }}</summary>
+  <div class="mi-cycle" role="table">
+    <div class="mi-cyclehead" role="row"><span role="columnheader">{{ $cy.col_when }}</span><span role="columnheader">{{ $cy.col_what }}</span><span role="columnheader">{{ $cy.col_how }}</span></div>
+    {{ range $cy.rows }}<div class="mi-cyclerow" role="row"><span role="cell" class="mi-when">{{ .when }}</span><span role="cell"><b>{{ .what }}</b>{{ with .ref }} <i>{{ . }}</i>{{ end }}</span><span role="cell">{{ .how }}</span></div>{{ end }}
+  </div>
+  {{ with $cy.note }}<p class="fine">{{ . }}{{ with $c.source_url }} <a href="{{ . }}" rel="noopener">likumi.lv</a>{{ end }}</p>{{ end }}
+  </details>
+</section>

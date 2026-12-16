@@ -101,3 +101,64 @@ html.mi-ended .mi-open { display: none }
 .mi-cyclerow i { font-style: normal; color: var(--ink-2); font-size: .9rem; white-space: nowrap }
 .mi-cyclerow span:last-child { color: var(--ink-2) }
 @media (max-width: 820px) { .mi-cyclehead { display: none } .mi-cyclerow { grid-template-columns: 1fr; gap: 4px } }
+
+/* Audience navigation, icons and pictures (MK 397 page) */
+html { scroll-behavior: smooth }
+.mi [id] { scroll-margin-top: 64px }
+.mi-anchors { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line) }
+.mi-anchors .wrap { display: flex; gap: 6px; overflow-x: auto; padding-block: 10px; scrollbar-width: none }
+.mi-anchors a { flex: none; font-family: var(--f-label); font-size: .9rem; font-weight: 600; color: var(--ink-2); text-decoration: none; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface) }
+.mi-anchors a:hover, .mi-anchors a:focus-visible { color: var(--accent); border-color: var(--accent) }
+.mi-aud { padding-bottom: 8px }
+.mi-audgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 12px }
+.mi-audcard { text-decoration: none; color: inherit; transition: border-color .15s, transform .15s }
+.mi-audcard:hover, .mi-audcard:focus-visible { border-color: var(--accent); transform: translateY(-2px) }
+.mi-audcard p { color: var(--ink-2); margin: 0 }
+.mi-more { margin-top: auto; padding-top: 6px; display: inline-flex; align-items: center; gap: 6px; font-family: var(--f-label); font-weight: 600; color: var(--accent) }
+.mi-more .icon { width: 16px; height: 16px }
+.mi-card > .pico { margin-bottom: 2px }
+.mi-chain { list-style: none; margin: 20px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px }
+.mi-chain li { position: relative; display: flex; flex-direction: column; gap: 4px; padding: 16px; border-radius: 14px; background: var(--accent-soft) }
+.mi-chain li .pico { background: var(--accent); color: var(--on-accent) }
+.mi-chain li span:last-child { color: var(--ink-2); font-size: .93rem }
+.mi-chain li:not(:last-child)::after { content: ""; position: absolute; right: -20px; top: 50%; width: 10px; height: 10px; border-top: 2px solid var(--accent); border-right: 2px solid var(--accent); transform: translateY(-50%) rotate(45deg) }
+.mi-hub { margin: 18px 0 6px; display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: 40px; align-items: center }
+.mi-hubcenter { position: relative; display: flex; flex-direction: column; gap: 4px; align-items: flex-start; padding: 20px; border-radius: 14px; background: var(--cta-bg); color: var(--cta-ink) }
+.mi-hubcenter .pico { background: var(--cta-accent); color: var(--cta-bg) }
+.mi-hubcenter span:last-child { color: var(--cta-2); font-size: .93rem }
+.mi-hubcenter::after { content: ""; position: absolute; right: -40px; top: 50%; width: 40px; border-top: 2px dashed var(--line) }
+.mi-hubnodes { list-style: none; margin: 0; padding: 0 0 0 20px; border-left: 2px dashed var(--line); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 20px }
+.mi-hubnodes li { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 12px; align-items: center }
+.mi-hubnodes li .pico { grid-row: span 2; width: 36px; height: 36px }
+.mi-hubnodes li span:last-child { color: var(--ink-2); font-size: .9rem }
+.mi-plan { margin: 18px 0 0; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); padding: 18px 20px }
+.mi-planrow { display: grid; grid-template-columns: minmax(0, 17rem) repeat(12, minmax(0, 1fr)); align-items: center; min-height: 46px; border-top: 1px solid var(--line) }
+.mi-planhead { border-top: 0; min-height: 26px; font-family: var(--f-label); font-size: .75rem; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); text-align: center }
+.mi-planlabel { display: flex; align-items: center; gap: 10px; padding-right: 12px; font-size: .95rem }
+.mi-planlabel .pico { width: 32px; height: 32px; border-radius: 9px }
+.mi-planlabel .icon { width: 18px; height: 18px }
+.mi-plancell { display: grid; place-items: center; height: 100%; border-left: 1px solid var(--surface-2) }
+.mi-dot { position: relative; width: 14px; height: 14px; border-radius: 50%; background: var(--accent) }
+.mi-dot.mi-strong { width: 20px; height: 20px; background: var(--gap) }
+.mi-dot em { position: absolute; bottom: 150%; left: 50%; transform: translateX(-50%); white-space: nowrap; font-style: normal; font-family: var(--f-label); font-size: .72rem; font-weight: 700; color: var(--gap) }
+.mi-prep { width: 100%; height: 6px; background: var(--gap-soft) }
+.mi-planfull { grid-column: 2 / -1; height: 10px; border-radius: 999px; background: var(--accent-soft); position: relative; font-family: var(--f-label); font-size: .78rem; font-weight: 600; color: var(--accent); display: grid; place-items: center; height: 24px }
+.mi-plan3 { display: flex; align-items: center; gap: 12px; margin: 14px 0 0; padding-top: 14px; border-top: 1px solid var(--line) }
+.mi-plan3 .pico { width: 32px; height: 32px; border-radius: 9px }
+.mi-plan figcaption { margin-top: 10px }
+.mi-cycledetails { margin-top: 16px }
+.mi-cycledetails summary { cursor: pointer; font-family: var(--f-label); font-weight: 600; color: var(--accent); padding: 8px 0 }
+@media (max-width: 900px) {
+  .mi-audgrid, .mi-chain { grid-template-columns: 1fr }
+  .mi-chain { gap: 22px }
+  .mi-chain li:not(:last-child)::after { right: auto; left: 28px; top: auto; bottom: -16px; transform: rotate(135deg) }
+  .mi-hub { grid-template-columns: 1fr; gap: 20px }
+  .mi-hubcenter::after { display: none }
+  .mi-hubnodes { grid-template-columns: 1fr; border-left: 0; padding-left: 0 }
+  .mi-planrow { grid-template-columns: 1fr; row-gap: 6px; padding: 10px 0 }
+  .mi-planhead { display: none }
+  .mi-planrow > .mi-plancell { display: none }
+  .mi-planrow .mi-planfull { grid-column: 1 }
+  .mi-planlabel::after { content: attr(data-when); margin-left: auto; font-family: var(--f-label); font-size: .78rem; font-weight: 700; color: var(--accent); white-space: nowrap; padding-left: 8px }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } .mi-audcard { transition: none } }

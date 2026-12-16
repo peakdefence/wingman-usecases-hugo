@@ -145,16 +145,16 @@ ai_lede: 'Tradicionāla GRC platforma ir datubāze ar veidlapām: tajā ir tikai
 ai:
 - t: Prasības sasaistītas ar to, kas jau ir
   d: MI sasaista MK 397 prasības ar jūsu esošajām kontrolēm un dokumentiem un uzskaita prasības, kurām kontroles nav. Kiberdrošības pārvaldnieks pārbauda un apstiprina nepilnību sarakstu.
+  icon: link
 - t: Pašvērtējums no aktuāliem ierakstiem
   d: WINGMAN sagatavo novērtējumu par katru prasību, balstoties uz kontrolēm un datētiem pierādījumiem, un nepilnību novēršanai iesaka uzdevumus ar atbildīgo un termiņu. Jūs pārbaudāt, apstiprināt un iesniedzat.
+  icon: checklist
 - t: Incidenti un ziņojumi
   d: MI iesaka kiberincidenta klasifikāciju pēc MK 397 nozīmīguma kritērijiem, seko termiņiem un no incidenta ieraksta sagatavo ziņojumus CERT.LV. Par ko ziņot, izlemj incidentu vadītājs.
-- t: Regulārie darbi kā plāns
-  d: Politikas un plāna pārskatīšana, lietotāju apmācības un rezerves kopiju nolasīšanas pārbaudes tiek izveidotas kā uzdevumi ar atbildīgo un termiņu. Pabeigts uzdevums ar pielikumu ir pierādījums.
-- t: Pārskatīšana ir jau sagatavota
-  d: Kad pienāk riska vai kontroles pārskatīšanas termiņš, WINGMAN parāda atbildīgajam, kas mainījies kopš iepriekšējās reizes, un iesaka izmaiņas ar pamatojumu. Atbildīgais tās pieņem vai noraida.
+  icon: bolt
 - t: Pieejams MI asistentā, ko jau lietojat
   d: Pieslēdziet savu MI asistentu platformai WINGMAN un sarunā lasiet vai atjauniniet ierakstus ar tām pašām lomām un izmaiņu vēsturi kā saskarnē.
+  icon: chat
 f_period: Abonēšanas periods
 f_period_opts:
 - 1 gads
@@ -174,55 +174,118 @@ hero_facts:
   d: Kiberrisku pārvaldības un IKT darbības nepārtrauktības plāna pārskatīšana atkarībā no statusa; politikas pārskatīšana vismaz reizi trijos gados.
 hero_facts_source: MK noteikumi Nr. 397, 28., 40., 47., 76., 141. un 142. punkts.
 blocks:
+- id: vadibai
+  band: false
+  eyebrow: Vadībai
+  title: Jūs atbildat par kiberdrošību. Jums jāredz, ka tā tiek pārvaldīta.
+  lede: Par kiberdrošības pārvaldību atbild organizācijas vadītājs (Nacionālās kiberdrošības likuma 25. pants). WINGMAN šo atbildību neatceļ. Tas parāda, kas ir izdarīts, kas nav un kurš par to atbild.
+  cards:
+  - icon: scale
+    t: Atbildība ir sadalīta un pierādāma
+    d: Katram riskam, kontrolei un uzdevumam ir atbildīgais un termiņš, un katrs lēmums paliek vēsturē. Ja jautā NKDC vai auditors, varat parādīt, kas un kad ir izdarīts.
+  - icon: pulse
+    t: Mazāka incidentu varbūtība
+    d: Riski tiek pārskatīti, kontroles pārbaudītas, un nepilnības kļūst par uzdevumiem, nevis paliek ziņojumā. Ja incidents tomēr notiek, tas tiek reģistrēts un paziņots laikā.
+  - icon: checklist
+    t: Laba pārvaldība bez liekām sapulcēm
+    d: 'Jūs apstiprināt risku pārvaldības pasākumus un redzat to izpildi: atvērtās nepilnības, kavētos uzdevumus un lēmumus, kas gaida jūs.'
+  - icon: people
+    t: Mazāka atkarība no viena eksperta
+    d: Zināšanas ir sistēmā, nevis viena cilvēka galvā vai datorā. Pienākumi ir piesaistīti lomām, tāpēc kiberdrošības pārvaldnieka vai IT vadītāja maiņa darbu nepārtrauc.
 - eyebrow: Kiberdrošības pārvaldniekam
   title: Atbildība ir jūsu. Darbs nav jādara vienam.
   lede: 'IKT kritiskajā infrastruktūrā MK 397 prasa, lai kiberdrošības pārvaldnieks vienlaikus nebūtu atbildīgs par žurnālfailu vai rezerves kopiju pārvaldību (20. punkts). WINGMAN to pašu pienākumu nodalīšanu attiecina uz visu pārējo: katram ierakstam ir savs īpašnieks, bet pārvaldnieks redz kopainu.'
   cards:
   - t: Riskus pārvalda to īpašnieki
     d: Katram riskam ir īpašnieks. Pārskatīšanas uzdevumu saņem viņš, un tajā jau redzams, kas mainījies un kādas izmaiņas ieteiktas. Īpašnieks novērtē risku un izvēlas rīcību, bet jūs redzat rezultātu.
+    icon: scale
   - t: Resursus atjaunina tie, kas tos pārzina
     d: Katram IKT resursam un informācijas sistēmai ir biznesa un tehniskais īpašnieks. Kataloga ierakstu atjaunina viņi, tāpēc jums tas nav jāpārraksta pirms katra ziņojuma.
+    icon: record
   - t: Pienākumi ir piesaistīti lomām
     d: Uzdevumi, riski un kontroles ir piesaistīti lomām, tāpēc darbinieku maiņa nepārtrauc atbildības ķēdi. Ieraksti bez atbildīgā ir redzami vienā sarakstā.
+    icon: person
   - t: Informācija tiek ievākta automātiski, kur tas ir iespējams
     d: 'WINGMAN apkopo, kas mainījies: pabeigtie un kavētie uzdevumi, jauni incidenti, riski ar mainītu novērtējumu. Jums nav jāapzvana kolēģi, lai uzzinātu stāvokli.'
+    icon: bell
   - t: Analīze ar MI
     d: 'Jautājiet platformai WINGMAN vai savam MI asistentam par vienu ierakstu vai visu reģistru: kurām prasībām trūkst pierādījumu, kuri riski saistīti ar konkrētu piegādātāju, kas jāpabeidz līdz pašvērtējumam.'
+    icon: spark
   - t: Lēmums paliek cilvēka ziņā
     d: MI sagatavo un iesaka, bet neko nemaina pats. Katru ieteikumu pieņem vai noraida ieraksta īpašnieks, un izmaiņa saglabājas vēsturē.
-- eyebrow: Ziņošana un audits
-  title: Pašvērtējums, ziņošana un audits bez steigas pēdējā nedēļā
-  lede: Regulārie pienākumi ir zināmi iepriekš. WINGMAN tos sagatavo no ierakstiem, kas jau ir sistēmā, tāpēc ziņojuma vai audita brīdī nekas nav jāmeklē.
+    icon: decide
+  id: parvaldniekam
+  band: true
+  hub:
+    label: Kā darbs sadalās starp cilvēkiem
+    icon: shield
+    center: Kiberdrošības pārvaldnieks
+    sub: Redz kopainu, pārbauda un apstiprina
+    nodes:
+    - icon: scale
+      t: Risku īpašnieki
+      d: Novērtē un pārskata savus riskus
+    - icon: record
+      t: Resursu īpašnieki
+      d: Uztur kataloga ierakstus
+    - icon: bolt
+      t: Incidentu vadītājs
+      d: Reģistrē un lemj par ziņošanu
+    - icon: history
+      t: Par rezerves kopijām un žurnālfailiem atbildīgie
+      d: Izpilda un pievieno pierādījumus
+    - icon: briefcase
+      t: Vadība
+      d: Apstiprina pasākumus un redz izpildi
+    - icon: spark
+      t: MI
+      d: Sagatavo, apkopo un iesaka
+- id: komandai
+  band: true
+  eyebrow: Auditoriem, risku vadītājiem un IKT komandai
+  title: Mazāk laika kiberdrošības uzturēšanai, vairāk pašam darbam
+  lede: Visvairāk laika parasti aizņem pierādījumu meklēšana, atgādinājumi un tabulu saskaņošana. To WINGMAN paveic jūsu vietā, lai organizācija var nodarboties ar svarīgāko.
   cards:
-  - t: Pašvērtējuma ziņojums
-    d: Novērtējums pa prasībām ar pamatojumu, kontrolēm, pierādījumiem un nepilnību uzdevumiem. Nākamajā reizē sākat no iepriekšējā novērtējuma un redzat, kas mainījies.
-  - t: Kiberincidentu žurnāls un ziņojumi
-    d: Katrs incidents ir ieraksts ar konstatēšanas laiku, veidu, cēloni un ietekmi. Nozīmīgam incidentam ziņojumi tiek sagatavoti no tā paša ieraksta.
-  - t: Atbilstības audits
-    d: To pēc NKDC vai Satversmes aizsardzības biroja lēmuma veic neatkarīgs kiberdrošības auditors no auditoru saraksta. WINGMAN vidē auditors redz prasības, kontroles un pierādījumus vienuviet, tāpēc audita laiks tiek veltīts vērtēšanai, nevis failu meklēšanai.
+  - icon: search
+    t: Auditoriem
+    d: Prasības, kontroles un pierādījumi ir vienuviet, ar datumiem un atbildīgajiem. Audita laiks tiek veltīts vērtēšanai, nevis failu meklēšanai.
+  - icon: scale
+    t: Risku vadītājiem
+    d: Katrs risks ir sasaistīts ar resursiem, kontrolēm un incidentiem. Pirms pārskatīšanas WINGMAN parāda, kas mainījies, un iesaka izmaiņas.
+  - icon: record
+    t: IKT komandai un resursu īpašniekiem
+    d: Jūs saņemat tikai savus uzdevumus ar skaidru termiņu. Pabeigts uzdevums ar pielikumu uzreiz ir pierādījums, un neviens to neprasa vēlreiz.
   - t: Neatkarīgs iekšējais audits, ko veic Peak Defence
     d: 'Pirms pašvērtējuma vai gadījumam, ja tiek noteikts atbilstības audits: līdz 24 audita stundām un divām atrašanās vietām par 1 000 EUR parasto 4 800 EUR vietā. Auditors sāk no ierakstiem, kas jau ir WINGMAN.'
-  note: Peak Defence iekšējais audits neaizstāj Nacionālās kiberdrošības likumā noteikto atbilstības auditu.
+    icon: shield
+  note: Atbilstības auditu pēc NKDC vai Satversmes aizsardzības biroja lēmuma veic neatkarīgs kiberdrošības auditors no auditoru saraksta. Peak Defence iekšējais audits to neaizstāj.
 - eyebrow: Pakalpojumi
   title: Ko izdarām kopā ar jums
   lede: Platforma ir pamats. Ja jums nav sava cilvēka, kas to iekārtotu, sākumā to izdarām mēs.
   cards:
   - t: MK 397 dokumentu komplekts
     d: Kiberdrošības politika, IKT resursu un informācijas sistēmu katalogs, kiberrisku pārvaldības un IKT darbības nepārtrauktības plāns un kiberincidentu žurnāls tiek iekārtoti WINGMAN no jūsu esošajiem dokumentiem un NKDC šabloniem.
+    icon: doc
   - t: Pašvērtējuma ziņojuma sagatavošana
     d: Kopā ar jūsu kiberdrošības pārvaldnieku sagatavojam pirmo novērtējumu pa prasībām un nepilnību sarakstu ar uzdevumiem. Ziņojumu apstiprina un iesniedz jūsu organizācija.
+    icon: checklist
   - t: Kiberdrošības pārvaldnieks ārpakalpojumā
     d: Kiberdrošības pārvaldnieks ir fiziska persona, ko nosaka jūsu organizācijas vadītājs. Ja jums šāda speciālista nav, Peak Defence to nodrošina sadarbībā ar partneriem. Par to vienojamies atsevišķi.
+    icon: person
+  band: false
 - eyebrow: Kam tas domāts
   title: Privātajam un publiskajam sektoram
   cards:
   - t: Uzņēmumiem un kapitālsabiedrībām
     d: Būtisko un svarīgo pakalpojumu sniedzējiem, arī valsts un pašvaldību kapitālsabiedrībām un tiem, kas par subjektiem kļuva 2026. gadā. Par prasību neizpildi likums paredz soda naudu, un NKDC veic pārbaudes. Pasūtiet šajā lapā.
+    icon: briefcase
   - t: Valsts un pašvaldību iestādēm
     d: Iestādēm soda naudu nepiemēro, taču par prasību nepildīšanu tiek ziņots Ministru kabineta noteiktajā kārtībā, un par kiberdrošības pārvaldību atbild iestādes vadītājs. Ja pērkat iepirkuma kārtībā, sazinieties ar mums par piemērotāko veidu.
+    icon: flag
+  band: true
 cycle:
   eyebrow: Gada cikls
-  title: Kas atkārtojas, cik bieži un kas to sagatavo
+  title: 'Gads kā plāns: kas atkārtojas un kas to sagatavo'
   lede: Šīs ir MK noteikumu Nr. 397 un Nacionālās kiberdrošības likuma prasības, kurām noteikts biežums vai termiņš. WINGMAN katrai izveido uzdevumu ar atbildīgo un termiņu un sagatavo visu, ko var sagatavot no ierakstiem. Izpildi apstiprina cilvēks.
   col_when: Kad
   col_what: Prasība
@@ -269,3 +332,99 @@ cycle:
     ref: 131. punkts
     how: Plāns izveido uzdevumu. Testa konstatējumi kļūst par uzdevumiem ar atbildīgo un termiņu.
   note: Norādīts mazākais pieļaujamais biežums; tas ir atkarīgs no subjekta statusa un sistēmas drošības klases. Punkti norādīti pēc MK noteikumiem Nr. 397, ziņošanas termiņi noteikti Nacionālās kiberdrošības likuma 34. pantā.
+  after: parvaldniekam
+  table_summary: Rādīt visas prasības ar punktiem un termiņiem
+  plan:
+    months:
+    - Jan
+    - Feb
+    - Mar
+    - Apr
+    - Mai
+    - Jūn
+    - Jūl
+    - Aug
+    - Sep
+    - Okt
+    - Nov
+    - Dec
+    lanes:
+    - icon: bolt
+      t: Kiberincidentu žurnāls un ziņošana
+      full: 'pastāvīgi: ieraksts 24 stundu laikā'
+    - icon: record
+      t: IKT resursu kataloga aktualizēšana
+      full: pēc katrām izmaiņām, ne vēlāk kā mēneša laikā
+    - icon: people
+      t: Lietotāju un IKT personāla apmācības
+      marks:
+      - 2
+      when: reizi gadā
+    - icon: history
+      t: Rezerves kopiju nolasīšanas pārbaude
+      marks:
+      - 3
+      - 9
+      when: reizi 6 mēnešos
+    - icon: scale
+      t: Plāna pārskatīšana
+      marks:
+      - 5
+      when: reizi gadā
+    - icon: checklist
+      t: Pašvērtējuma ziņojums
+      marks:
+      - 10
+      prep:
+      - 8
+      - 9
+      strong: true
+      label: 1. oktobris
+      when: līdz 1. oktobrim
+    every3: 'Reizi trijos gados: kiberdrošības politikas pārskatīšana un ielaušanās testi A klases sistēmām.'
+    caption: Piemērs subjektam ar A klases sistēmu. Normatīvajos aktos noteikts tikai 1. oktobris; pārējos mēnešus izvēlaties paši, un biežums ir atkarīgs no statusa un sistēmas klases.
+nav_label: Lapas sadaļas
+nav:
+- href: '#vadibai'
+  label: Vadībai
+- href: '#parvaldniekam'
+  label: Kiberdrošības pārvaldniekam
+- href: '#komandai'
+  label: Auditoriem un komandai
+- href: '#cycle'
+  label: Gada cikls
+- href: '#offer'
+  label: Cena
+- href: '#order'
+  label: Pasūtīt
+audiences:
+  title: Ko WINGMAN dod jūsu lomai
+  items:
+  - icon: briefcase
+    t: Vadībai
+    d: Atbildība ir sakārtota un pierādāma, un drošība nav atkarīga no viena cilvēka.
+    href: '#vadibai'
+    cta: Skatīt vadībai
+  - icon: shield
+    t: Kiberdrošības pārvaldniekam
+    d: Darbs ir sadalīts starp īpašniekiem, gads ir plānā, un informācija ir vienuviet.
+    href: '#parvaldniekam'
+    cta: Skatīt pārvaldniekam
+  - icon: people
+    t: Auditoriem, risku vadītājiem un IKT komandai
+    d: Mazāk laika pierādījumu meklēšanai un atgādinājumiem, vairāk pašam darbam.
+    href: '#komandai'
+    cta: Skatīt komandai
+chain:
+- icon: flag
+  t: Prasība
+  d: MK 397 punkts kā ieraksts
+- icon: shield
+  t: Kontrole
+  d: Kas un kā to izpilda
+- icon: doc
+  t: Pierādījums
+  d: Ar datumu un atbildīgo
+- icon: checklist
+  t: Pašvērtējuma ziņojums
+  d: Sagatavots no ierakstiem
